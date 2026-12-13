@@ -13,19 +13,19 @@
     <string name="err_not_paired">%1$s não reconhece este celular. Remova o computador e pareie de novo.</string>
     <string name="err_time">Relógio do celular fora de hora: a diferença para %1$s passa de 1 minuto. Ligue a data e hora automáticas nos dois.</string>
     <string name="err_data">%1$s não conseguiu ler o pedido (chave diferente). Remova o computador e pareie de novo.</string>
-    <string name="err_bad_action">O Ítalock de %1$s está desatualizado para esse comando. Atualize o programa no computador.</string>
-    <string name="err_bad_packet">%1$s não entendeu o pedido. Atualize o Ítalock no computador.</string>
+    <string name="err_bad_action">O DeskUnlock de %1$s está desatualizado para esse comando. Atualize o programa no computador.</string>
+    <string name="err_bad_packet">%1$s não entendeu o pedido. Atualize o DeskUnlock no computador.</string>
     <string name="err_state_unknown">%1$s não conseguiu dizer se a tela está travada.</string>
     <string name="err_not_waiting">O computador não está na tela de bloqueio.</string>
     <string name="err_lock_failed">%1$s recebeu o pedido, mas não conseguiu travar a tela.</string>
     <string name="err_replay">%1$s recusou o pedido por parecer repetido. Tente de novo.</string>
     <string name="err_busy">%1$s está ocupado atendendo outras conexões. Tente de novo em instantes.</string>
     <string name="err_not_logged_in">Ninguém está conectado em %1$s com a conta deste pareamento. Entre na conta e tente de novo.</string>
-    <string name="err_lock_disabled">%1$s não aceita pedidos de travar pelo celular. Ligue essa opção no Ítalock do computador.</string>
-    <string name="err_path_disabled">%1$s não aceita pedidos por este caminho (rede local ou Tailscale). Veja as opções no Ítalock do computador.</string>
+    <string name="err_lock_disabled">%1$s não aceita pedidos de travar pelo celular. Ligue essa opção no DeskUnlock do computador.</string>
+    <string name="err_path_disabled">%1$s não aceita pedidos por este caminho (rede local ou Tailscale). Veja as opções no DeskUnlock do computador.</string>
     <string name="err_unsupported">%1$s não tem esse recurso neste sistema.</string>
     <string name="err_not_allowed">Esta conta do computador não pode usar este celular.</string>
-    <string name="err_launch_failed">%1$s não conseguiu abrir a janela do Ítalock. Deixe alguém conectado nele e tente de novo.</string>
+    <string name="err_launch_failed">%1$s não conseguiu abrir a janela do DeskUnlock. Deixe alguém conectado nele e tente de novo.</string>
     <string name="err_bad_nonce">A resposta não confere com o pedido. Se continuar, remova o computador e pareie de novo.</string>
     <string name="err_bad_seal">A resposta de %1$s não confere com a chave do pareamento. Se continuar, remova o computador e pareie de novo.</string>
     <string name="err_unsealed">%1$s respondeu sem a proteção de sempre. Por segurança a resposta foi ignorada.</string>
@@ -47,7 +47,7 @@
     <string name="nfc_write_failed">Não deu para gravar a tag. Tente de novo ou use outra.</string>
 
     <!-- Encostar o celular na tag NFC. %1$s = nome do computador. -->
-    <string name="nfc_not_italock">Esta tag não é do Ítalock.</string>
+    <string name="nfc_not_italock">Esta tag não é do DeskUnlock.</string>
     <string name="nfc_unknown_pc">Esta tag é de um computador que não está pareado neste celular (ele foi removido?).</string>
     <string name="nfc_tag_off">A tag de %1$s está desligada. Ligue Travar pela tag ou Destravar pela tag nos detalhes dele.</string>
     <string name="nfc_querying">Consultando %1$s</string>
@@ -73,7 +73,7 @@
     <string name="pairing_err_host">Endereço do computador inválido. Gere um QR code novo.</string>
     <string name="pairing_err_code">O código não confere com o do computador. Leia o QR code de novo.</string>
     <string name="pairing_err_dropped">A conexão com o computador caiu no meio. Tente de novo.</string>
-    <string name="pairing_err_format">Resposta do computador em formato inesperado. Atualize o Ítalock no computador.</string>
+    <string name="pairing_err_format">Resposta do computador em formato inesperado. Atualize o DeskUnlock no computador.</string>
     <string name="pairing_err_generic">Não deu para parear. Tente de novo.</string>
 
     <!-- Chave do celular. -->

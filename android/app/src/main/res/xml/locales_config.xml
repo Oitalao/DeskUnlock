@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Android 13+: idiomas que aparecem em Ajustes > Apps > Ítalock > Idioma. Português (Brasil) é o padrão (values). -->
+<!-- Android 13+: idiomas que aparecem em Ajustes > Apps > DeskUnlock > Idioma. Português (Brasil) é o padrão (values). -->
 <locale-config xmlns:android="http://schemas.android.com/apk/res/android">
     <locale android:name="pt-BR" />
     <locale android:name="en" />

@@ -111,7 +111,7 @@ class PairingClient(private val context: Context) {
                 .put("tcpPort", PairingStore.TCP_PORT)
                 .put("udpManualPort", PairingStore.UDP_MANUAL_PORT)
                 .put("udpPort", PairingStore.UDP_PORT)
-                // Extensão Ítalock: todos os IPs do celular (inclui Tailscale 100.x) para o PC chamar direto.
+                // Extensão DeskUnlock: todos os IPs do celular (inclui Tailscale 100.x) para o PC chamar direto.
                 .put("ipAddresses", JSONArray(NetInfo.allIpv4()))
                 .put("italock", 1)
             Frame.write(s.getOutputStream(), Frame.PAIR_INIT, PcbuCrypto.encryptPacket(init.toString().toByteArray(), qr.encKey))

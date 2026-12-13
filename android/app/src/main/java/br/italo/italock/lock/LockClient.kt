@@ -16,7 +16,7 @@ import java.util.concurrent.atomic.AtomicReference
 import kotlin.concurrent.thread
 
 /**
- * Extensão do Ítalock: pede ao agente do PC para travar, acordar a tela ou dizer se está travada.
+ * Extensão do DeskUnlock: pede ao agente do PC para travar, acordar a tela ou dizer se está travada.
  * Frame LOCK_REQUEST com {"deviceId", "wantSealed":true, "encData"=hex(encryptPacket({"action", "ips", "wantSealed", "nonce"}, encKey))}.
  *
  * Resposta cifrada (agente novo): frame LOCK_RESPONSE com {"sealed":"HEX(encryptPacket(json, encKey))"}, em que json é

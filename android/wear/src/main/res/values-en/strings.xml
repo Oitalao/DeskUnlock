@@ -14,9 +14,9 @@
     <string name="action_deny">Deny</string>
     <string name="close">Close</string>
 
-    <string name="phone_missing_long">Phone not found. Open Ítalock on the phone and turn on Wear OS watch in the experimental features.</string>
-    <string name="open_on_phone">Open Ítalock on the phone</string>
-    <string name="phone_missing">Phone not found. Open Ítalock on the phone.</string>
+    <string name="phone_missing_long">Phone not found. Open DeskUnlock on the phone and turn on Wear OS watch in the experimental features.</string>
+    <string name="open_on_phone">Open DeskUnlock on the phone</string>
+    <string name="phone_missing">Phone not found. Open DeskUnlock on the phone.</string>
     <string name="tile_sending">%1$s: sending</string>
 
     <string name="sending">Sending</string>

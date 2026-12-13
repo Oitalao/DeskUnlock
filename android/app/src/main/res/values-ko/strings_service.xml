@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">%1$s 잠금 해제</string>
     <string name="shortcut_lock">%1$s 잠금</string>
-    <string name="shortcut_removed">Ítalock에서 삭제된 컴퓨터입니다</string>
+    <string name="shortcut_removed">DeskUnlock에서 삭제된 컴퓨터입니다</string>
 
     <string name="quick_confirm_lock_title">%1$s을(를) 잠글까요?</string>
 

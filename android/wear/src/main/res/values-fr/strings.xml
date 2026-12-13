@@ -14,9 +14,9 @@
     <string name="action_deny">Refuser</string>
     <string name="close">Fermer</string>
 
-    <string name="phone_missing_long">Téléphone introuvable. Ouvrez Ítalock sur le téléphone et activez Montre Wear OS dans les fonctions expérimentales.</string>
-    <string name="open_on_phone">Ouvrez Ítalock sur le téléphone</string>
-    <string name="phone_missing">Téléphone introuvable. Ouvrez Ítalock sur le téléphone.</string>
+    <string name="phone_missing_long">Téléphone introuvable. Ouvrez DeskUnlock sur le téléphone et activez Montre Wear OS dans les fonctions expérimentales.</string>
+    <string name="open_on_phone">Ouvrez DeskUnlock sur le téléphone</string>
+    <string name="phone_missing">Téléphone introuvable. Ouvrez DeskUnlock sur le téléphone.</string>
     <string name="tile_sending">%1$s : envoi</string>
 
     <string name="sending">Envoi</string>

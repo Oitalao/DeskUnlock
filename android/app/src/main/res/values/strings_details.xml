@@ -11,7 +11,7 @@
     <string name="details_move_up">Subir na lista</string>
     <string name="details_move_down">Descer na lista</string>
     <string name="details_tile">Usar no atalho rápido</string>
-    <string name="details_tile_sub">O botão Ítalock dos ajustes rápidos controla este computador.</string>
+    <string name="details_tile_sub">O botão DeskUnlock dos ajustes rápidos controla este computador.</string>
     <!-- Ligar o computador pela rede (Wake on LAN). -->
     <string name="details_wake">Ligar pela rede</string>
     <string name="details_wake_sub">Só na mesma rede, com o computador no cabo e a opção ligada nele.</string>
@@ -112,13 +112,13 @@
     <string name="exp_watch">Relógio Amazfit (chamada falsa)</string>
     <string name="exp_watch_sub">O pedido aparece no relógio como uma chamada: ignorar destrava, recusar nega. Fora do pulso, a ação é bloqueada. Precisa do Gadgetbridge Voz pareado ao relógio. Risco: quem estiver com seu relógio no pulso destrava.</string>
     <string name="exp_wear">Relógio Wear OS</string>
-    <string name="exp_wear_sub">O pedido aparece no relógio (Galaxy Watch, Pixel Watch e outros) com Destravar e Recusar; o tile trava, destrava e liga. Precisa do app Ítalock no relógio e do bloqueio de tela ligado nele. Longe do celular, passa pela internet do Google. Risco: quem estiver com seu relógio desbloqueado destrava.</string>
+    <string name="exp_wear_sub">O pedido aparece no relógio (Galaxy Watch, Pixel Watch e outros) com Destravar e Recusar; o tile trava, destrava e liga. Precisa do app DeskUnlock no relógio e do bloqueio de tela ligado nele. Longe do celular, passa pela internet do Google. Risco: quem estiver com seu relógio desbloqueado destrava.</string>
     <string name="exp_footer">Depois de ligar, escolha os computadores nos detalhes de cada um. Desligar aqui desliga em todos.</string>
 
     <!-- Pareamento -->
     <string name="pair_title">Parear computador</string>
     <string name="pair_step1_title">No computador</string>
-    <string name="pair_step1_text">Abra o Ítalock e escolha parear celular: aparece um QR code.</string>
+    <string name="pair_step1_text">Abra o DeskUnlock e escolha parear celular: aparece um QR code.</string>
     <string name="pair_step2_title">Mesma rede ou Bluetooth</string>
     <string name="pair_step2_text">Os dois na mesma rede, ou ligados pelo cabo USB. Para Bluetooth, pareie antes o celular no computador.</string>
     <string name="pair_allow_bt">Permitir Bluetooth</string>
@@ -141,7 +141,7 @@
     <string name="danger_turn_on_wait">Ligar (%1$d)</string>
 
     <!-- Arquivo de registros (Exportar registros), lido por quem for ajudar -->
-    <string name="diag_header">Registros do Ítalock</string>
+    <string name="diag_header">Registros do DeskUnlock</string>
     <string name="diag_generated">Gerado em</string>
     <string name="diag_version">Versão</string>
     <string name="diag_device">Aparelho</string>
@@ -183,5 +183,5 @@
     <!-- Estado e hora da última consulta: "Travado · 20:10". -->
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Qual computador este widget controla?</string>
-    <string name="widget_config_empty">Nenhum computador pareado. Abra o Ítalock e pareie um primeiro.</string>
+    <string name="widget_config_empty">Nenhum computador pareado. Abra o DeskUnlock e pareie um primeiro.</string>
 </resources>

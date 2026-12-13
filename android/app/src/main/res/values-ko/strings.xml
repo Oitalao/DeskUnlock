@@ -54,7 +54,7 @@
     <string name="when_yesterday">어제 %1$s</string>
     <string name="when_date">%2$s %1$s</string>
 
-    <string name="notif_service_title">Ítalock 실행 중</string>
+    <string name="notif_service_title">DeskUnlock 실행 중</string>
     <string name="notif_service_text">컴퓨터의 요청을 기다리는 중</string>
     <string name="channel_status">서비스 실행 중</string>
     <string name="channel_prompt">잠금 해제 요청</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">설정(허용이 필요한 항목 있음)</string>
     <string name="home_notifications_off">알림이 꺼져 있습니다. 컴퓨터의 요청이 표시되지 않습니다.</string>
     <string name="home_empty_title">페어링된 컴퓨터 없음</string>
-    <string name="home_empty_text">컴퓨터에 Ítalock을 설치하고 화면에 나오는 QR 코드를 스캔하세요.</string>
+    <string name="home_empty_text">컴퓨터에 DeskUnlock을 설치하고 화면에 나오는 QR 코드를 스캔하세요.</string>
     <string name="home_open_details">세부정보 열기</string>
     <string name="home_needs_repair">다시 페어링하세요. 저장된 비밀번호가 사라졌습니다</string>
     <string name="home_waiting_for">%1$s 기다리는 중</string>
@@ -93,7 +93,7 @@
     <string name="settings_missing">허용 필요</string>
     <string name="settings_missing_notifications">알림: 꺼져 있으면 컴퓨터의 요청이 표시되지 않습니다.</string>
     <string name="settings_missing_full_screen">전체 화면: 휴대폰이 잠겨 있어도 요청이 표시되게 합니다.</string>
-    <string name="settings_missing_battery">배터리 최적화: Android가 Ítalock을 종료할 수 있습니다.</string>
+    <string name="settings_missing_battery">배터리 최적화: Android가 DeskUnlock을 종료할 수 있습니다.</string>
     <string name="settings_missing_battery_action">제외하기</string>
     <string name="settings_missing_bluetooth">Bluetooth: 네트워크 없이도 컴퓨터가 휴대폰을 호출할 수 있게 합니다.</string>
     <string name="settings_section_requests">컴퓨터의 요청</string>
@@ -138,7 +138,7 @@
     <string name="settings_experimental">실험적 기능</string>
     <string name="settings_experimental_none">모두 꺼짐</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">Ítalock 정보</string>
+    <string name="settings_about">DeskUnlock 정보</string>
     <string name="settings_about_sub">크레딧, 라이선스, 기술 정보, 로그</string>
     <plurals name="settings_experimental_on">
         <item quantity="other">%d개 켜짐</item>
@@ -165,23 +165,23 @@
     <string name="main_tech_available">사용 가능</string>
     <string name="main_tech_unavailable">사용 불가</string>
     <string name="main_export_failed">로그 파일을 만들지 못했습니다.</string>
-    <string name="main_export_subject">Ítalock 로그</string>
+    <string name="main_export_subject">DeskUnlock 로그</string>
     <string name="main_export_chooser">로그 보내기</string>
     <string name="main_export_no_app">파일을 공유할 앱이 없습니다.</string>
-    <string name="main_scan_prompt">컴퓨터에 표시된 Ítalock QR 코드를 비추세요</string>
+    <string name="main_scan_prompt">컴퓨터에 표시된 DeskUnlock QR 코드를 비추세요</string>
     <string name="main_pair_invalid_code">잘못된 코드입니다. 확인하고 다시 시도하세요.</string>
     <string name="main_pair_searching">컴퓨터를 찾는 중</string>
     <string name="main_pair_timeout">페어링이 너무 오래 걸렸습니다. 네트워크를 확인하고 다시 시도하세요.</string>
     <string name="main_pair_confirm">페어링을 저장하려면 확인하세요</string>
-    <string name="main_pair_not_saved">컴퓨터에는 페어링이 저장되었지만 휴대폰에는 저장되지 않았습니다. \"다시 확인\"을 탭하세요. 그래도 안 되면 컴퓨터의 Ítalock에서 이 휴대폰을 삭제하고 다시 페어링하세요.</string>
+    <string name="main_pair_not_saved">컴퓨터에는 페어링이 저장되었지만 휴대폰에는 저장되지 않았습니다. \"다시 확인\"을 탭하세요. 그래도 안 되면 컴퓨터의 DeskUnlock에서 이 휴대폰을 삭제하고 다시 페어링하세요.</string>
     <string name="main_pair_bio_title">%1$s와(과)의 페어링 저장</string>
     <string name="main_paired_with">%1$s와(과) 페어링됨</string>
-    <string name="main_pair_cancelled">%1$s 컴퓨터에는 이미 페어링이 저장되었습니다. \"다시 확인\"을 탭하거나 컴퓨터의 Ítalock에서 이 휴대폰을 삭제하세요.</string>
+    <string name="main_pair_cancelled">%1$s 컴퓨터에는 이미 페어링이 저장되었습니다. \"다시 확인\"을 탭하거나 컴퓨터의 DeskUnlock에서 이 휴대폰을 삭제하세요.</string>
     <string name="main_pair_cancelled_default">확인이 취소되었습니다.</string>
 
     <string name="settings_language">언어</string>
     <string name="language_system">자동(시스템 언어)</string>
-    <string name="update_available_title">Ítalock 새 버전: %1$s</string>
+    <string name="update_available_title">DeskUnlock 새 버전: %1$s</string>
     <string name="update_available_text">탭하여 다운로드하고 설치하세요.</string>
     <string name="update_download">다운로드</string>
 </resources>

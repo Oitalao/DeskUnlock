@@ -17,7 +17,7 @@ object Frame {
     const val DEVICE_ID = 0xB0
     const val UNLOCK_REQUEST = 0xB1
     const val UNLOCK_RESPONSE = 0xB2
-    /** Extensão do Ítalock: pedido de travar tela ao agente do PC. */
+    /** Extensão do DeskUnlock: pedido de travar tela ao agente do PC. */
     const val LOCK_REQUEST = 0xC0
     const val LOCK_RESPONSE = 0xC1
 

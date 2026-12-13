@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Remove o Ítalock. Uso: sudo bash desinstalar-italock.sh [--manter-pareamentos]
+# Remove o DeskUnlock. Uso: sudo bash desinstalar-italock.sh [--manter-pareamentos]
 set -uo pipefail
 [ "$(id -u)" = 0 ] || { echo "Rode com sudo."; exit 1; }
 
-# PAM: tira as linhas do Ítalock de todo serviço que as tenha e desfaz o "substack" (inverso exato do instalador)
+# PAM: tira as linhas do DeskUnlock de todo serviço que as tenha e desfaz o "substack" (inverso exato do instalador)
 for f in $(grep -l pam_pcbiounlock.so /etc/pam.d/* 2>/dev/null); do
   case "$f" in *.antes-*|*.bak|*~) continue ;; esac
   svc=$(basename "$f")
   tmp=$(mktemp)
   if head -3 "$f" | grep -q '^# Ítalock:'; then
-    # Formato do Ítalock (proteção de tela): o substack volta a ser include
+    # Formato do DeskUnlock (proteção de tela): o substack volta a ser include
     sed -E '/pam_pcbiounlock.so/d; /^# Ítalock:/d; s/^auth substack common-auth$/@include common-auth/; s/^auth([[:space:]]+)substack([[:space:]]+)([a-z-]+-auth)$/auth\1include\2\3/' "$f" > "$tmp"
   else
     # Linha avulsa (sudo/login experimentais, versões antigas): só tira a linha
@@ -20,12 +20,12 @@ for f in $(grep -l pam_pcbiounlock.so /etc/pam.d/* 2>/dev/null); do
   elif [ -f "/root/$svc.antes-italock" ]; then
     cp -a "/root/$svc.antes-italock" "$f"; echo "PAM restaurado da cópia: $f"
   else
-    echo "ATENÇÃO: não consegui restaurar $f com segurança; confira à mão (a linha do Ítalock continua lá)."
+    echo "ATENÇÃO: não consegui restaurar $f com segurança; confira à mão (a linha do DeskUnlock continua lá)."
   fi
   rm -f "$tmp"
 done
 
-# SSH experimental: tira o SSH_ASKPASS do Ítalock do ambiente de cada usuário
+# SSH experimental: tira o SSH_ASKPASS do DeskUnlock do ambiente de cada usuário
 # (o próprio auxiliar desliga, rodando como cada usuário; o bloco do ~/.xsessionrc também só vale com ele instalado)
 for f in /home/*/.config/environment.d/italock-ssh.conf; do
   [ -f "$f" ] || continue
@@ -38,8 +38,8 @@ for f in /home/*/.config/environment.d/italock-ssh.conf; do
 done
 rm -f /etc/italock/ssh_servers.json.tmp
 
-# Restos da versão antiga com "continuidade": scrcpy/adb do Ítalock, "Enviar ao celular" do Nemo/Nautilus, canal
-# local e a configuração da câmera virtual do Ítalock (o módulo v4l2loopback fica como está)
+# Restos da versão antiga com "continuidade": scrcpy/adb do DeskUnlock, "Enviar ao celular" do Nemo/Nautilus, canal
+# local e a configuração da câmera virtual do DeskUnlock (o módulo v4l2loopback fica como está)
 pkill -f '^/opt/italock/scrcpy/' 2>/dev/null
 rm -f /usr/share/nemo/actions/italock-enviar.nemo_action /home/*/.local/share/nautilus/scripts/"Enviar ao celular (Ítalock)"
 rm -f /etc/modprobe.d/italock-camera.conf /etc/modules-load.d/italock-camera.conf
@@ -72,4 +72,4 @@ if command -v firewall-cmd >/dev/null 2>&1 && firewall-cmd --state >/dev/null 2>
 fi
 rm -rf /usr/local/lib/italock
 [ "${1:-}" = "--manter-pareamentos" ] || rm -rf /etc/italock
-echo "Ítalock removido."
+echo "DeskUnlock removido."

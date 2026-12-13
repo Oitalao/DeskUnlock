@@ -1,7 +1,7 @@
 package br.italo.italock.nfc
 
 /**
- * Conteúdo da tag NFC do Ítalock: um registro URI `italock://pc/<id público>` (primeiro, é por ele que o Android escolhe
+ * Conteúdo da tag NFC do DeskUnlock: um registro URI `italock://pc/<id público>` (primeiro, é por ele que o Android escolhe
  * o app) e um Android Application Record "br.italo.italock". Nada secreto: o id público é aleatório e só o celular sabe
  * de qual computador ele é. Parte pura (sem Android) para os testes.
  */
@@ -19,7 +19,7 @@ object TagUri {
 
     fun build(publicId: String): String = "$SCHEME://$HOST/$publicId"
 
-    /** Id público da URI `italock://pc/<id>` (esquema e host sem diferença de maiúsculas), ou null se não for do Ítalock. */
+    /** Id público da URI `italock://pc/<id>` (esquema e host sem diferença de maiúsculas), ou null se não for do DeskUnlock. */
     fun parse(uri: String?): String? {
         if (uri == null) return null
         val m = Regex("^([A-Za-z][A-Za-z0-9+.]*)://([^/]+)/([^/?#]+)/?$").find(uri.trim()) ?: return null
@@ -31,7 +31,7 @@ object TagUri {
     /** Um registro NDEF sem as classes do Android (tnf, tipo, dados). */
     class Record(val tnf: Short, val type: ByteArray, val payload: ByteArray)
 
-    /** Procura o registro URI do Ítalock entre os registros de uma mensagem NDEF. */
+    /** Procura o registro URI do DeskUnlock entre os registros de uma mensagem NDEF. */
     fun fromRecords(records: List<Record>): String? {
         for (r in records) {
             val uri = when {

@@ -14,9 +14,9 @@
     <string name="action_deny">Ablehnen</string>
     <string name="close">Schließen</string>
 
-    <string name="phone_missing_long">Telefon nicht gefunden. Öffne Ítalock auf dem Telefon und aktiviere Wear OS-Uhr in den experimentellen Funktionen.</string>
-    <string name="open_on_phone">Ítalock auf dem Telefon öffnen</string>
-    <string name="phone_missing">Telefon nicht gefunden. Öffne Ítalock auf dem Telefon.</string>
+    <string name="phone_missing_long">Telefon nicht gefunden. Öffne DeskUnlock auf dem Telefon und aktiviere Wear OS-Uhr in den experimentellen Funktionen.</string>
+    <string name="open_on_phone">DeskUnlock auf dem Telefon öffnen</string>
+    <string name="phone_missing">Telefon nicht gefunden. Öffne DeskUnlock auf dem Telefon.</string>
     <string name="tile_sending">%1$s: wird gesendet</string>
 
     <string name="sending">Wird gesendet</string>

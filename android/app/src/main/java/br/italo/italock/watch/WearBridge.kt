@@ -11,7 +11,7 @@ import java.util.concurrent.TimeUnit
 import kotlin.concurrent.thread
 
 /**
- * Ponte com o app Ítalock do relógio Wear OS (MessageClient da Data Layer do Google).
+ * Ponte com o app DeskUnlock do relógio Wear OS (MessageClient da Data Layer do Google).
  * Tudo protegido: sem Google Play Services (ou sem relógio), cada chamada vira nada, sem erro.
  *
  * Relógio longe do celular: a Data Layer passa pela nuvem do Google quando os dois têm internet (Wi-Fi ou dados).

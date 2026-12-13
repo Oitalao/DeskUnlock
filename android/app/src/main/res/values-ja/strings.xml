@@ -54,7 +54,7 @@
     <string name="when_yesterday">昨日 %1$s</string>
     <string name="when_date">%2$s %1$s</string>
 
-    <string name="notif_service_title">Ítalock 動作中</string>
+    <string name="notif_service_title">DeskUnlock 動作中</string>
     <string name="notif_service_text">パソコンからのリクエストを待っています</string>
     <string name="channel_status">サービス動作中</string>
     <string name="channel_prompt">ロック解除のリクエスト</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">設定（許可が必要な項目があります）</string>
     <string name="home_notifications_off">通知がオフです。パソコンからのリクエストが表示されません。</string>
     <string name="home_empty_title">ペアリング済みのパソコンはありません</string>
-    <string name="home_empty_text">パソコンに Ítalock をインストールして、表示される QRコードを読み取ってください。</string>
+    <string name="home_empty_text">パソコンに DeskUnlock をインストールして、表示される QRコードを読み取ってください。</string>
     <string name="home_open_details">詳細を開く</string>
     <string name="home_needs_repair">もう一度ペアリングしてください。保存したパスワードが失われました</string>
     <string name="home_waiting_for">%1$s を待っています</string>
@@ -93,7 +93,7 @@
     <string name="settings_missing">許可が必要</string>
     <string name="settings_missing_notifications">通知：オフだと、パソコンからのリクエストが表示されません。</string>
     <string name="settings_missing_full_screen">全画面表示：スマホがロック中でもリクエストを表示するために必要です。</string>
-    <string name="settings_missing_battery">バッテリーの最適化：Android が Ítalock を終了することがあります。</string>
+    <string name="settings_missing_battery">バッテリーの最適化：Android が DeskUnlock を終了することがあります。</string>
     <string name="settings_missing_battery_action">除外する</string>
     <string name="settings_missing_bluetooth">Bluetooth：ネットワークがなくてもパソコンからスマホを呼び出すために必要です。</string>
     <string name="settings_section_requests">パソコンからのリクエスト</string>
@@ -138,7 +138,7 @@
     <string name="settings_experimental">試験運用機能</string>
     <string name="settings_experimental_none">すべてオフ</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">Ítalock について</string>
+    <string name="settings_about">DeskUnlock について</string>
     <string name="settings_about_sub">クレジット、ライセンス、技術的な詳細、ログ</string>
     <plurals name="settings_experimental_on">
         <item quantity="other">%d 件オン</item>
@@ -165,23 +165,23 @@
     <string name="main_tech_available">利用可能</string>
     <string name="main_tech_unavailable">利用不可</string>
     <string name="main_export_failed">ログファイルを作成できませんでした。</string>
-    <string name="main_export_subject">Ítalock のログ</string>
+    <string name="main_export_subject">DeskUnlock のログ</string>
     <string name="main_export_chooser">ログを送信</string>
     <string name="main_export_no_app">ファイルを共有できるアプリがありません。</string>
-    <string name="main_scan_prompt">パソコンに表示された Ítalock の QRコードにカメラを向けてください</string>
+    <string name="main_scan_prompt">パソコンに表示された DeskUnlock の QRコードにカメラを向けてください</string>
     <string name="main_pair_invalid_code">無効なコードです。確認して、もう一度お試しください。</string>
     <string name="main_pair_searching">パソコンを探しています</string>
     <string name="main_pair_timeout">ペアリングに時間がかかりすぎました。ネットワークを確認して、もう一度お試しください。</string>
     <string name="main_pair_confirm">確認してペアリングを保存してください</string>
-    <string name="main_pair_not_saved">パソコンはペアリングを保存しましたが、スマホは保存できませんでした。「もう一度確認」をタップしてください。うまくいかない場合は、パソコンの Ítalock でこのスマホを削除して、もう一度ペアリングしてください。</string>
+    <string name="main_pair_not_saved">パソコンはペアリングを保存しましたが、スマホは保存できませんでした。「もう一度確認」をタップしてください。うまくいかない場合は、パソコンの DeskUnlock でこのスマホを削除して、もう一度ペアリングしてください。</string>
     <string name="main_pair_bio_title">%1$s とのペアリングを保存</string>
     <string name="main_paired_with">%1$s とペアリングしました</string>
-    <string name="main_pair_cancelled">%1$s パソコンはすでにペアリングを保存しています。「もう一度確認」をタップするか、パソコンの Ítalock でこのスマホを削除してください。</string>
+    <string name="main_pair_cancelled">%1$s パソコンはすでにペアリングを保存しています。「もう一度確認」をタップするか、パソコンの DeskUnlock でこのスマホを削除してください。</string>
     <string name="main_pair_cancelled_default">確認がキャンセルされました。</string>
 
     <string name="settings_language">言語</string>
     <string name="language_system">自動（システムの言語）</string>
-    <string name="update_available_title">Ítalock の新しいバージョン: %1$s</string>
+    <string name="update_available_title">DeskUnlock の新しいバージョン: %1$s</string>
     <string name="update_available_text">タップしてダウンロード・インストール</string>
     <string name="update_download">ダウンロード</string>
 </resources>

@@ -15,12 +15,12 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * Procura versão nova do Ítalock no GitHub (último lançamento publicado). Só pede a versão: não manda nada do
+ * Procura versão nova do DeskUnlock no GitHub (último lançamento publicado). Só pede a versão: não manda nada do
  * aparelho nem de quem usa (User-Agent genérico). Sem internet ou com erro, fica quieto e tenta de novo depois.
  */
 object UpdateChecker {
-    private const val API = "https://api.github.com/repos/Oitalao/Italock/releases/latest"
-    const val DOWNLOAD_URL = "https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk"
+    private const val API = "https://api.github.com/repos/Oitalao/DeskUnlock/releases/latest"
+    const val DOWNLOAD_URL = "https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk"
     private const val PREFS = "italock_update"
     private const val K_LAST_CHECK = "lastCheck"
     private const val K_LATEST = "latest"
@@ -65,7 +65,7 @@ object UpdateChecker {
         try {
             c.connectTimeout = 10_000
             c.readTimeout = 10_000
-            c.setRequestProperty("User-Agent", "Italock")
+            c.setRequestProperty("User-Agent", "DeskUnlock")
             c.setRequestProperty("Accept", "application/vnd.github+json")
             if (c.responseCode != 200) return null
             val body = c.inputStream.bufferedReader().use { it.readText() }

@@ -1,6 +1,6 @@
 ﻿#Requires -RunAsAdministrator
 <#
-  Instala o Ítalock neste PC:
+  Instala o DeskUnlock neste PC:
    - copia os arquivos para C:\Program Files\Italock
    - atalho no Menu Iniciar
    - agente de travar tela: tarefa agendada como SYSTEM na inicialização do PC (lê os pareamentos protegidos e
@@ -18,7 +18,7 @@ $destino = Join-Path $env:ProgramFiles 'Italock'
 Stop-ScheduledTask -TaskName 'Italock Agent' -ErrorAction SilentlyContinue
 Stop-ScheduledTask -TaskName 'Italock Bandeja' -ErrorAction SilentlyContinue
 Get-Process Italock, italock-agent -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
-# Restos da versão com "continuidade" (espelhar, enviar arquivos), que saiu: adb/scrcpy que vieram com o Ítalock (os de
+# Restos da versão com "continuidade" (espelhar, enviar arquivos), que saiu: adb/scrcpy que vieram com o DeskUnlock (os de
 # outros programas ficam), a pasta scrcpy, a regra de firewall do adb e o atalho "Enviar para" de cada perfil.
 # A pasta Downloads\Ítalock NÃO é apagada (pode ter arquivos da pessoa).
 $pastaScrcpy = Join-Path $destino 'scrcpy'
@@ -54,7 +54,9 @@ if ((Test-Path $modulo) -and (Test-Path $novoModulo)) {
 $agente = Join-Path $destino 'italock-agent.exe'
 
 # Atalho
-$lnk = Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\Ítalock.lnk'
+# Atalho com o nome antigo (o programa se chamava Ítalock até a 1.10.1): sai, fica só o DeskUnlock
+Remove-Item -LiteralPath (Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\Ítalock.lnk') -Force -ErrorAction SilentlyContinue
+$lnk = Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\DeskUnlock.lnk'
 $ws = New-Object -ComObject WScript.Shell
 $s = $ws.CreateShortcut($lnk); $s.TargetPath = $app; $s.WorkingDirectory = $destino; $s.Save()
 
@@ -124,7 +126,7 @@ $configBandeja = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStop
 Register-ScheduledTask -TaskName 'Italock Bandeja' -Action $acaoBandeja -Trigger (New-ScheduledTaskTrigger -AtLogOn) -Principal $principal -Settings $configBandeja -Force | Out-Null
 Start-ScheduledTask -TaskName 'Italock Bandeja'
 
-Write-Host "Ítalock instalado em $destino."
-Write-Host "Abra o Ítalock pelo Menu Iniciar, ligue a proteção da tela de bloqueio e pareie o celular."
+Write-Host "DeskUnlock instalado em $destino."
+Write-Host "Abra o DeskUnlock pelo Menu Iniciar, ligue a proteção da tela de bloqueio e pareie o celular."
 # Módulos antigos renomeados que a tela de bloqueio já soltou
 Get-ChildItem "$modulo.antigo-*" -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue

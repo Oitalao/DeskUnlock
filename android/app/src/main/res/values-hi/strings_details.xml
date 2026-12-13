@@ -8,7 +8,7 @@
     <string name="details_move_up">सूची में ऊपर करें</string>
     <string name="details_move_down">सूची में नीचे करें</string>
     <string name="details_tile">फटाफट सेटिंग टाइल में इस्तेमाल करें</string>
-    <string name="details_tile_sub">फटाफट सेटिंग में Ítalock बटन इस कंप्यूटर को नियंत्रित करता है।</string>
+    <string name="details_tile_sub">फटाफट सेटिंग में DeskUnlock बटन इस कंप्यूटर को नियंत्रित करता है।</string>
     <string name="details_wake">नेटवर्क से चालू करें</string>
     <string name="details_wake_sub">सिर्फ़ उसी नेटवर्क पर, जब कंप्यूटर केबल से जुड़ा हो और उसमें यह विकल्प चालू हो।</string>
     <string name="details_mac">केबल वाले नेटवर्क कार्ड का पता</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Amazfit घड़ी (नकली कॉल)</string>
     <string name="exp_watch_sub">अनुरोध घड़ी पर कॉल की तरह दिखता है: अनदेखा करने पर अनलॉक, काटने पर मना। कलाई से उतरी हो तो कार्रवाई रोक दी जाती है। घड़ी से पेयर किया हुआ Gadgetbridge Voz चाहिए। जोखिम: जिसकी कलाई पर आपकी घड़ी हो, वह अनलॉक कर सकता है।</string>
     <string name="exp_wear">Wear OS घड़ी</string>
-    <string name="exp_wear_sub">अनुरोध घड़ी (Galaxy Watch, Pixel Watch और दूसरी) पर अनलॉक और मना करें बटनों के साथ दिखता है; टाइल से लॉक, अनलॉक और चालू कर सकते हैं। घड़ी में Ítalock ऐप और स्क्रीन लॉक चालू होना चाहिए। फ़ोन से दूर होने पर यह Google के इंटरनेट से जाता है। जोखिम: जिसके पास आपकी अनलॉक घड़ी हो, वह अनलॉक कर सकता है।</string>
+    <string name="exp_wear_sub">अनुरोध घड़ी (Galaxy Watch, Pixel Watch और दूसरी) पर अनलॉक और मना करें बटनों के साथ दिखता है; टाइल से लॉक, अनलॉक और चालू कर सकते हैं। घड़ी में DeskUnlock ऐप और स्क्रीन लॉक चालू होना चाहिए। फ़ोन से दूर होने पर यह Google के इंटरनेट से जाता है। जोखिम: जिसके पास आपकी अनलॉक घड़ी हो, वह अनलॉक कर सकता है।</string>
     <string name="exp_footer">चालू करने के बाद, हर कंप्यूटर की जानकारी में उसे चुनें। यहां बंद करने पर सब में बंद हो जाता है।</string>
 
     <string name="pair_title">कंप्यूटर पेयर करें</string>
     <string name="pair_step1_title">कंप्यूटर पर</string>
-    <string name="pair_step1_text">Ítalock खोलें और फ़ोन पेयर करना चुनें: एक QR कोड दिखेगा।</string>
+    <string name="pair_step1_text">DeskUnlock खोलें और फ़ोन पेयर करना चुनें: एक QR कोड दिखेगा।</string>
     <string name="pair_step2_title">एक ही नेटवर्क या Bluetooth</string>
     <string name="pair_step2_text">दोनों एक ही नेटवर्क पर हों, या USB केबल से जुड़े हों। Bluetooth के लिए, पहले फ़ोन को कंप्यूटर से पेयर करें।</string>
     <string name="pair_allow_bt">Bluetooth की अनुमति दें</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">मैंने जोखिम समझ लिया</string>
     <string name="danger_turn_on_wait">चालू करें (%1$d)</string>
 
-    <string name="diag_header">Ítalock के लॉग</string>
+    <string name="diag_header">DeskUnlock के लॉग</string>
     <string name="diag_generated">बनाने का समय</string>
     <string name="diag_version">वर्शन</string>
     <string name="diag_device">डिवाइस</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">घड़ी का समय गलत है</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">यह विजेट किस कंप्यूटर को नियंत्रित करेगा?</string>
-    <string name="widget_config_empty">कोई कंप्यूटर पेयर नहीं है। Ítalock खोलें और पहले एक कंप्यूटर पेयर करें।</string>
+    <string name="widget_config_empty">कोई कंप्यूटर पेयर नहीं है। DeskUnlock खोलें और पहले एक कंप्यूटर पेयर करें।</string>
 </resources>

@@ -1,6 +1,6 @@
-# Ítalock para computador
+# DeskUnlock para computador
 
-Programa do Ítalock para Windows e Linux. É um fork do [PC Bio Unlock](https://github.com/MeisApps/pcbu-desktop) (MeisApps, GPL 3.0).
+Programa do DeskUnlock para Windows e Linux. É um fork do [PC Bio Unlock](https://github.com/MeisApps/pcbu-desktop) (MeisApps, GPL 3.0).
 
 | Pasta | O que tem |
 | --- | --- |

@@ -54,7 +54,7 @@
     <string name="when_yesterday">gestern um %1$s</string>
     <string name="when_date">%2$s um %1$s</string>
 
-    <string name="notif_service_title">Ítalock aktiv</string>
+    <string name="notif_service_title">DeskUnlock aktiv</string>
     <string name="notif_service_text">Wartet auf Anfragen deiner Computer</string>
     <string name="channel_status">Dienst aktiv</string>
     <string name="channel_prompt">Entsperranfragen</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">Einstellungen (Berechtigung fehlt)</string>
     <string name="home_notifications_off">Benachrichtigungen aus: Anfragen vom Computer werden nicht angezeigt.</string>
     <string name="home_empty_title">Kein Computer gekoppelt</string>
-    <string name="home_empty_text">Installiere Ítalock auf dem Computer und scanne den angezeigten QR-Code.</string>
+    <string name="home_empty_text">Installiere DeskUnlock auf dem Computer und scanne den angezeigten QR-Code.</string>
     <string name="home_open_details">Details öffnen</string>
     <string name="home_needs_repair">Neu koppeln: Das gespeicherte Passwort ist verloren gegangen</string>
     <string name="home_waiting_for">Warte auf %1$s</string>
@@ -96,7 +96,7 @@
     <string name="settings_missing">Noch zulassen</string>
     <string name="settings_missing_notifications">Benachrichtigungen: Ohne sie werden Anfragen vom Computer nicht angezeigt.</string>
     <string name="settings_missing_full_screen">Vollbild: damit die Anfrage auch bei gesperrtem Telefon erscheint.</string>
-    <string name="settings_missing_battery">Energiesparen: Android kann Ítalock beenden.</string>
+    <string name="settings_missing_battery">Energiesparen: Android kann DeskUnlock beenden.</string>
     <string name="settings_missing_battery_action">Ausnehmen</string>
     <string name="settings_missing_bluetooth">Bluetooth: damit der Computer das Telefon ohne Netzwerk erreicht.</string>
     <string name="settings_section_requests">Anfragen vom Computer</string>
@@ -143,7 +143,7 @@
     <string name="settings_experimental">Experimentelle Funktionen</string>
     <string name="settings_experimental_none">Keine aktiv</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">Über Ítalock</string>
+    <string name="settings_about">Über DeskUnlock</string>
     <string name="settings_about_sub">Danksagungen, Lizenz, technische Details und Protokolle</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">%d aktiv</item>
@@ -171,23 +171,23 @@
     <string name="main_tech_available">Verfügbar</string>
     <string name="main_tech_unavailable">Nicht verfügbar</string>
     <string name="main_export_failed">Die Protokolldatei konnte nicht erstellt werden.</string>
-    <string name="main_export_subject">Ítalock-Protokolle</string>
+    <string name="main_export_subject">DeskUnlock-Protokolle</string>
     <string name="main_export_chooser">Protokolle senden</string>
     <string name="main_export_no_app">Keine App zum Teilen der Datei.</string>
-    <string name="main_scan_prompt">Auf den Ítalock-QR-Code am Computer richten</string>
+    <string name="main_scan_prompt">Auf den DeskUnlock-QR-Code am Computer richten</string>
     <string name="main_pair_invalid_code">Ungültiger Code. Prüf ihn und versuch es noch einmal.</string>
     <string name="main_pair_searching">Suche nach dem Computer</string>
     <string name="main_pair_timeout">Das Koppeln hat zu lange gedauert. Prüf das Netzwerk und versuch es noch einmal.</string>
     <string name="main_pair_confirm">Bestätigen, um die Kopplung zu speichern</string>
-    <string name="main_pair_not_saved">Der Computer hat die Kopplung gespeichert, das Telefon aber nicht. Tippe noch einmal auf Bestätigen; wenn das nicht klappt, entferne dieses Telefon in Ítalock am Computer und kopple neu.</string>
+    <string name="main_pair_not_saved">Der Computer hat die Kopplung gespeichert, das Telefon aber nicht. Tippe noch einmal auf Bestätigen; wenn das nicht klappt, entferne dieses Telefon in DeskUnlock am Computer und kopple neu.</string>
     <string name="main_pair_bio_title">Kopplung mit %1$s speichern</string>
     <string name="main_paired_with">Gekoppelt mit %1$s</string>
-    <string name="main_pair_cancelled">%1$s Der Computer hat die Kopplung schon gespeichert: Tippe noch einmal auf Bestätigen oder entferne dieses Telefon in Ítalock am Computer.</string>
+    <string name="main_pair_cancelled">%1$s Der Computer hat die Kopplung schon gespeichert: Tippe noch einmal auf Bestätigen oder entferne dieses Telefon in DeskUnlock am Computer.</string>
     <string name="main_pair_cancelled_default">Bestätigung abgebrochen.</string>
 
     <string name="settings_language">Sprache</string>
     <string name="language_system">Automatisch (Systemsprache)</string>
-    <string name="update_available_title">Neue Ítalock-Version: %1$s</string>
+    <string name="update_available_title">Neue DeskUnlock-Version: %1$s</string>
     <string name="update_available_text">Tippen zum Herunterladen und Installieren.</string>
     <string name="update_download">Herunterladen</string>
 </resources>

@@ -48,7 +48,7 @@
     <string name="when_today">今天 %1$s</string>
     <string name="when_yesterday">昨天 %1$s</string>
     <string name="when_date">%2$s %1$s</string>
-    <string name="notif_service_title">Ítalock 运行中</string>
+    <string name="notif_service_title">DeskUnlock 运行中</string>
     <string name="notif_service_text">正在等待你的电脑发来请求</string>
     <string name="channel_status">后台服务</string>
     <string name="channel_prompt">解锁请求</string>
@@ -61,7 +61,7 @@
     <string name="home_settings_attention">设置（还有权限未允许）</string>
     <string name="home_notifications_off">通知已关闭：电脑的请求将不会显示。</string>
     <string name="home_empty_title">没有已配对的电脑</string>
-    <string name="home_empty_text">在电脑上安装 Ítalock，然后扫描它显示的二维码。</string>
+    <string name="home_empty_text">在电脑上安装 DeskUnlock，然后扫描它显示的二维码。</string>
     <string name="home_open_details">打开详情</string>
     <string name="home_needs_repair">请重新配对：保存的密码已丢失</string>
     <string name="home_waiting_for">正在等待 %1$s</string>
@@ -83,7 +83,7 @@
     <string name="settings_missing">尚需允许</string>
     <string name="settings_missing_notifications">通知：没有通知权限，电脑的请求将无法显示。</string>
     <string name="settings_missing_full_screen">全屏：让请求在手机锁定时也能显示。</string>
-    <string name="settings_missing_battery">省电：Android 可能会关闭 Ítalock。</string>
+    <string name="settings_missing_battery">省电：Android 可能会关闭 DeskUnlock。</string>
     <string name="settings_missing_battery_action">解除限制</string>
     <string name="settings_missing_bluetooth">Bluetooth：让电脑在没有网络时也能呼叫手机。</string>
     <string name="settings_section_requests">电脑请求</string>
@@ -128,7 +128,7 @@
     <string name="settings_experimental">实验性功能</string>
     <string name="settings_experimental_none">未开启</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">关于 Ítalock</string>
+    <string name="settings_about">关于 DeskUnlock</string>
     <string name="settings_about_sub">致谢、许可证、技术详情和日志</string>
     <plurals name="settings_experimental_on">
         <item quantity="other">已开启 %d 项</item>
@@ -154,22 +154,22 @@
     <string name="main_tech_available">可用</string>
     <string name="main_tech_unavailable">不可用</string>
     <string name="main_export_failed">无法生成日志文件。</string>
-    <string name="main_export_subject">Ítalock 日志</string>
+    <string name="main_export_subject">DeskUnlock 日志</string>
     <string name="main_export_chooser">发送日志</string>
     <string name="main_export_no_app">没有可用于分享文件的应用。</string>
-    <string name="main_scan_prompt">对准电脑上 Ítalock 显示的二维码</string>
+    <string name="main_scan_prompt">对准电脑上 DeskUnlock 显示的二维码</string>
     <string name="main_pair_invalid_code">代码无效。请检查后重试。</string>
     <string name="main_pair_searching">正在查找电脑</string>
     <string name="main_pair_timeout">配对超时。请检查网络后重试。</string>
     <string name="main_pair_confirm">请确认以保存配对</string>
-    <string name="main_pair_not_saved">电脑已保存配对，但手机没有。请点按“再次确认”；如果仍不行，请在电脑上的 Ítalock 中移除此手机，然后重新配对。</string>
+    <string name="main_pair_not_saved">电脑已保存配对，但手机没有。请点按“再次确认”；如果仍不行，请在电脑上的 DeskUnlock 中移除此手机，然后重新配对。</string>
     <string name="main_pair_bio_title">保存与 %1$s 的配对</string>
     <string name="main_paired_with">已与 %1$s 配对</string>
-    <string name="main_pair_cancelled">%1$s 电脑已保存配对：请点按“再次确认”，或在电脑上的 Ítalock 中移除此手机。</string>
+    <string name="main_pair_cancelled">%1$s 电脑已保存配对：请点按“再次确认”，或在电脑上的 DeskUnlock 中移除此手机。</string>
     <string name="main_pair_cancelled_default">已取消确认。</string>
     <string name="settings_language">语言</string>
     <string name="language_system">自动（系统语言）</string>
-    <string name="update_available_title">Ítalock 新版本：%1$s</string>
+    <string name="update_available_title">DeskUnlock 新版本：%1$s</string>
     <string name="update_available_text">点按即可下载并安装。</string>
     <string name="update_download">下载</string>
 </resources>

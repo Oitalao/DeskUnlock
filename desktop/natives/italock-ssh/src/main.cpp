@@ -525,7 +525,7 @@ int main(int argc, char *argv[]) {
     // Sem setuid (instalacao incompleta): ainda assim nao atrapalha o ssh
     if(argc >= 2 && std::string(argv[1]) != "adicionar" && std::string(argv[1]) != "listar" && std::string(argv[1]) != "remover")
       return AskOnTty(argv[1]);
-    fprintf(stderr, "%s\n", I18n::Tr("O italock-ssh não está instalado direito (falta permissão). Reinstale o Ítalock.").c_str());
+    fprintf(stderr, "%s\n", I18n::Tr("O italock-ssh não está instalado direito (falta permissão). Reinstale o DeskUnlock.").c_str());
     return 1;
   }
   {

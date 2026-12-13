@@ -8,7 +8,7 @@
     <string name="details_move_up">Sposta su nella lista</string>
     <string name="details_move_down">Sposta giù nella lista</string>
     <string name="details_tile">Usa nel riquadro rapido</string>
-    <string name="details_tile_sub">Il pulsante Ítalock delle impostazioni rapide controlla questo computer.</string>
+    <string name="details_tile_sub">Il pulsante DeskUnlock delle impostazioni rapide controlla questo computer.</string>
     <string name="details_wake">Accendi dalla rete</string>
     <string name="details_wake_sub">Solo sulla stessa rete, con il computer collegato via cavo e l\'opzione attiva su di esso.</string>
     <string name="details_mac">Indirizzo della scheda di rete via cavo</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Orologio Amazfit (chiamata finta)</string>
     <string name="exp_watch_sub">La richiesta compare sull\'orologio come una chiamata: ignorare sblocca, rifiutare nega. Fuori dal polso, l\'azione è bloccata. Serve Gadgetbridge Voz accoppiato all\'orologio. Rischio: chi ha il tuo orologio al polso può sbloccare.</string>
     <string name="exp_wear">Orologio Wear OS</string>
-    <string name="exp_wear_sub">La richiesta compare sull\'orologio (Galaxy Watch, Pixel Watch e altri) con Sblocca e Rifiuta; il riquadro blocca, sblocca e accende. Serve l\'app Ítalock sull\'orologio, con il blocco schermo attivo. Lontano dal telefono, passa per internet tramite Google. Rischio: chi ha il tuo orologio sbloccato può sbloccare.</string>
+    <string name="exp_wear_sub">La richiesta compare sull\'orologio (Galaxy Watch, Pixel Watch e altri) con Sblocca e Rifiuta; il riquadro blocca, sblocca e accende. Serve l\'app DeskUnlock sull\'orologio, con il blocco schermo attivo. Lontano dal telefono, passa per internet tramite Google. Rischio: chi ha il tuo orologio sbloccato può sbloccare.</string>
     <string name="exp_footer">Dopo averle attivate, scegli i computer nei dettagli di ciascuno. Disattivarle qui le disattiva per tutti.</string>
 
     <string name="pair_title">Accoppia computer</string>
     <string name="pair_step1_title">Sul computer</string>
-    <string name="pair_step1_text">Apri Ítalock e scegli di accoppiare un telefono: compare un QR code.</string>
+    <string name="pair_step1_text">Apri DeskUnlock e scegli di accoppiare un telefono: compare un QR code.</string>
     <string name="pair_step2_title">Stessa rete o Bluetooth</string>
     <string name="pair_step2_text">Entrambi sulla stessa rete, o collegati con il cavo USB. Per il Bluetooth, prima accoppia il telefono al computer.</string>
     <string name="pair_allow_bt">Consenti Bluetooth</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">Capisco il rischio</string>
     <string name="danger_turn_on_wait">Attiva (%1$d)</string>
 
-    <string name="diag_header">Log di Ítalock</string>
+    <string name="diag_header">Log di DeskUnlock</string>
     <string name="diag_generated">Generato il</string>
     <string name="diag_version">Versione</string>
     <string name="diag_device">Dispositivo</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">Ora sbagliata</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Quale computer controlla questo widget?</string>
-    <string name="widget_config_empty">Nessun computer accoppiato. Apri Ítalock e accoppiane uno prima.</string>
+    <string name="widget_config_empty">Nessun computer accoppiato. Apri DeskUnlock e accoppiane uno prima.</string>
 </resources>

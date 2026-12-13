@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Version=1.0
-Name=Ítalock
+Name=DeskUnlock
 Exec=run-app.sh
 Icon=italock
 Terminal=false

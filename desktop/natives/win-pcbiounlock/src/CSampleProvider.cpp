@@ -31,7 +31,7 @@ CSampleProvider::CSampleProvider()
   _link = std::make_shared<ProviderLink>();
   _link->provider = this;
 
-  AddFieldDescriptor(SFI_TILEIMAGE, CPFT_TILE_IMAGE, "Ítalock", CPFG_CREDENTIAL_PROVIDER_LOGO);
+  AddFieldDescriptor(SFI_TILEIMAGE, CPFT_TILE_IMAGE, "DeskUnlock", CPFG_CREDENTIAL_PROVIDER_LOGO);
   AddFieldDescriptor(SFI_USERNAME, CPFT_SMALL_TEXT, I18n::Tr("Usuário"));
   AddFieldDescriptor(SFI_MESSAGE, CPFT_SMALL_TEXT, I18n::Tr("Situação"));
   AddFieldDescriptor(SFI_PASSWORD, CPFT_PASSWORD_TEXT, I18n::Get("password"));

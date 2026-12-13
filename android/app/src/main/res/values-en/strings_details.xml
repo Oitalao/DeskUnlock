@@ -8,7 +8,7 @@
     <string name="details_move_up">Move up</string>
     <string name="details_move_down">Move down</string>
     <string name="details_tile">Use in the Quick Settings tile</string>
-    <string name="details_tile_sub">The Ítalock button in Quick Settings controls this computer.</string>
+    <string name="details_tile_sub">The DeskUnlock button in Quick Settings controls this computer.</string>
     <string name="details_wake">Power on over the network</string>
     <string name="details_wake_sub">Only on the same network, with the computer on a cable and the option turned on in it.</string>
     <string name="details_mac">Wired network card address</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Amazfit watch (fake call)</string>
     <string name="exp_watch_sub">The request shows up on the watch as a call: ignore unlocks, decline denies. When the watch is off the wrist, the action is blocked. Requires Gadgetbridge Voz paired with the watch. Risk: anyone wearing your watch can unlock.</string>
     <string name="exp_wear">Wear OS watch</string>
-    <string name="exp_wear_sub">The request shows up on the watch (Galaxy Watch, Pixel Watch and others) with Unlock and Deny; the tile locks, unlocks and powers on. Requires the Ítalock app on the watch with its screen lock turned on. Away from the phone, it goes through Google\'s internet service. Risk: anyone with your unlocked watch can unlock.</string>
+    <string name="exp_wear_sub">The request shows up on the watch (Galaxy Watch, Pixel Watch and others) with Unlock and Deny; the tile locks, unlocks and powers on. Requires the DeskUnlock app on the watch with its screen lock turned on. Away from the phone, it goes through Google\'s internet service. Risk: anyone with your unlocked watch can unlock.</string>
     <string name="exp_footer">After turning one on, choose the computers in each computer\'s details. Turning it off here turns it off for all.</string>
 
     <string name="pair_title">Pair computer</string>
     <string name="pair_step1_title">On the computer</string>
-    <string name="pair_step1_text">Open Ítalock and choose to pair a phone: a QR code appears.</string>
+    <string name="pair_step1_text">Open DeskUnlock and choose to pair a phone: a QR code appears.</string>
     <string name="pair_step2_title">Same network or Bluetooth</string>
     <string name="pair_step2_text">Both on the same network, or connected by USB cable. For Bluetooth, pair the phone with the computer first.</string>
     <string name="pair_allow_bt">Allow Bluetooth</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">I understand the risk</string>
     <string name="danger_turn_on_wait">Turn on (%1$d)</string>
 
-    <string name="diag_header">Ítalock logs</string>
+    <string name="diag_header">DeskUnlock logs</string>
     <string name="diag_generated">Generated on</string>
     <string name="diag_version">Version</string>
     <string name="diag_device">Device</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">Clock is off</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Which computer does this widget control?</string>
-    <string name="widget_config_empty">No paired computers. Open Ítalock and pair one first.</string>
+    <string name="widget_config_empty">No paired computers. Open DeskUnlock and pair one first.</string>
 </resources>

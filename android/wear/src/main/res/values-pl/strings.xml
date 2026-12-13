@@ -14,9 +14,9 @@
     <string name="action_deny">Odrzuć</string>
     <string name="close">Zamknij</string>
 
-    <string name="phone_missing_long">Nie znaleziono telefonu. Otwórz Ítalock na telefonie i włącz Zegarek z Wear OS w funkcjach eksperymentalnych.</string>
-    <string name="open_on_phone">Otwórz Ítalock na telefonie</string>
-    <string name="phone_missing">Nie znaleziono telefonu. Otwórz Ítalock na telefonie.</string>
+    <string name="phone_missing_long">Nie znaleziono telefonu. Otwórz DeskUnlock na telefonie i włącz Zegarek z Wear OS w funkcjach eksperymentalnych.</string>
+    <string name="open_on_phone">Otwórz DeskUnlock na telefonie</string>
+    <string name="phone_missing">Nie znaleziono telefonu. Otwórz DeskUnlock na telefonie.</string>
     <string name="tile_sending">%1$s: wysyłanie</string>
 
     <string name="sending">Wysyłanie</string>

@@ -23,7 +23,7 @@ object Diagnostics {
     fun write(context: Context): File {
         val dir = File(context.cacheDir, "diagnostico").apply { mkdirs() }
         File(dir, "italock-registros.txt").delete() // nome antigo
-        val file = File(dir, "ItalockRegistros.txt")
+        val file = File(dir, "DeskUnlockLogs.txt")
         file.writeText(build(context))
         return file
     }

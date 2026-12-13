@@ -8,7 +8,7 @@
     <string name="details_move_up">Выше в списке</string>
     <string name="details_move_down">Ниже в списке</string>
     <string name="details_tile">Использовать в быстрых настройках</string>
-    <string name="details_tile_sub">Кнопка Ítalock в быстрых настройках управляет этим компьютером.</string>
+    <string name="details_tile_sub">Кнопка DeskUnlock в быстрых настройках управляет этим компьютером.</string>
     <string name="details_wake">Включение по сети</string>
     <string name="details_wake_sub">Только в той же сети, если компьютер подключён кабелем и на нём включена эта функция.</string>
     <string name="details_mac">Адрес проводной сетевой карты</string>
@@ -88,11 +88,11 @@
     <string name="exp_watch">Часы Amazfit (ложный звонок)</string>
     <string name="exp_watch_sub">Запрос приходит на часы как звонок: если не отвечать, компьютер разблокируется, если отклонить, будет отказ. Если часы сняты, действие блокируется. Нужен Gadgetbridge Voz, привязанный к часам. Риск: разблокировать может любой, на ком надеты ваши часы.</string>
     <string name="exp_wear">Часы Wear OS</string>
-    <string name="exp_wear_sub">Запрос появляется на часах (Galaxy Watch, Pixel Watch и другие) с кнопками «Разблокировать» и «Отклонить»; карточка на часах блокирует, разблокирует и включает компьютер. Нужно приложение Ítalock на часах и включённая на них блокировка экрана. Вдали от телефона работает через интернет Google. Риск: разблокировать может любой, у кого ваши разблокированные часы.</string>
+    <string name="exp_wear_sub">Запрос появляется на часах (Galaxy Watch, Pixel Watch и другие) с кнопками «Разблокировать» и «Отклонить»; карточка на часах блокирует, разблокирует и включает компьютер. Нужно приложение DeskUnlock на часах и включённая на них блокировка экрана. Вдали от телефона работает через интернет Google. Риск: разблокировать может любой, у кого ваши разблокированные часы.</string>
     <string name="exp_footer">После включения выберите компьютеры в сведениях каждого из них. Если выключить здесь, функция отключится для всех.</string>
     <string name="pair_title">Привязать компьютер</string>
     <string name="pair_step1_title">На компьютере</string>
-    <string name="pair_step1_text">Откройте Ítalock и выберите привязку телефона: появится QR-код.</string>
+    <string name="pair_step1_text">Откройте DeskUnlock и выберите привязку телефона: появится QR-код.</string>
     <string name="pair_step2_title">Одна сеть или Bluetooth</string>
     <string name="pair_step2_text">Оба устройства в одной сети или соединены USB-кабелем. Для Bluetooth сначала подключите телефон к компьютеру по Bluetooth.</string>
     <string name="pair_allow_bt">Разрешить Bluetooth</string>
@@ -109,7 +109,7 @@
     <string name="danger_scope">Действует только для кнопки «Разблокировать» на телефоне (приложение, виджет, быстрые настройки и ярлыки значка). Когда кто-то работает за компьютером, телефон по-прежнему запрашивает подтверждение.</string>
     <string name="danger_understood">Я понимаю риск</string>
     <string name="danger_turn_on_wait">Включить (%1$d)</string>
-    <string name="diag_header">Журналы Ítalock</string>
+    <string name="diag_header">Журналы DeskUnlock</string>
     <string name="diag_generated">Создано</string>
     <string name="diag_version">Версия</string>
     <string name="diag_device">Устройство</string>
@@ -148,5 +148,5 @@
     <string name="widget_clock_off">Неверное время</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Каким компьютером управляет этот виджет?</string>
-    <string name="widget_config_empty">Нет привязанных компьютеров. Сначала откройте Ítalock и привяжите компьютер.</string>
+    <string name="widget_config_empty">Нет привязанных компьютеров. Сначала откройте DeskUnlock и привяжите компьютер.</string>
 </resources>

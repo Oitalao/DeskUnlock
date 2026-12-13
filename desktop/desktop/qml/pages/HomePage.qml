@@ -67,7 +67,7 @@ Item {
             Layout.alignment: Qt.AlignHCenter
             spacing: 8
             Text {
-                text: "Ítalock"
+                text: "DeskUnlock"
                 color: Theme.text
                 font.family: Theme.fontFamily
                 font.pixelSize: Theme.titleSize
@@ -95,7 +95,7 @@ Item {
             }
         }
 
-        // Versão nova do Ítalock
+        // Versão nova do DeskUnlock
         Rectangle {
             visible: page.updateVersion !== ""
             Layout.fillWidth: true
@@ -114,7 +114,7 @@ Item {
                 spacing: 12
                 Text {
                     Layout.fillWidth: true
-                    text: qsTr("Versão nova do Ítalock: %1. Baixe e instale por cima; os celulares pareados continuam.").arg(page.updateVersion)
+                    text: qsTr("Versão nova do DeskUnlock: %1. Baixe e instale por cima; os celulares pareados continuam.").arg(page.updateVersion)
                     color: Theme.amberText
                     font.family: Theme.fontFamily
                     font.pixelSize: Theme.smallSize
@@ -162,7 +162,7 @@ Item {
                     spacing: 2
                     Text {
                         Layout.fillWidth: true
-                        text: qsTr("Tela de bloqueio protegida pelo Ítalock")
+                        text: qsTr("Tela de bloqueio protegida pelo DeskUnlock")
                         color: Theme.text
                         font.family: Theme.fontFamily
                         font.pixelSize: Theme.bodySize
@@ -184,7 +184,7 @@ Item {
                     id: protectionToggle
                     Layout.alignment: Qt.AlignVCenter
                     checked: page.protectionOn
-                    Accessible.name: qsTr("Tela de bloqueio protegida pelo Ítalock")
+                    Accessible.name: qsTr("Tela de bloqueio protegida pelo DeskUnlock")
                     onToggled: {
                         let want = checked;
                         checked = Qt.binding(() => page.protectionOn); // só muda depois de aplicar

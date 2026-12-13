@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">Desbloquear %1$s</string>
     <string name="shortcut_lock">Bloquear %1$s</string>
-    <string name="shortcut_removed">Computadora quitada de Ítalock</string>
+    <string name="shortcut_removed">Computadora quitada de DeskUnlock</string>
 
     <string name="quick_confirm_lock_title">¿Bloquear %1$s?</string>
 

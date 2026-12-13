@@ -127,7 +127,7 @@ QString MainWindow::GetHostName() {
 }
 
 // Italock: endereco do codigo do programa (GPL). Unico lugar a mudar quando o projeto for para o GitHub.
-static constexpr auto ITALOCK_SOURCE_URL = "https://github.com/Oitalao/Italock";
+static constexpr auto ITALOCK_SOURCE_URL = "https://github.com/Oitalao/DeskUnlock";
 
 void MainWindow::CheckUpdate() {
   QPointer<MainWindow> self(this);

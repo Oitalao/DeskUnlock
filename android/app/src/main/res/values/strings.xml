@@ -7,7 +7,7 @@
   strings_service.xml (serviço, notificações, confirmação, erros do computador), strings_wear.xml (relógio).
 -->
 <resources>
-    <string name="app_name" translatable="false">Ítalock</string>
+    <string name="app_name" translatable="false">DeskUnlock</string>
     <string name="widget_description">Travar, destravar e ligar um computador</string>
 
     <!-- Comuns -->
@@ -72,7 +72,7 @@
     <string name="when_date">%2$s às %1$s</string>
 
     <!-- Serviço -->
-    <string name="notif_service_title">Ítalock ativo</string>
+    <string name="notif_service_title">DeskUnlock ativo</string>
     <string name="notif_service_text">Esperando pedidos dos seus computadores</string>
     <string name="channel_status">Serviço ativo</string>
     <string name="channel_prompt">Pedidos de desbloqueio</string>
@@ -91,7 +91,7 @@
     <string name="home_settings_attention">Configurações (falta permitir algo)</string>
     <string name="home_notifications_off">Notificações desligadas: os pedidos do computador não vão aparecer.</string>
     <string name="home_empty_title">Nenhum computador pareado</string>
-    <string name="home_empty_text">Instale o Ítalock no computador e leia o QR code que ele mostra.</string>
+    <string name="home_empty_text">Instale o DeskUnlock no computador e leia o QR code que ele mostra.</string>
     <string name="home_open_details">Abrir detalhes</string>
     <string name="home_needs_repair">Pareie de novo: a senha guardada se perdeu</string>
     <!-- Leitor de tela: botão ocupado enquanto o pedido anda. %1$s = computador. -->
@@ -125,7 +125,7 @@
     <string name="settings_missing">Falta permitir</string>
     <string name="settings_missing_notifications">Notificações: sem elas, os pedidos do computador não aparecem.</string>
     <string name="settings_missing_full_screen">Tela cheia: para o pedido aparecer com o celular bloqueado.</string>
-    <string name="settings_missing_battery">Economia de bateria: o Android pode fechar o Ítalock.</string>
+    <string name="settings_missing_battery">Economia de bateria: o Android pode fechar o DeskUnlock.</string>
     <!-- Botão: liberar o app da economia de bateria. -->
     <string name="settings_missing_battery_action">Liberar</string>
     <string name="settings_missing_bluetooth">Bluetooth: para o computador chamar o celular sem rede.</string>
@@ -154,7 +154,7 @@
     <string name="settings_section_lock">Travar</string>
     <string name="settings_confirm_lock">Pedir confirmação antes de travar</string>
     <string name="settings_confirm_lock_sub">Pergunta antes de travar por app, widget, atalhos, tag, relógio ou notificação.</string>
-    <!-- Atalho rápido = botão do Ítalock nos ajustes rápidos (barra de notificações). -->
+    <!-- Atalho rápido = botão do DeskUnlock nos ajustes rápidos (barra de notificações). -->
     <string name="settings_tile">Atalho rápido</string>
     <!-- %1$s = nome do computador ou "nenhum computador". -->
     <string name="settings_tile_controls">Controla: %1$s</string>
@@ -181,7 +181,7 @@
     <string name="settings_experimental_none">Nenhum ligado</string>
     <!-- Etiqueta de recurso em teste. -->
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">Sobre o Ítalock</string>
+    <string name="settings_about">Sobre o DeskUnlock</string>
     <string name="settings_about_sub">Créditos, licença, detalhes técnicos e registros</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">%d ligado</item>
@@ -212,27 +212,27 @@
     <string name="main_tech_available">Disponíveis</string>
     <string name="main_tech_unavailable">Indisponíveis</string>
     <string name="main_export_failed">Não deu para gerar o arquivo de registros.</string>
-    <string name="main_export_subject">Registros do Ítalock</string>
+    <string name="main_export_subject">Registros do DeskUnlock</string>
     <string name="main_export_chooser">Enviar registros</string>
     <string name="main_export_no_app">Nenhum app para compartilhar o arquivo.</string>
     <!-- Pareamento -->
-    <string name="main_scan_prompt">Aponte para o QR code do Ítalock no computador</string>
+    <string name="main_scan_prompt">Aponte para o QR code do DeskUnlock no computador</string>
     <string name="main_pair_invalid_code">Código inválido. Confira e tente de novo.</string>
     <string name="main_pair_searching">Procurando o computador</string>
     <string name="main_pair_timeout">O pareamento demorou demais. Confira a rede e tente de novo.</string>
     <string name="main_pair_confirm">Confirme para guardar o pareamento</string>
-    <string name="main_pair_not_saved">O computador guardou o pareamento, mas o celular não. Toque em Confirmar de novo; se não der, remova este celular no Ítalock do computador e pareie outra vez.</string>
+    <string name="main_pair_not_saved">O computador guardou o pareamento, mas o celular não. Toque em Confirmar de novo; se não der, remova este celular no DeskUnlock do computador e pareie outra vez.</string>
     <!-- %1$s = nome do computador (como ele se chama no PC). -->
     <string name="main_pair_bio_title">Guardar pareamento com %1$s</string>
     <string name="main_paired_with">Pareado com %1$s</string>
     <!-- %1$s = motivo (ex.: "Confirmação cancelada."). -->
-    <string name="main_pair_cancelled">%1$s O computador já guardou o pareamento: toque em Confirmar de novo, ou remova este celular no Ítalock do computador.</string>
+    <string name="main_pair_cancelled">%1$s O computador já guardou o pareamento: toque em Confirmar de novo, ou remova este celular no DeskUnlock do computador.</string>
     <string name="main_pair_cancelled_default">Confirmação cancelada.</string>
 
     <!-- Idioma -->
     <string name="settings_language">Idioma</string>
     <string name="language_system">Automático (idioma do sistema)</string>
-    <string name="update_available_title">Versão nova do Ítalock: %1$s</string>
+    <string name="update_available_title">Versão nova do DeskUnlock: %1$s</string>
     <string name="update_available_text">Toque para baixar e instalar.</string>
     <string name="update_download">Baixar</string>
 </resources>

@@ -1,16 +1,18 @@
-[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · **Русский** · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
+[English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · **Русский** · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Значок Ítalock">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Значок DeskUnlock">
 
-# Ítalock
+# DeskUnlock
+
+<sub>Раньше назывался Ítalock.</sub>
 
 **Разблокируйте компьютер отпечатком пальца на телефоне.**
 
 Вместо того чтобы каждый раз вводить пароль, компьютер отправляет запрос на ваш телефон Android, а вы подтверждаете его отпечатком пальца или лицом. С телефона можно и заблокировать компьютер одним касанием, рядом с ним или издалека.
 
-[![Версия](https://img.shields.io/github/v/release/Oitalao/Italock?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
+[![Версия](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
 [![Лицензия GPL 3.0](https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-GPL%203.0-003399)](LICENSE)
 ![Windows, Linux и Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-555)
 
@@ -22,11 +24,11 @@
 
 | Где | Файл | Работает на |
 | --- | --- | --- |
-| 💻 **Компьютер с Windows** | [**Скачать ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 и 11 (64 бита) |
-| 📱 **Телефон Android** | [**Скачать Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 или новее |
-| 🐧 Компьютер с Linux | [Скачать ItalockLinux.run](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 или новее |
+| 💻 **Компьютер с Windows** | [**Скачать DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 и 11 (64 бита) |
+| 📱 **Телефон Android** | [**Скачать DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 или новее |
+| 🐧 Компьютер с Linux | [Скачать DeskUnlockLinux.run](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 или новее |
 
-Всё бесплатно, без рекламы, без регистрации и без обязательного интернета. Предыдущие версии лежат на странице [выпусков](https://github.com/Oitalao/Italock/releases).
+Всё бесплатно, без рекламы, без регистрации и без обязательного интернета. Предыдущие версии лежат на странице [выпусков](https://github.com/Oitalao/DeskUnlock/releases).
 
 ## Что умеет
 
@@ -34,12 +36,12 @@
 - 🔒 **Блокирует компьютер с телефона**: из приложения, виджетом на главном экране, кнопкой в шторке уведомлений или прикосновением телефона к NFC-метке.
 - 🛜 **Работает по Wi-Fi, USB-кабелю или Bluetooth.** Издалека тоже работает, через [Tailscale](https://tailscale.com/), бесплатную частную сеть.
 - 🖥️ **Несколько компьютеров на одном телефоне** и несколько телефонов на одном компьютере, без ограничений.
-- 🔑 **Ваш пароль продолжает работать.** Ítalock просто ускоряет вход. Если телефон разрядился или далеко, введите пароль как обычно.
+- 🔑 **Ваш пароль продолжает работать.** DeskUnlock просто ускоряет вход. Если телефон разрядился или далеко, введите пароль как обычно.
 - 🌐 **Доступен на 13 языках.** Программа открывается на португальском; чтобы сменить язык, откройте **Configurações** (Настройки) и выберите **Idioma** (Язык), на компьютере и на телефоне. По умолчанию тёмная тема, есть и светлая.
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="Главный экран Ítalock в Windows">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Настройки Ítalock в Windows">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="Главный экран DeskUnlock в Windows">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Настройки DeskUnlock в Windows">
 </p>
 <p align="center">
   <img src="docs/prints/celular-inicio.png" width="45%" alt="Приложение на телефоне с двумя сопряжёнными компьютерами">
@@ -54,26 +56,26 @@
 
 ### 1. На компьютере (Windows)
 
-1. Скачайте [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) и откройте файл.
+1. Скачайте [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) и откройте файл.
 2. Windows может показать сообщение **«Система Windows защитила ваш компьютер»**. Оно появляется для программ, которые не платят за цифровую подпись Microsoft. Нажмите **Подробнее**, а затем **Выполнить в любом случае**.
 3. Нажмите **Да**, когда Windows попросит разрешение, и пройдите установку до конца.
-4. Ítalock откроется сам и покажет значок рядом с часами.
+4. DeskUnlock откроется сам и покажет значок рядом с часами.
 
 > [!IMPORTANT]
 > **Вы входите в Windows с учётной записью Microsoft (той, что с адресом электронной почты)?** Тогда Windows должна принимать пароль, а не только PIN или лицо. Откройте **Параметры › Учётные записи › Варианты входа** и **отключите** параметр *«Для повышения безопасности разрешить вход с помощью Windows Hello только для учётных записей Майкрософт на этом устройстве»*. Если вы никогда не создавали пароль для этой учётной записи, создайте его на [account.microsoft.com](https://account.microsoft.com/security).
 
 ### 2. На телефоне (Android)
 
-1. На телефоне скачайте [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) и нажмите на скачанный файл.
+1. На телефоне скачайте [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) и нажмите на скачанный файл.
 2. Если Android сообщит, что не может устанавливать приложения из этого источника, нажмите **Настройки**, включите **Разрешить установку из этого источника** и вернитесь назад.
 3. Если появится предупреждение Google Play Защиты, нажмите **Подробнее** и **Всё равно установить**. Оно появляется для любого приложения не из Play Маркета.
-4. Откройте Ítalock и разрешите уведомления. В **Настройках** нажмите **Разрешить** / **Снять ограничение** у каждого пункта в разделе *Нужно разрешить*, чтобы Android не закрывал приложение.
+4. Откройте DeskUnlock и разрешите уведомления. В **Настройках** нажмите **Разрешить** / **Снять ограничение** у каждого пункта в разделе *Нужно разрешить*, чтобы Android не закрывал приложение.
 
 ### 3. Связать телефон с компьютером (один раз)
 
 1. Подключите компьютер и телефон **к одной сети Wi-Fi** (или соедините их USB-кабелем).
-2. На компьютере откройте Ítalock и нажмите **Связать телефон**. Появится QR-код.
-3. На телефоне откройте Ítalock, нажмите **+**, затем **Сканировать QR-код**. Наведите камеру на экран компьютера.
+2. На компьютере откройте DeskUnlock и нажмите **Связать телефон**. Появится QR-код.
+3. На телефоне откройте DeskUnlock, нажмите **+**, затем **Сканировать QR-код**. Наведите камеру на экран компьютера.
 4. Готово. Компьютер появится на экране телефона.
 
 <p align="center">
@@ -84,9 +86,9 @@
 
 **Чтобы разблокировать:** когда компьютер заблокирован, нажмите любую клавишу. На телефон придёт уведомление; нажмите на него и подтвердите отпечатком пальца или лицом. Компьютер разблокируется сам.
 
-Можно разблокировать и **прямо с телефона**, не подходя к компьютеру: откройте Ítalock и нажмите **Разблокировать** на карточке компьютера.
+Можно разблокировать и **прямо с телефона**, не подходя к компьютеру: откройте DeskUnlock и нажмите **Разблокировать** на карточке компьютера.
 
-**Чтобы заблокировать:** нажмите **Заблокировать** в приложении. Если хотите, добавьте виджет Ítalock на главный экран или кнопку в шторку уведомлений (опустите шторку, нажмите на карандаш и перетащите Ítalock).
+**Чтобы заблокировать:** нажмите **Заблокировать** в приложении. Если хотите, добавьте виджет DeskUnlock на главный экран или кнопку в шторку уведомлений (опустите шторку, нажмите на карандаш и перетащите DeskUnlock).
 
 ## Частые вопросы
 
@@ -100,7 +102,7 @@
 <details>
 <summary><b>А если я потеряю телефон или он разрядится?</b></summary>
 
-Введите пароль как обычно. Ítalock никогда не убирает пароль, PIN или Windows Hello с экрана входа: он только добавляет ещё один вариант. Если вы потеряли телефон, откройте Ítalock на компьютере и удалите этот телефон из списка.
+Введите пароль как обычно. DeskUnlock никогда не убирает пароль, PIN или Windows Hello с экрана входа: он только добавляет ещё один вариант. Если вы потеряли телефон, откройте DeskUnlock на компьютере и удалите этот телефон из списка.
 
 </details>
 
@@ -108,15 +110,15 @@
 <summary><b>Уведомление не приходит на телефон.</b></summary>
 
 - Проверьте, что оба устройства в одной сети Wi-Fi или что Bluetooth включён на обоих.
-- На телефоне откройте Ítalock › **Настройки** и разрешите всё, что указано в *Нужно разрешить*, особенно **экономию заряда**. Некоторые телефоны (Xiaomi, Samsung, Motorola) закрывают приложения в фоне; найдите «Ítalock» в настройках батареи устройства и выберите **Без ограничений**.
-- Если на компьютере есть антивирус или брандмауэр, разрешите в нём Ítalock.
+- На телефоне откройте DeskUnlock › **Настройки** и разрешите всё, что указано в *Нужно разрешить*, особенно **экономию заряда**. Некоторые телефоны (Xiaomi, Samsung, Motorola) закрывают приложения в фоне; найдите «DeskUnlock» в настройках батареи устройства и выберите **Без ограничений**.
+- Если на компьютере есть антивирус или брандмауэр, разрешите в нём DeskUnlock.
 
 </details>
 
 <details>
 <summary><b>Работает ли издалека, вне дома?</b></summary>
 
-Да, с [Tailscale](https://tailscale.com/download), это бесплатно. Установите Tailscale на компьютер и на телефон и войдите в один и тот же аккаунт на обоих. После этого Ítalock найдёт компьютер откуда угодно.
+Да, с [Tailscale](https://tailscale.com/download), это бесплатно. Установите Tailscale на компьютер и на телефон и войдите в один и тот же аккаунт на обоих. После этого DeskUnlock найдёт компьютер откуда угодно.
 
 </details>
 
@@ -130,8 +132,8 @@
 <details>
 <summary><b>Как удалить?</b></summary>
 
-- **Windows:** Параметры › Приложения › Ítalock › Удалить. Программа спросит, удалить ли также сопряжённые телефоны.
-- **Linux:** `sudo sh ItalockLinux.run --desinstalar`
+- **Windows:** Параметры › Приложения › DeskUnlock › Удалить. Программа спросит, удалить ли также сопряжённые телефоны.
+- **Linux:** `sudo sh DeskUnlockLinux.run --desinstalar`
 - **Android:** как любое другое приложение.
 
 </details>
@@ -141,10 +143,10 @@
 Установщик для Linux состоит из одного файла. В терминале, в папке, куда он был скачан:
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
-В Linux Ítalock отвечает за **экранную заставку** (экран, который появляется при блокировке компьютера). Вход в систему, `sudo` и SSH по-прежнему работают только с паролем.
+В Linux DeskUnlock отвечает за **экранную заставку** (экран, который появляется при блокировке компьютера). Вход в систему, `sudo` и SSH по-прежнему работают только с паролем.
 
 | Окружение | Разблокировать с телефона | Заблокировать с телефона |
 | --- | :---: | :---: |
@@ -157,7 +159,7 @@ sudo sh ItalockLinux.run
 
 - **Автоматическая разблокировка рядом**, по Bluetooth или в той же сети.
 - **Разблокировка из уведомления**, не открывая приложение.
-- **Часы Wear OS** (Galaxy Watch, Pixel Watch и другие): запрос появляется на часах. Нужно установить на часы [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk).
+- **Часы Wear OS** (Galaxy Watch, Pixel Watch и другие): запрос появляется на часах. Нужно установить на часы [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk).
 
 ## Для разработчиков
 

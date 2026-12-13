@@ -3,7 +3,7 @@
     <string name="wearmsg_your_computer">Tu computadora</string>
     <string name="wearmsg_computer">Computadora</string>
     <string name="wearmsg_computer_n">Computadora %1$d</string>
-    <string name="wearmsg_feature_off">Activa Reloj Wear OS en las funciones experimentales de Ítalock en el teléfono.</string>
+    <string name="wearmsg_feature_off">Activa Reloj Wear OS en las funciones experimentales de DeskUnlock en el teléfono.</string>
     <string name="wearmsg_pc_not_found">No se encontró la computadora en el teléfono.</string>
     <string name="wearmsg_pc_off">Reloj desactivado para %1$s. Actívalo en sus detalles en el teléfono.</string>
     <string name="wearmsg_confirm_on_phone">Confirma en el teléfono.</string>

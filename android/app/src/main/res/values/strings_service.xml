@@ -56,7 +56,7 @@
     <!-- Atalhos do ícone do app. %1$s = nome do computador. -->
     <string name="shortcut_unlock">Destravar %1$s</string>
     <string name="shortcut_lock">Travar %1$s</string>
-    <string name="shortcut_removed">Computador removido do Ítalock</string>
+    <string name="shortcut_removed">Computador removido do DeskUnlock</string>
 
     <!-- Tela transparente (atalho, widget, tag). %1$s = nome do computador. -->
     <string name="quick_confirm_lock_title">Travar %1$s?</string>

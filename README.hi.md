@@ -1,16 +1,18 @@
-[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **हिन्दी** · [العربية](README.ar.md)
+[English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **हिन्दी** · [العربية](README.ar.md)
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Ítalock का आइकन">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="DeskUnlock का आइकन">
 
-# Ítalock
+# DeskUnlock
+
+<sub>पहले इसका नाम Ítalock था।</sub>
 
 **फ़ोन के फ़िंगरप्रिंट से कंप्यूटर अनलॉक करें।**
 
 हर बार पासवर्ड टाइप करने के बजाय, कंप्यूटर आपके Android फ़ोन से पूछता है और आप फ़िंगरप्रिंट या चेहरे से पुष्टि करते हैं। फ़ोन से आप एक टैप में कंप्यूटर लॉक भी कर सकते हैं, चाहे पास हों या दूर।
 
-[![संस्करण](https://img.shields.io/github/v/release/Oitalao/Italock?label=%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
+[![संस्करण](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
 [![लाइसेंस GPL 3.0](https://img.shields.io/badge/%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8-GPL%203.0-003399)](LICENSE)
 ![Windows, Linux और Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4-555)
 
@@ -22,11 +24,11 @@
 
 | कहाँ | फ़ाइल | किस पर चलता है |
 | --- | --- | --- |
-| 💻 **Windows कंप्यूटर** | [**ItalockWindows.exe डाउनलोड करें**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 और 11 (64 बिट) |
-| 📱 **Android फ़ोन** | [**Italock.apk डाउनलोड करें**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 या नया |
-| 🐧 Linux कंप्यूटर | [ItalockLinux.run डाउनलोड करें](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 या नए |
+| 💻 **Windows कंप्यूटर** | [**DeskUnlockWindows.exe डाउनलोड करें**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 और 11 (64 बिट) |
+| 📱 **Android फ़ोन** | [**DeskUnlock.apk डाउनलोड करें**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 या नया |
+| 🐧 Linux कंप्यूटर | [DeskUnlockLinux.run डाउनलोड करें](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 या नए |
 
-सब कुछ मुफ़्त है: कोई विज्ञापन नहीं, कोई रजिस्ट्रेशन नहीं और इंटरनेट ज़रूरी नहीं। पुराने संस्करण [रिलीज़](https://github.com/Oitalao/Italock/releases) पेज पर हैं।
+सब कुछ मुफ़्त है: कोई विज्ञापन नहीं, कोई रजिस्ट्रेशन नहीं और इंटरनेट ज़रूरी नहीं। पुराने संस्करण [रिलीज़](https://github.com/Oitalao/DeskUnlock/releases) पेज पर हैं।
 
 ## यह क्या करता है
 
@@ -34,12 +36,12 @@
 - 🔒 **फ़ोन से कंप्यूटर लॉक करता है**: ऐप से, होम स्क्रीन के विजेट से, नोटिफ़िकेशन पैनल के शॉर्टकट से, या फ़ोन को किसी NFC टैग से छूकर।
 - 🛜 **Wi-Fi, USB केबल या Bluetooth से चलता है।** दूर से भी चलता है, [Tailscale](https://tailscale.com/) के ज़रिए, जो एक मुफ़्त निजी नेटवर्क है।
 - 🖥️ **एक फ़ोन पर कई कंप्यूटर**, और एक कंप्यूटर पर कई फ़ोन, बिना किसी सीमा के।
-- 🔑 **आपका पासवर्ड पहले की तरह काम करता है।** Ítalock बस अंदर जाने का एक तेज़ तरीका है। अगर फ़ोन की बैटरी खत्म हो या फ़ोन दूर हो, तो हमेशा की तरह पासवर्ड टाइप कर दें।
+- 🔑 **आपका पासवर्ड पहले की तरह काम करता है।** DeskUnlock बस अंदर जाने का एक तेज़ तरीका है। अगर फ़ोन की बैटरी खत्म हो या फ़ोन दूर हो, तो हमेशा की तरह पासवर्ड टाइप कर दें।
 - 🌐 **13 भाषाओं में उपलब्ध।** प्रोग्राम शुरू में पुर्तगाली में खुलता है; भाषा बदलने के लिए कंप्यूटर और फ़ोन दोनों पर **Configurações** (सेटिंग्स) खोलें और **Idioma** (भाषा) चुनें। डिफ़ॉल्ट रूप से डार्क थीम, लाइट थीम का विकल्प भी है।
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="Windows पर Ítalock की होम स्क्रीन">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Windows पर Ítalock की सेटिंग्स">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="Windows पर DeskUnlock की होम स्क्रीन">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Windows पर DeskUnlock की सेटिंग्स">
 </p>
 <p align="center">
   <img src="docs/prints/celular-inicio.png" width="45%" alt="फ़ोन पर ऐप, जिसमें दो कंप्यूटर पेयर हैं">
@@ -54,26 +56,26 @@
 
 ### 1. कंप्यूटर पर (Windows)
 
-1. [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) डाउनलोड करें और फ़ाइल खोलें।
+1. [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) डाउनलोड करें और फ़ाइल खोलें।
 2. Windows यह संदेश दिखा सकता है: **"Windows ने आपके PC को सुरक्षित किया"**। यह उन प्रोग्रामों के लिए आता है जो Microsoft के डिजिटल हस्ताक्षर के लिए भुगतान नहीं करते। **अधिक जानकारी** पर क्लिक करें और फिर **फिर भी चलाएँ** पर।
 3. जब Windows अनुमति माँगे तो **हाँ** पर क्लिक करें और इंस्टॉलर को अंत तक पूरा करें।
-4. Ítalock अपने आप खुल जाता है और घड़ी के पास उसका आइकन दिखता है।
+4. DeskUnlock अपने आप खुल जाता है और घड़ी के पास उसका आइकन दिखता है।
 
 > [!IMPORTANT]
 > **क्या आप Windows में Microsoft खाते (ईमेल वाले खाते) से साइन इन करते हैं?** तब Windows को सिर्फ़ PIN या चेहरा नहीं, पासवर्ड भी स्वीकार करना होगा। **सेटिंग्स › खाते › साइन इन विकल्प** खोलें और *"बेहतर सुरक्षा के लिए, इस डिवाइस पर Microsoft खातों के लिए केवल Windows Hello साइन इन की अनुमति दें"* विकल्प को **बंद** करें। अगर आपने खाते के लिए कभी पासवर्ड नहीं बनाया, तो [account.microsoft.com](https://account.microsoft.com/security) पर बना लें।
 
 ### 2. फ़ोन पर (Android)
 
-1. फ़ोन पर [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) डाउनलोड करें और डाउनलोड हुई फ़ाइल पर टैप करें।
+1. फ़ोन पर [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) डाउनलोड करें और डाउनलोड हुई फ़ाइल पर टैप करें।
 2. अगर Android बताए कि वह इस स्रोत से ऐप इंस्टॉल नहीं कर सकता, तो **सेटिंग्स** पर टैप करें, **इस स्रोत से अनुमति दें** चालू करें और वापस आएँ।
 3. अगर Google Play Protect की चेतावनी दिखे, तो **ज़्यादा जानकारी** और फिर **फिर भी इंस्टॉल करें** पर टैप करें। यह चेतावनी हर उस ऐप के लिए आती है जो Play Store से नहीं आया।
-4. Ítalock खोलें और नोटिफ़िकेशन की अनुमति दें। **सेटिंग्स** में, *अनुमति बाकी है* सेक्शन के हर आइटम पर **अनुमति दें** / **छूट दें** टैप करें, ताकि Android ऐप को बंद न करे।
+4. DeskUnlock खोलें और नोटिफ़िकेशन की अनुमति दें। **सेटिंग्स** में, *अनुमति बाकी है* सेक्शन के हर आइटम पर **अनुमति दें** / **छूट दें** टैप करें, ताकि Android ऐप को बंद न करे।
 
 ### 3. फ़ोन को कंप्यूटर से जोड़ें (सिर्फ़ एक बार)
 
 1. कंप्यूटर और फ़ोन को **एक ही Wi-Fi** पर रखें (या USB केबल से जोड़ें)।
-2. कंप्यूटर पर Ítalock खोलें और **फ़ोन पेयर करें** पर क्लिक करें। एक QR कोड दिखेगा।
-3. फ़ोन पर Ítalock खोलें, **+** पर टैप करें और फिर **QR कोड स्कैन करें** पर। कैमरे को कंप्यूटर की स्क्रीन की ओर करें।
+2. कंप्यूटर पर DeskUnlock खोलें और **फ़ोन पेयर करें** पर क्लिक करें। एक QR कोड दिखेगा।
+3. फ़ोन पर DeskUnlock खोलें, **+** पर टैप करें और फिर **QR कोड स्कैन करें** पर। कैमरे को कंप्यूटर की स्क्रीन की ओर करें।
 4. हो गया। कंप्यूटर फ़ोन की स्क्रीन पर दिखने लगेगा।
 
 <p align="center">
@@ -84,9 +86,9 @@
 
 **अनलॉक करने के लिए:** कंप्यूटर लॉक हो तो कोई भी कुंजी दबाएँ। फ़ोन पर एक नोटिफ़िकेशन आएगा; उस पर टैप करें और फ़िंगरप्रिंट या चेहरे से पुष्टि करें। कंप्यूटर अपने आप अनलॉक हो जाएगा।
 
-आप कंप्यूटर के पास गए बिना **सीधे फ़ोन से** भी अनलॉक कर सकते हैं: Ítalock खोलें और कंप्यूटर के कार्ड पर **अनलॉक करें** पर टैप करें।
+आप कंप्यूटर के पास गए बिना **सीधे फ़ोन से** भी अनलॉक कर सकते हैं: DeskUnlock खोलें और कंप्यूटर के कार्ड पर **अनलॉक करें** पर टैप करें।
 
-**लॉक करने के लिए:** ऐप में **लॉक करें** पर टैप करें। चाहें तो Ítalock का विजेट होम स्क्रीन पर जोड़ें या शॉर्टकट नोटिफ़िकेशन पैनल में जोड़ें (पैनल नीचे खींचें, पेंसिल पर टैप करें और Ítalock को खींचकर लाएँ)।
+**लॉक करने के लिए:** ऐप में **लॉक करें** पर टैप करें। चाहें तो DeskUnlock का विजेट होम स्क्रीन पर जोड़ें या शॉर्टकट नोटिफ़िकेशन पैनल में जोड़ें (पैनल नीचे खींचें, पेंसिल पर टैप करें और DeskUnlock को खींचकर लाएँ)।
 
 ## अक्सर पूछे जाने वाले सवाल
 
@@ -100,7 +102,7 @@
 <details>
 <summary><b>अगर फ़ोन खो जाए या उसकी बैटरी खत्म हो जाए तो?</b></summary>
 
-हमेशा की तरह पासवर्ड टाइप करें। Ítalock साइन इन स्क्रीन से पासवर्ड, PIN या Windows Hello कभी नहीं हटाता: वह बस एक और विकल्प जोड़ता है। अगर फ़ोन खो जाए, तो कंप्यूटर पर Ítalock खोलें और उस फ़ोन को सूची से हटा दें।
+हमेशा की तरह पासवर्ड टाइप करें। DeskUnlock साइन इन स्क्रीन से पासवर्ड, PIN या Windows Hello कभी नहीं हटाता: वह बस एक और विकल्प जोड़ता है। अगर फ़ोन खो जाए, तो कंप्यूटर पर DeskUnlock खोलें और उस फ़ोन को सूची से हटा दें।
 
 </details>
 
@@ -108,15 +110,15 @@
 <summary><b>फ़ोन पर नोटिफ़िकेशन नहीं आता।</b></summary>
 
 - जाँचें कि दोनों एक ही Wi-Fi पर हैं, या दोनों में Bluetooth चालू है।
-- फ़ोन पर Ítalock › **सेटिंग्स** खोलें और *अनुमति बाकी है* में जो कुछ भी हो, उसकी अनुमति दें, खासकर **बैटरी सेवर** की। कुछ फ़ोन (Xiaomi, Samsung, Motorola) बैकग्राउंड में चल रहे ऐप बंद कर देते हैं; फ़ोन की बैटरी सेटिंग्स में "Ítalock" खोजें और **कोई प्रतिबंध नहीं** चुनें।
-- अगर कंप्यूटर पर एंटीवायरस या फ़ायरवॉल है, तो उसमें Ítalock को अनुमति दें।
+- फ़ोन पर DeskUnlock › **सेटिंग्स** खोलें और *अनुमति बाकी है* में जो कुछ भी हो, उसकी अनुमति दें, खासकर **बैटरी सेवर** की। कुछ फ़ोन (Xiaomi, Samsung, Motorola) बैकग्राउंड में चल रहे ऐप बंद कर देते हैं; फ़ोन की बैटरी सेटिंग्स में "DeskUnlock" खोजें और **कोई प्रतिबंध नहीं** चुनें।
+- अगर कंप्यूटर पर एंटीवायरस या फ़ायरवॉल है, तो उसमें DeskUnlock को अनुमति दें।
 
 </details>
 
 <details>
 <summary><b>क्या यह दूर से, घर के बाहर से भी चलता है?</b></summary>
 
-हाँ, [Tailscale](https://tailscale.com/download) के साथ, जो मुफ़्त है। कंप्यूटर और फ़ोन दोनों पर Tailscale इंस्टॉल करें और दोनों में एक ही खाते से साइन इन करें। इसके बाद Ítalock कहीं से भी कंप्यूटर को ढूँढ लेगा।
+हाँ, [Tailscale](https://tailscale.com/download) के साथ, जो मुफ़्त है। कंप्यूटर और फ़ोन दोनों पर Tailscale इंस्टॉल करें और दोनों में एक ही खाते से साइन इन करें। इसके बाद DeskUnlock कहीं से भी कंप्यूटर को ढूँढ लेगा।
 
 </details>
 
@@ -130,8 +132,8 @@
 <details>
 <summary><b>अनइंस्टॉल कैसे करें?</b></summary>
 
-- **Windows:** सेटिंग्स › ऐप्स › Ítalock › अनइंस्टॉल करें। यह पूछेगा कि क्या आप पेयर किए गए फ़ोन भी मिटाना चाहते हैं।
-- **Linux:** `sudo sh ItalockLinux.run --desinstalar`
+- **Windows:** सेटिंग्स › ऐप्स › DeskUnlock › अनइंस्टॉल करें। यह पूछेगा कि क्या आप पेयर किए गए फ़ोन भी मिटाना चाहते हैं।
+- **Linux:** `sudo sh DeskUnlockLinux.run --desinstalar`
 - **Android:** किसी भी दूसरे ऐप की तरह।
 
 </details>
@@ -141,10 +143,10 @@
 Linux का इंस्टॉलर एक ही फ़ाइल है। टर्मिनल में, उस फ़ोल्डर के अंदर जहाँ फ़ाइल डाउनलोड हुई है:
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
-Linux पर Ítalock **स्क्रीन सेवर** (कंप्यूटर लॉक होने पर दिखने वाली स्क्रीन) को संभालता है। लॉगिन, `sudo` और SSH पहले की तरह सिर्फ़ पासवर्ड से चलते हैं।
+Linux पर DeskUnlock **स्क्रीन सेवर** (कंप्यूटर लॉक होने पर दिखने वाली स्क्रीन) को संभालता है। लॉगिन, `sudo` और SSH पहले की तरह सिर्फ़ पासवर्ड से चलते हैं।
 
 | डेस्कटॉप | फ़ोन से अनलॉक | फ़ोन से लॉक |
 | --- | :---: | :---: |
@@ -157,7 +159,7 @@ Linux पर Ítalock **स्क्रीन सेवर** (कंप्यू
 
 - **पास होने पर अपने-आप अनलॉक**, Bluetooth से या एक ही नेटवर्क से।
 - **सूचना से अनलॉक**, ऐप खोले बिना।
-- **Wear OS घड़ी** (Galaxy Watch, Pixel Watch और अन्य): अनुरोध घड़ी पर दिखता है। इसके लिए घड़ी पर [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk) इंस्टॉल करना होगा।
+- **Wear OS घड़ी** (Galaxy Watch, Pixel Watch और अन्य): अनुरोध घड़ी पर दिखता है। इसके लिए घड़ी पर [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk) इंस्टॉल करना होगा।
 
 ## डेवलपर्स के लिए
 

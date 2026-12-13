@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls.Basic
 
-// Menu suspenso no visual do Ítalock.
+// Menu suspenso no visual do DeskUnlock.
 Menu {
     id: control
     padding: 4

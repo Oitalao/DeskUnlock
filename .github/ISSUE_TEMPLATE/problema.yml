@@ -30,4 +30,4 @@ body:
     id: registros
     attributes:
       label: Registros (opcional)
-      description: No celular, Ítalock › Configurações › Sobre › Exportar registros. Os registros não têm senhas nem chaves.
+      description: No celular, DeskUnlock › Configurações › Sobre › Exportar registros. Os registros não têm senhas nem chaves.

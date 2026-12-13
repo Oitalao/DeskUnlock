@@ -3,7 +3,7 @@
     <string name="wearmsg_your_computer">Dein Computer</string>
     <string name="wearmsg_computer">Computer</string>
     <string name="wearmsg_computer_n">Computer %1$d</string>
-    <string name="wearmsg_feature_off">Aktiviere Wear OS-Uhr in den experimentellen Funktionen von Ítalock auf dem Telefon.</string>
+    <string name="wearmsg_feature_off">Aktiviere Wear OS-Uhr in den experimentellen Funktionen von DeskUnlock auf dem Telefon.</string>
     <string name="wearmsg_pc_not_found">Computer auf dem Telefon nicht gefunden.</string>
     <string name="wearmsg_pc_off">Uhr für %1$s ausgeschaltet. Aktiviere sie in seinen Details auf dem Telefon.</string>
     <string name="wearmsg_confirm_on_phone">Auf dem Telefon bestätigen.</string>

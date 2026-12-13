@@ -73,7 +73,7 @@ bool BluetoothHelper::PairDevice(const BluetoothDevice &device) {
     return false;
   }
 
-  HWND hwnd = FindWindowW(nullptr, L"Ítalock");
+  HWND hwnd = FindWindowW(nullptr, L"DeskUnlock");
   DWORD result = BluetoothAuthenticateDevice(hwnd, nullptr, &deviceInfo, nullptr, 0);
   if(result == ERROR_SUCCESS || result == ERROR_NO_MORE_ITEMS)
     return true;

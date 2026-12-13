@@ -1,16 +1,18 @@
-[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
+[English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Ítalock のアイコン">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="DeskUnlock のアイコン">
 
-# Ítalock
+# DeskUnlock
+
+<sub>旧名: Ítalock</sub>
 
 **スマホの指紋でパソコンのロックを解除。**
 
 毎回パスワードを入力する代わりに、パソコンがあなたの Android スマホに確認を求め、あなたは指紋または顔で承認するだけ。スマホからワンタップでパソコンをロックすることもできます。近くからでも、離れた場所からでも使えます。
 
-[![バージョン](https://img.shields.io/github/v/release/Oitalao/Italock?label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
+[![バージョン](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
 [![ライセンス GPL 3.0](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-GPL%203.0-003399)](LICENSE)
 ![Windows、Linux、Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-%E7%84%A1%E6%96%99-555)
 
@@ -22,11 +24,11 @@
 
 | 使う場所 | ファイル | 対応環境 |
 | --- | --- | --- |
-| 💻 **Windows パソコン** | [**ItalockWindows.exe をダウンロード**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 / 11（64 ビット） |
-| 📱 **Android スマホ** | [**Italock.apk をダウンロード**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 以降 |
-| 🐧 Linux パソコン | [ItalockLinux.run をダウンロード](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04、Linux Mint 21、Debian 12 以降 |
+| 💻 **Windows パソコン** | [**DeskUnlockWindows.exe をダウンロード**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 / 11（64 ビット） |
+| 📱 **Android スマホ** | [**DeskUnlock.apk をダウンロード**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 以降 |
+| 🐧 Linux パソコン | [DeskUnlockLinux.run をダウンロード](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04、Linux Mint 21、Debian 12 以降 |
 
-すべて無料で、広告なし、登録不要、インターネット接続も必須ではありません。以前のバージョンは[リリース](https://github.com/Oitalao/Italock/releases)ページにあります。
+すべて無料で、広告なし、登録不要、インターネット接続も必須ではありません。以前のバージョンは[リリース](https://github.com/Oitalao/DeskUnlock/releases)ページにあります。
 
 ## できること
 
@@ -34,12 +36,12 @@
 - 🔒 **スマホからパソコンをロック**。アプリから、ホーム画面のウィジェットから、通知パネルのショートカットから、または NFC タグにスマホをかざしてロックできます。
 - 🛜 **Wi-Fi、USB ケーブル、Bluetooth で動作します。** 離れた場所からでも、無料のプライベートネットワーク [Tailscale](https://tailscale.com/) を使えば動作します。
 - 🖥️ **1台のスマホで複数のパソコン**、1台のパソコンで複数のスマホを、制限なく使えます。
-- 🔑 **パスワードはそのまま使えます。** Ítalock はサインインを速くするための方法にすぎません。スマホの電池が切れていたり手元になかったりしても、いつもどおりパスワードを入力すれば大丈夫です。
+- 🔑 **パスワードはそのまま使えます。** DeskUnlock はサインインを速くするための方法にすぎません。スマホの電池が切れていたり手元になかったりしても、いつもどおりパスワードを入力すれば大丈夫です。
 - 🌐 **13 の言語に対応。** 最初はポルトガル語で起動します。言語を変えるには、パソコンでもスマホでも **Configurações**（設定）を開いて **Idioma**（言語）を選んでください。初期状態はダークテーマで、ライトテーマにも切り替えられます。
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="Windows 版 Ítalock のホーム画面">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Windows 版 Ítalock の設定画面">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="Windows 版 DeskUnlock のホーム画面">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Windows 版 DeskUnlock の設定画面">
 </p>
 <p align="center">
   <img src="docs/prints/celular-inicio.png" width="45%" alt="2台のパソコンとペアリングしたスマホのアプリ">
@@ -54,26 +56,26 @@
 
 ### 1. パソコン（Windows）
 
-1. [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) をダウンロードして開きます。
+1. [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) をダウンロードして開きます。
 2. **「Windows によって PC が保護されました」** というメッセージが出ることがあります。Microsoft のデジタル署名を購入していないプログラムで表示されるものです。**詳細情報** をクリックしてから **実行** をクリックします。
 3. Windows が許可を求めてきたら **はい** をクリックし、インストーラーを最後まで進めます。
-4. Ítalock が自動で起動し、時計の近くにアイコンが表示されます。
+4. DeskUnlock が自動で起動し、時計の近くにアイコンが表示されます。
 
 > [!IMPORTANT]
 > **Windows に Microsoft アカウント（メールアドレスのアカウント）でサインインしていますか？** その場合、PIN や顔だけでなくパスワードでもサインインできるようにしておく必要があります。**設定 › アカウント › サインイン オプション** を開き、*「セキュリティ向上のため、このデバイスでは Microsoft アカウントに Windows Hello サインインのみを許可する」* を **オフ** にしてください。アカウントのパスワードを作ったことがない場合は、[account.microsoft.com](https://account.microsoft.com/security) で作成してください。
 
 ### 2. スマホ（Android）
 
-1. スマホで [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) をダウンロードし、ダウンロードしたファイルをタップします。
+1. スマホで [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) をダウンロードし、ダウンロードしたファイルをタップします。
 2. このソースからはアプリをインストールできないと表示されたら、**設定** をタップし、**この提供元のアプリを許可** をオンにして戻ります。
 3. Google Play プロテクトの警告が出たら、**詳細** をタップしてから **インストールする** をタップします。この警告は Play ストア以外から入手したアプリすべてに表示されます。
-4. Ítalock を開いて通知を許可します。**設定** の *許可が必要* セクションにある各項目で **許可** / **除外する** をタップしてください。これで Android にアプリを閉じられなくなります。
+4. DeskUnlock を開いて通知を許可します。**設定** の *許可が必要* セクションにある各項目で **許可** / **除外する** をタップしてください。これで Android にアプリを閉じられなくなります。
 
 ### 3. スマホとパソコンをつなぐ（1回だけ）
 
 1. パソコンとスマホを **同じ Wi-Fi** につなぎます（または USB ケーブルでつなぎます）。
-2. パソコンで Ítalock を開き、**スマホをペアリング** をクリックします。QR コードが表示されます。
-3. スマホで Ítalock を開き、**+** をタップしてから **QRコードを読み取る** をタップします。カメラをパソコンの画面に向けてください。
+2. パソコンで DeskUnlock を開き、**スマホをペアリング** をクリックします。QR コードが表示されます。
+3. スマホで DeskUnlock を開き、**+** をタップしてから **QRコードを読み取る** をタップします。カメラをパソコンの画面に向けてください。
 4. 完了です。スマホの画面にパソコンが表示されます。
 
 <p align="center">
@@ -84,9 +86,9 @@
 
 **ロックを解除するには：** パソコンがロックされた状態で、どれかキーを押します。スマホに通知が届くので、タップして指紋か顔で承認します。パソコンのロックが自動で解除されます。
 
-パソコンに近づかずに、**スマホだけで** ロックを解除することもできます。Ítalock を開き、パソコンのカードにある **ロック解除** をタップしてください。
+パソコンに近づかずに、**スマホだけで** ロックを解除することもできます。DeskUnlock を開き、パソコンのカードにある **ロック解除** をタップしてください。
 
-**ロックするには：** アプリで **ロック** をタップします。お好みで、Ítalock のウィジェットをホーム画面に、ショートカットを通知パネルに追加することもできます（パネルを引き下ろし、鉛筆アイコンをタップして Ítalock をドラッグします）。
+**ロックするには：** アプリで **ロック** をタップします。お好みで、DeskUnlock のウィジェットをホーム画面に、ショートカットを通知パネルに追加することもできます（パネルを引き下ろし、鉛筆アイコンをタップして DeskUnlock をドラッグします）。
 
 ## よくある質問
 
@@ -100,7 +102,7 @@
 <details>
 <summary><b>スマホをなくしたり、電池が切れたりしたら？</b></summary>
 
-いつもどおりパスワードを入力してください。Ítalock がサインイン画面からパスワード、PIN、Windows Hello を取り除くことはありません。選択肢を1つ増やすだけです。スマホをなくした場合は、パソコンで Ítalock を開き、そのスマホを一覧から削除してください。
+いつもどおりパスワードを入力してください。DeskUnlock がサインイン画面からパスワード、PIN、Windows Hello を取り除くことはありません。選択肢を1つ増やすだけです。スマホをなくした場合は、パソコンで DeskUnlock を開き、そのスマホを一覧から削除してください。
 
 </details>
 
@@ -108,15 +110,15 @@
 <summary><b>スマホに通知が届きません。</b></summary>
 
 - 両方が同じ Wi-Fi につながっているか、または両方で Bluetooth がオンになっているか確認してください。
-- スマホで Ítalock › **設定** を開き、*許可が必要* にある項目をすべて許可してください。特に **バッテリーの最適化** が重要です。一部のスマホ（Xiaomi、Samsung、Motorola）はバックグラウンドのアプリを閉じてしまいます。端末のバッテリー設定で「Ítalock」を探し、**制限なし** を選んでください。
-- パソコンにウイルス対策ソフトやファイアウォールがある場合は、そこで Ítalock を許可してください。
+- スマホで DeskUnlock › **設定** を開き、*許可が必要* にある項目をすべて許可してください。特に **バッテリーの最適化** が重要です。一部のスマホ（Xiaomi、Samsung、Motorola）はバックグラウンドのアプリを閉じてしまいます。端末のバッテリー設定で「DeskUnlock」を探し、**制限なし** を選んでください。
+- パソコンにウイルス対策ソフトやファイアウォールがある場合は、そこで DeskUnlock を許可してください。
 
 </details>
 
 <details>
 <summary><b>外出先など、離れた場所からでも使えますか？</b></summary>
 
-はい、無料の [Tailscale](https://tailscale.com/download) を使えば使えます。パソコンとスマホの両方に Tailscale をインストールし、同じアカウントでサインインしてください。そうすれば、Ítalock はどこからでもパソコンを見つけられます。
+はい、無料の [Tailscale](https://tailscale.com/download) を使えば使えます。パソコンとスマホの両方に Tailscale をインストールし、同じアカウントでサインインしてください。そうすれば、DeskUnlock はどこからでもパソコンを見つけられます。
 
 </details>
 
@@ -130,8 +132,8 @@
 <details>
 <summary><b>アンインストールするには？</b></summary>
 
-- **Windows：** 設定 › アプリ › Ítalock › アンインストール。ペアリング済みのスマホも削除するかどうか確認されます。
-- **Linux：** `sudo sh ItalockLinux.run --desinstalar`
+- **Windows：** 設定 › アプリ › DeskUnlock › アンインストール。ペアリング済みのスマホも削除するかどうか確認されます。
+- **Linux：** `sudo sh DeskUnlockLinux.run --desinstalar`
 - **Android：** ほかのアプリと同じ方法で削除できます。
 
 </details>
@@ -141,10 +143,10 @@
 Linux 用のインストーラーは1つのファイルです。ダウンロードしたフォルダーでターミナルを開き、次を実行します。
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
-Linux では、Ítalock は **スクリーンセーバー**（パソコンがロックされたときに表示される画面）を担当します。ログイン、`sudo`、SSH は引き続きパスワードだけで使います。
+Linux では、DeskUnlock は **スクリーンセーバー**（パソコンがロックされたときに表示される画面）を担当します。ログイン、`sudo`、SSH は引き続きパスワードだけで使います。
 
 | デスクトップ環境 | スマホでロック解除 | スマホでロック |
 | --- | :---: | :---: |
@@ -157,7 +159,7 @@ Linux では、Ítalock は **スクリーンセーバー**（パソコンがロ
 
 - **近くにいるときに自動でロック解除**。Bluetooth または同じネットワーク経由で動作します。
 - **通知からロック解除**。アプリを開く必要はありません。
-- **Wear OS ウォッチ**（Galaxy Watch、Pixel Watch など）：要求がウォッチに表示されます。ウォッチに [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk) をインストールする必要があります。
+- **Wear OS ウォッチ**（Galaxy Watch、Pixel Watch など）：要求がウォッチに表示されます。ウォッチに [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk) をインストールする必要があります。
 
 ## 開発者向け
 

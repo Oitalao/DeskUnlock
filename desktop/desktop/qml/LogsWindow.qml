@@ -13,7 +13,7 @@ ApplicationWindow {
     height: 600
     minimumWidth: 480
     minimumHeight: 360
-    title: qsTr("Registros · Ítalock")
+    title: qsTr("Registros · DeskUnlock")
     color: Theme.bg
     font.family: Theme.fontFamily
 

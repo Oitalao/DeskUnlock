@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Gera um instalador de arquivo único (ItalockLinux.run) com o Qt embutido, a partir de dist/linux.
+# Gera um instalador de arquivo único (DeskUnlockLinux.run) com o Qt embutido, a partir de dist/linux.
 # Uso (depois do build-container.sh ou build-linux.sh):  bash pkg/linux/empacotar.sh <pasta de saída>
 # Variáveis: QT (Qt 6.10.2 do aqt, com gcc_64) e DIST (saída do build).
 set -euo pipefail
@@ -14,7 +14,7 @@ P=$TMP/italock
 mkdir -p "$P/app/lib"
 cp "$DIST/app/italock" "$DIST/app/icon.png" "$P/app/"
 cp -a "$QT/plugins" "$QT/qml" "$P/app/"
-rm -rf "$P/app/plugins/sqldrivers"  # bancos de dados: o Ítalock não usa
+rm -rf "$P/app/plugins/sqldrivers"  # bancos de dados: o DeskUnlock não usa
 # Bibliotecas do Qt que o app, os plugins e os módulos QML realmente usam
 : > "$TMP/libs"
 while IFS= read -r so; do LD_LIBRARY_PATH="$QT/lib" ldd "$so" 2>/dev/null | awk '{print $3}' | grep "^$QT/lib/" >> "$TMP/libs" || true; done \
@@ -40,16 +40,16 @@ chmod +x "$P"/*.sh
 # Dono root no pacote (quem empacota é um usuário comum; sem isto o tar gravaria o uid dele)
 tar -C "$TMP" --owner=0 --group=0 --numeric-owner -czf "$TMP/italock.tar.gz" italock
 mkdir -p "$SAIDA"
-OUT="$SAIDA/ItalockLinux.run"
+OUT="$SAIDA/DeskUnlockLinux.run"
 rm -f "$SAIDA/Italock-Linux-Instalador.run"  # nome antigo
 sed "s/@GLIBC_MIN@/$GLIBC_MIN/" > "$OUT" <<'EOT'
 #!/bin/sh
-# Instalador do Ítalock para Linux. Uso:  sudo sh ItalockLinux.run
-#   sudo sh ItalockLinux.run --desinstalar [--manter-pareamentos]   (remove)
+# Instalador do DeskUnlock para Linux. Uso:  sudo sh DeskUnlockLinux.run
+#   sudo sh DeskUnlockLinux.run --desinstalar [--manter-pareamentos]   (remove)
 set -e
 [ "$(id -u)" = 0 ] || { echo "Rode com sudo: sudo sh $0"; exit 1; }
 if [ "${1:-}" != "--desinstalar" ]; then
-  # Confere o que o Ítalock precisa ANTES de mexer em qualquer coisa
+  # Confere o que o DeskUnlock precisa ANTES de mexer em qualquer coisa
   FALTA=""
   ARQ=$(uname -m)
   if [ "$ARQ" != x86_64 ] && [ "$ARQ" != amd64 ]; then
@@ -59,11 +59,11 @@ if [ "${1:-}" != "--desinstalar" ]; then
   GLIBC_MIN=@GLIBC_MIN@
   GLIBC=$(ldd --version 2>/dev/null | head -1 | grep -oE '[0-9]+\.[0-9]+$' || true)
   if [ -z "$GLIBC" ] || [ "$(printf '%s\n%s\n' "$GLIBC_MIN" "$GLIBC" | sort -V | head -1)" != "$GLIBC_MIN" ]; then
-    echo "Este Linux tem glibc ${GLIBC:-desconhecida}; o Ítalock precisa de $GLIBC_MIN ou mais nova"
+    echo "Este Linux tem glibc ${GLIBC:-desconhecida}; o DeskUnlock precisa de $GLIBC_MIN ou mais nova"
     echo "(Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36 ou mais novos). Nada foi instalado."
     exit 1
   fi
-  [ -d /run/systemd/system ] && command -v systemctl >/dev/null 2>&1 || FALTA="$FALTA\n  • systemd (o Ítalock precisa dele para o serviço de travar a tela)"
+  [ -d /run/systemd/system ] && command -v systemctl >/dev/null 2>&1 || FALTA="$FALTA\n  • systemd (o DeskUnlock precisa dele para o serviço de travar a tela)"
   command -v loginctl >/dev/null 2>&1 || FALTA="$FALTA\n  • loginctl (pacote systemd)"
   command -v setpriv >/dev/null 2>&1 || FALTA="$FALTA\n  • setpriv (apt: util-linux | dnf: util-linux-core)"
   command -v gdbus >/dev/null 2>&1 || FALTA="$FALTA\n  • gdbus (apt: libglib2.0-bin | dnf: glib2)"
@@ -83,7 +83,7 @@ if [ "${1:-}" != "--desinstalar" ]; then
     printf "Falta instalar antes:%b\n\nNada foi instalado. Instale o que falta e rode de novo.\n" "$FALTA"
     exit 1
   fi
-  # Opcionais: sem eles o Ítalock funciona, só perde um recurso
+  # Opcionais: sem eles o DeskUnlock funciona, só perde um recurso
   OPC=""
   command -v xdotool >/dev/null 2>&1 || OPC="$OPC\n  • xdotool: o botão Destravar do celular abre a caixa de senha sozinho (apt: xdotool | dnf: xdotool)"
   command -v l2ping >/dev/null 2>&1 || OPC="$OPC\n  • l2ping: recurso experimental de travar quando o celular se afasta (apt: bluez | dnf: bluez)"

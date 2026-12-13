@@ -46,7 +46,7 @@
         android:localeConfig="@xml/locales_config"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:label="Ítalock"
+        android:label="DeskUnlock"
         android:supportsRtl="true"
         android:theme="@style/Theme.Italock"
         tools:targetApi="36">
@@ -108,14 +108,14 @@
             android:enabled="@bool/tile_enabled"
             android:exported="true"
             android:icon="@drawable/ic_lock"
-            android:label="Ítalock"
+            android:label="DeskUnlock"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
 
-        <!-- Tag NFC do Ítalock (italock://pc/<id público>). Tela transparente. O Android só lê tags com o celular desbloqueado. -->
+        <!-- Tag NFC do DeskUnlock (italock://pc/<id público>). Tela transparente. O Android só lê tags com o celular desbloqueado. -->
         <activity
             android:name=".nfc.NfcTagActivity"
             android:exported="true"
@@ -160,7 +160,7 @@
             android:exported="true"
             tools:ignore="ExportedContentProvider" />
 
-        <receiver android:name=".widget.PcWidgetProvider" android:exported="true" android:label="Ítalock">
+        <receiver android:name=".widget.PcWidgetProvider" android:exported="true" android:label="DeskUnlock">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

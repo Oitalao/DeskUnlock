@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">%1$s entsperren</string>
     <string name="shortcut_lock">%1$s sperren</string>
-    <string name="shortcut_removed">Computer aus Ítalock entfernt</string>
+    <string name="shortcut_removed">Computer aus DeskUnlock entfernt</string>
 
     <string name="quick_confirm_lock_title">%1$s sperren?</string>
 

@@ -9,19 +9,19 @@
     <string name="err_not_paired">%1$s erkennt dieses Telefon nicht. Entferne den Computer und kopple neu.</string>
     <string name="err_time">Uhrzeit des Telefons falsch: Der Unterschied zu %1$s ist größer als 1 Minute. Aktiviere auf beiden automatisches Datum und automatische Uhrzeit.</string>
     <string name="err_data">%1$s konnte die Anfrage nicht lesen (anderer Schlüssel). Entferne den Computer und kopple neu.</string>
-    <string name="err_bad_action">Ítalock auf %1$s ist für diesen Befehl zu alt. Aktualisiere das Programm auf dem Computer.</string>
-    <string name="err_bad_packet">%1$s hat die Anfrage nicht verstanden. Aktualisiere Ítalock auf dem Computer.</string>
+    <string name="err_bad_action">DeskUnlock auf %1$s ist für diesen Befehl zu alt. Aktualisiere das Programm auf dem Computer.</string>
+    <string name="err_bad_packet">%1$s hat die Anfrage nicht verstanden. Aktualisiere DeskUnlock auf dem Computer.</string>
     <string name="err_state_unknown">%1$s konnte nicht sagen, ob der Bildschirm gesperrt ist.</string>
     <string name="err_not_waiting">Der Computer ist nicht auf dem Sperrbildschirm.</string>
     <string name="err_lock_failed">%1$s hat die Anfrage erhalten, konnte den Bildschirm aber nicht sperren.</string>
     <string name="err_replay">%1$s hat die Anfrage abgelehnt, weil sie wie eine Wiederholung aussah. Versuch es noch einmal.</string>
     <string name="err_busy">%1$s ist mit anderen Verbindungen beschäftigt. Versuch es gleich noch einmal.</string>
     <string name="err_not_logged_in">Auf %1$s ist niemand mit dem Konto dieser Kopplung angemeldet. Melde dich an und versuch es noch einmal.</string>
-    <string name="err_lock_disabled">%1$s nimmt keine Sperranfragen vom Telefon an. Aktiviere diese Option in Ítalock auf dem Computer.</string>
-    <string name="err_path_disabled">%1$s nimmt auf diesem Weg (lokales Netzwerk oder Tailscale) keine Anfragen an. Sieh dir die Optionen in Ítalock auf dem Computer an.</string>
+    <string name="err_lock_disabled">%1$s nimmt keine Sperranfragen vom Telefon an. Aktiviere diese Option in DeskUnlock auf dem Computer.</string>
+    <string name="err_path_disabled">%1$s nimmt auf diesem Weg (lokales Netzwerk oder Tailscale) keine Anfragen an. Sieh dir die Optionen in DeskUnlock auf dem Computer an.</string>
     <string name="err_unsupported">%1$s hat diese Funktion auf diesem System nicht.</string>
     <string name="err_not_allowed">Dieses Konto auf dem Computer darf dieses Telefon nicht verwenden.</string>
-    <string name="err_launch_failed">%1$s konnte das Ítalock-Fenster nicht öffnen. Lass jemanden dort angemeldet und versuch es noch einmal.</string>
+    <string name="err_launch_failed">%1$s konnte das DeskUnlock-Fenster nicht öffnen. Lass jemanden dort angemeldet und versuch es noch einmal.</string>
     <string name="err_bad_nonce">Die Antwort passt nicht zur Anfrage. Wenn das weiter passiert, entferne den Computer und kopple neu.</string>
     <string name="err_bad_seal">Die Antwort von %1$s passt nicht zum Schlüssel der Kopplung. Wenn das weiter passiert, entferne den Computer und kopple neu.</string>
     <string name="err_unsealed">%1$s hat ohne den üblichen Schutz geantwortet. Aus Sicherheitsgründen wurde die Antwort ignoriert.</string>
@@ -40,7 +40,7 @@
     <string name="nfc_write_lost">Der Tag wurde zu früh entfernt. Halte ihn noch einmal daran, bis die Meldung erscheint.</string>
     <string name="nfc_write_failed">Der Tag konnte nicht beschrieben werden. Versuch es noch einmal oder nimm einen anderen.</string>
 
-    <string name="nfc_not_italock">Dieser Tag gehört nicht zu Ítalock.</string>
+    <string name="nfc_not_italock">Dieser Tag gehört nicht zu DeskUnlock.</string>
     <string name="nfc_unknown_pc">Dieser Tag gehört zu einem Computer, der mit diesem Telefon nicht gekoppelt ist (wurde er entfernt?).</string>
     <string name="nfc_tag_off">Der Tag von %1$s ist aus. Aktiviere Per Tag sperren oder Per Tag entsperren in seinen Details.</string>
     <string name="nfc_querying">%1$s wird abgefragt</string>
@@ -63,7 +63,7 @@
     <string name="pairing_err_host">Ungültige Adresse des Computers. Erzeuge einen neuen QR-Code.</string>
     <string name="pairing_err_code">Der Code stimmt nicht mit dem des Computers überein. Scanne den QR-Code noch einmal.</string>
     <string name="pairing_err_dropped">Die Verbindung zum Computer ist abgebrochen. Versuch es noch einmal.</string>
-    <string name="pairing_err_format">Antwort des Computers in unerwartetem Format. Aktualisiere Ítalock auf dem Computer.</string>
+    <string name="pairing_err_format">Antwort des Computers in unerwartetem Format. Aktualisiere DeskUnlock auf dem Computer.</string>
     <string name="pairing_err_generic">Koppeln fehlgeschlagen. Versuch es noch einmal.</string>
 
     <string name="crypto_key_lost">Die Displaysperre des Telefons wurde geändert und das gespeicherte Passwort für diesen Computer ist verloren gegangen. Kopple den Computer neu.</string>

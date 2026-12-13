@@ -11,9 +11,9 @@
     <string name="action_lock">Заблокировать</string>
     <string name="action_deny">Отклонить</string>
     <string name="close">Закрыть</string>
-    <string name="phone_missing_long">Телефон не найден. Откройте Ítalock на телефоне и включите «Часы Wear OS» в экспериментальных функциях.</string>
-    <string name="open_on_phone">Откройте Ítalock на телефоне</string>
-    <string name="phone_missing">Телефон не найден. Откройте Ítalock на телефоне.</string>
+    <string name="phone_missing_long">Телефон не найден. Откройте DeskUnlock на телефоне и включите «Часы Wear OS» в экспериментальных функциях.</string>
+    <string name="open_on_phone">Откройте DeskUnlock на телефоне</string>
+    <string name="phone_missing">Телефон не найден. Откройте DeskUnlock на телефоне.</string>
     <string name="tile_sending">%1$s: отправка</string>
     <string name="sending">Отправка</string>
     <string name="phone_no_answer">Телефон не ответил. Он рядом или подключён к интернету?</string>

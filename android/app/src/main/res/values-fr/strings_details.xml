@@ -8,7 +8,7 @@
     <string name="details_move_up">Monter dans la liste</string>
     <string name="details_move_down">Descendre dans la liste</string>
     <string name="details_tile">Utiliser dans la vignette rapide</string>
-    <string name="details_tile_sub">Le bouton Ítalock des réglages rapides contrôle cet ordinateur.</string>
+    <string name="details_tile_sub">Le bouton DeskUnlock des réglages rapides contrôle cet ordinateur.</string>
     <string name="details_wake">Allumer via le réseau</string>
     <string name="details_wake_sub">Seulement sur le même réseau, avec l\'ordinateur branché en filaire et l\'option activée sur celui-ci.</string>
     <string name="details_mac">Adresse de la carte réseau filaire</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Montre Amazfit (faux appel)</string>
     <string name="exp_watch_sub">La demande apparaît sur la montre comme un appel : ignorer déverrouille, refuser rejette. Hors du poignet, l\'action est bloquée. Nécessite Gadgetbridge Voz associé à la montre. Risque : quiconque porte votre montre au poignet peut déverrouiller.</string>
     <string name="exp_wear">Montre Wear OS</string>
-    <string name="exp_wear_sub">La demande apparaît sur la montre (Galaxy Watch, Pixel Watch et autres) avec Déverrouiller et Refuser ; la vignette verrouille, déverrouille et allume. Nécessite l\'appli Ítalock sur la montre et le verrouillage de l\'écran activé dessus. Loin du téléphone, passe par Internet via Google. Risque : quiconque a votre montre déverrouillée peut déverrouiller.</string>
+    <string name="exp_wear_sub">La demande apparaît sur la montre (Galaxy Watch, Pixel Watch et autres) avec Déverrouiller et Refuser ; la vignette verrouille, déverrouille et allume. Nécessite l\'appli DeskUnlock sur la montre et le verrouillage de l\'écran activé dessus. Loin du téléphone, passe par Internet via Google. Risque : quiconque a votre montre déverrouillée peut déverrouiller.</string>
     <string name="exp_footer">Après l\'activation, choisissez les ordinateurs dans les détails de chacun. Désactiver ici désactive pour tous.</string>
 
     <string name="pair_title">Associer un ordinateur</string>
     <string name="pair_step1_title">Sur l\'ordinateur</string>
-    <string name="pair_step1_text">Ouvrez Ítalock et choisissez d\'associer un téléphone : un QR code s\'affiche.</string>
+    <string name="pair_step1_text">Ouvrez DeskUnlock et choisissez d\'associer un téléphone : un QR code s\'affiche.</string>
     <string name="pair_step2_title">Même réseau ou Bluetooth</string>
     <string name="pair_step2_text">Les deux sur le même réseau, ou reliés par câble USB. Pour le Bluetooth, associez d\'abord le téléphone à l\'ordinateur.</string>
     <string name="pair_allow_bt">Autoriser le Bluetooth</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">Je comprends le risque</string>
     <string name="danger_turn_on_wait">Activer (%1$d)</string>
 
-    <string name="diag_header">Journaux d\'Ítalock</string>
+    <string name="diag_header">Journaux de DeskUnlock</string>
     <string name="diag_generated">Généré le</string>
     <string name="diag_version">Version</string>
     <string name="diag_device">Appareil</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">Horloge décalée</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Quel ordinateur ce widget contrôle-t-il ?</string>
-    <string name="widget_config_empty">Aucun ordinateur associé. Ouvrez Ítalock et associez-en un d\'abord.</string>
+    <string name="widget_config_empty">Aucun ordinateur associé. Ouvrez DeskUnlock et associez-en un d\'abord.</string>
 </resources>

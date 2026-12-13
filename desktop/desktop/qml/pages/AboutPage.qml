@@ -20,7 +20,7 @@ Item {
         PageHeader {
             Layout.maximumWidth: 680
             Layout.alignment: Qt.AlignHCenter
-            title: qsTr("Sobre o Ítalock")
+            title: qsTr("Sobre o DeskUnlock")
             onBack: stack.pop()
         }
 
@@ -48,7 +48,7 @@ Item {
                     ColumnLayout {
                         spacing: 2
                         Text {
-                            text: "Ítalock"
+                            text: "DeskUnlock"
                             color: Theme.text
                             font.family: Theme.fontFamily
                             font.pixelSize: Theme.titleSize
@@ -76,7 +76,7 @@ Item {
                 }
                 Text {
                     Layout.fillWidth: true
-                    text: qsTr("O Ítalock é software livre sob a mesma licença: você pode usar, estudar, mudar e redistribuir. Quem distribuir o Ítalock precisa oferecer o código do programa junto.")
+                    text: qsTr("O DeskUnlock é software livre sob a mesma licença: você pode usar, estudar, mudar e redistribuir. Quem distribuir o DeskUnlock precisa oferecer o código do programa junto.")
                     color: Theme.text2
                     font.family: Theme.fontFamily
                     font.pixelSize: Theme.smallSize
@@ -98,14 +98,14 @@ Item {
                         onClicked: Qt.openUrlExternally(modelData.url)
                     }
                 }
-                // Endereço do código do Ítalock: constante única (vazia até o projeto ir para o GitHub).
+                // Endereço do código do DeskUnlock: constante única (vazia até o projeto ir para o GitHub).
                 Btn {
                     visible: page.sourceUrl !== ""
                     kind: "text"
                     leftPadding: 0
                     iconName: "external"
-                    text: qsTr("Código do Ítalock")
-                    Accessible.name: qsTr("Código do Ítalock (abre no navegador)")
+                    text: qsTr("Código do DeskUnlock")
+                    Accessible.name: qsTr("Código do DeskUnlock (abre no navegador)")
                     onClicked: Qt.openUrlExternally(page.sourceUrl)
                 }
                 Text {

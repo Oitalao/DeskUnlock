@@ -42,7 +42,7 @@ class TagUriTest {
         assertEquals("https://www.exemplo.com", TagUri.decodeUriPayload(byteArrayOf(0x02) + "exemplo.com".toByteArray()))
         assertNull(TagUri.decodeUriPayload(byteArrayOf(0x7F)))
         assertNull(TagUri.decodeUriPayload(byteArrayOf()))
-        // Registro com prefixo http não é do Ítalock.
+        // Registro com prefixo http não é do DeskUnlock.
         assertNull(TagUri.fromRecords(listOf(TagUri.Record(TagUri.TNF_WELL_KNOWN, TagUri.RTD_URI, byteArrayOf(0x03) + "x.com".toByteArray()))))
         // TNF de URI absoluta: a URI vem no tipo.
         assertEquals(id, TagUri.fromRecords(listOf(TagUri.Record(TagUri.TNF_ABSOLUTE_URI, TagUri.build(id).toByteArray(), byteArrayOf()))))

@@ -188,7 +188,7 @@ static void RequireModule() {
   for(const auto &dir : PamModuleDirs())
     if(std::filesystem::exists(dir / PAM_MODULE_FILE))
       return;
-  throw std::runtime_error(I18n::Tr("O módulo do Ítalock não está instalado na pasta do PAM. Ligue a proteção da tela primeiro."));
+  throw std::runtime_error(I18n::Tr("O módulo do DeskUnlock não está instalado na pasta do PAM. Ligue a proteção da tela primeiro."));
 }
 
 // Protecoes de tela com PAM proprio que o Italock sabe ligar (arquivo em /etc/pam.d com "@include common-auth").
@@ -264,7 +264,7 @@ static void SetSshEnabled(bool enabled) {
     throw std::runtime_error(I18n::Tr("Não achei o usuário da sessão para ligar o SSH pelo celular."));
   if(!std::filesystem::exists(SSH_HELPER)) {
     if(enabled)
-      throw std::runtime_error(I18n::Tr("O auxiliar do SSH não está instalado. Instale o Ítalock de novo pelo instalador."));
+      throw std::runtime_error(I18n::Tr("O auxiliar do SSH não está instalado. Instale o DeskUnlock de novo pelo instalador."));
     return;
   }
   // O proprio auxiliar grava (environment.d + bloco marcado no ~/.xsessionrc), ja sem root, como o usuario.
@@ -372,7 +372,7 @@ void ServiceInstaller::ApplySettings(const std::vector<ServiceSetting> &settings
           throw std::runtime_error(I18n::Get("error_file_write", path.string()));
       }
       if(!any && isEnabled)
-        throw std::runtime_error(I18n::Tr("A proteção de tela deste computador não é suportada (só Cinnamon, MATE e XFCE). O Ítalock trava a tela "
+        throw std::runtime_error(I18n::Tr("A proteção de tela deste computador não é suportada (só Cinnamon, MATE e XFCE). O DeskUnlock trava a tela "
                                           "pelo celular, mas destravar pelo celular não vai funcionar aqui."));
     } else if(setting.id == "ssh") {
       if(isEnabled != IsSshEnabled()) {

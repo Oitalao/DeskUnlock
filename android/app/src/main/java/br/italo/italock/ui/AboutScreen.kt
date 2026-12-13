@@ -107,5 +107,5 @@ private fun Spacer16() = androidx.compose.foundation.layout.Spacer(Modifier.padd
 
 const val LICENSE_URL = "https://www.gnu.org/licenses/gpl-3.0.html"
 const val ORIGINAL_URL = "https://github.com/MeisApps/pcbu-desktop"
-/** Endereço do código do Ítalock (vazio até ir para o GitHub): com ele vazio, o Sobre diz "em breve no GitHub". */
-const val SOURCE_URL = "https://github.com/Oitalao/Italock"
+/** Endereço do código do DeskUnlock (vazio até ir para o GitHub): com ele vazio, o Sobre diz "em breve no GitHub". */
+const val SOURCE_URL = "https://github.com/Oitalao/DeskUnlock"

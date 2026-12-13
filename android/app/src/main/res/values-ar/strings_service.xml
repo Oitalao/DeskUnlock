@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">فتح قفل %1$s</string>
     <string name="shortcut_lock">قفل %1$s</string>
-    <string name="shortcut_removed">تمت إزالة الكمبيوتر من Ítalock</string>
+    <string name="shortcut_removed">تمت إزالة الكمبيوتر من DeskUnlock</string>
 
     <string name="quick_confirm_lock_title">قفل %1$s؟</string>
 

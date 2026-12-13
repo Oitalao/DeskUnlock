@@ -14,7 +14,7 @@ std::string AppInfo::GetVersion() {
 
 // Italock: versao do Italock (a de cima e a do PC Bio Unlock, usada no protocolo). Mudar junto com o italock.iss.
 std::string AppInfo::GetItalockVersion() {
-  return "1.10.1";
+  return "1.11.0";
 }
 
 std::string AppInfo::GetPairingProtocolVersion() {

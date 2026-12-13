@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instala o Ítalock no Linux. Rodar com sudo, de dentro da pasta extraída (o .run faz isso sozinho).
+# Instala o DeskUnlock no Linux. Rodar com sudo, de dentro da pasta extraída (o .run faz isso sozinho).
 #  • app em /opt/italock (Qt empacotado junto)
 #  • agente de travar/destravar: serviço systemd italock-agent (porta 43301)
 #  • scripts travar-tela / acordar-tela / estado-tela: acham a sessão gráfica NA HORA (usuário, DISPLAY, D-Bus);
@@ -7,7 +7,7 @@
 #    não enche o journal)
 #  • PAM: SÓ a proteção de tela suportada (Cinnamon, MATE, XFCE). Login, sudo, SSH e polkit ficam intocados.
 #    Celular falhou/ausente = senha normal.
-#  • firewall: portas do Ítalock só das redes locais reais (sem docker), da ancoragem do celular e do Tailscale
+#  • firewall: portas do DeskUnlock só das redes locais reais (sem docker), da ancoragem do celular e do Tailscale
 # SEM_PAM=1 pula a parte do PAM.
 set -euo pipefail
 [ "$(id -u)" = 0 ] || { echo "Rode com sudo."; exit 1; }
@@ -16,8 +16,8 @@ ORIGEM="$(cd "$(dirname "$0")" && pwd)"
 LIB=/usr/local/lib/italock
 
 # ---- Restos da versão com "continuidade" (espelhar, enviar arquivos, webcam), que saiu ----
-# scrcpy/adb que vieram com o Ítalock (os de outros programas ficam), ação "Enviar ao celular" do Nemo e do Nautilus,
-# script de abrir janelas como o usuário, canal local e a configuração da câmera virtual do Ítalock. O módulo
+# scrcpy/adb que vieram com o DeskUnlock (os de outros programas ficam), ação "Enviar ao celular" do Nemo e do Nautilus,
+# script de abrir janelas como o usuário, canal local e a configuração da câmera virtual do DeskUnlock. O módulo
 # v4l2loopback em si NÃO é descarregado nem desinstalado (pode ser de outro programa).
 pkill -f '^/opt/italock/scrcpy/' 2>/dev/null || true
 rm -rf /opt/italock/scrcpy
@@ -57,7 +57,7 @@ rm -rf /opt/.italock-novo.* /opt/.italock-velho.* 2>/dev/null || true
 NOVO=$(mktemp -d /opt/.italock-novo.XXXXXX)
 cp -a "$ORIGEM/app/." "$NOVO/"
 # O app roda como root (pkexec): tudo dele tem de ser do root e sem escrita para grupo/outros. Senão quem for dono
-# (ou do grupo) troca o executável ou uma biblioteca e ganha root na próxima vez que alguém abrir o Ítalock.
+# (ou do grupo) troca o executável ou uma biblioteca e ganha root na próxima vez que alguém abrir o DeskUnlock.
 chown -R root:root "$NOVO"
 chmod -R go-w "$NOVO"
 chmod 755 "$NOVO"
@@ -180,7 +180,7 @@ chmod 755 "$LIB/travar-tela" "$LIB/acordar-tela" "$LIB/estado-tela"
 
 cat > /etc/systemd/system/italock-agent.service <<EOT
 [Unit]
-Description=Ítalock: travar a tela a pedido do celular pareado
+Description=DeskUnlock: travar a tela a pedido do celular pareado
 After=network-online.target
 
 [Service]
@@ -204,7 +204,9 @@ fi
 cat > /usr/share/applications/italock.desktop <<'EOT'
 [Desktop Entry]
 Type=Application
-Name=Ítalock
+Name=DeskUnlock
+GenericName=Unlock with your phone
+Keywords=Italock;Ítalock;unlock;lock;phone;fingerprint;
 Exec=sh -c 'pkexec env DISPLAY="$DISPLAY" XAUTHORITY="$XAUTHORITY" WAYLAND_DISPLAY="$WAYLAND_DISPLAY" XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" /opt/italock/run-italock.sh'
 Icon=italock
 Categories=System;
@@ -223,7 +225,7 @@ pam_ligar() {
   if grep -qE '^auth[[:space:]]+sufficient[[:space:]]+pam_pcbiounlock\.so' "$f"; then
     antigo=1
   elif grep -q pam_pcbiounlock.so "$f"; then
-    echo "  $f já está com o Ítalock (mantido como está)."; return 0
+    echo "  $f já está com o DeskUnlock (mantido como está)."; return 0
   fi
   if ! grep -qE '^@include common-auth$|^auth[[:space:]]+include[[:space:]]+[a-z-]+-auth$' "$f"; then
     echo "  $f tem um formato que não conheço; não mexi. (Destravar pelo celular não vai funcionar nessa tela.)"
@@ -236,7 +238,7 @@ pam_ligar() {
     echo "auth [success=1 default=ignore] pam_pcbiounlock.so"
     sed -E '/^auth[[:space:]]+sufficient[[:space:]]+pam_pcbiounlock\.so/d; /^# Ítalock:/d; s/^@include common-auth$/auth substack common-auth/; s/^auth([[:space:]]+)include([[:space:]]+)([a-z-]+-auth)$/auth\1substack\2\3/' "$f"
   } > "$tmp"
-  # Confere antes de trocar: exatamente uma linha do Ítalock e a pilha de senha ainda lá. Troca de uma vez (mv).
+  # Confere antes de trocar: exatamente uma linha do DeskUnlock e a pilha de senha ainda lá. Troca de uma vez (mv).
   if [ "$(grep -c pam_pcbiounlock.so "$tmp")" = 1 ] && grep -qE '^auth[[:space:]]+substack[[:space:]]+[a-z-]+-auth$' "$tmp"; then
     chmod --reference="$f" "$tmp"; chown --reference="$f" "$tmp"; mv -f "$tmp" "$f"
     if [ "$antigo" = 1 ]; then echo "  $f: atualizado para o formato novo."; else echo "  $f: celular ligado (cópia em /root/$1.antes-italock)."; fi
@@ -261,7 +263,7 @@ if [ "${SEM_PAM:-0}" != 1 ]; then
     for p in gnome-shell:do_GNOME plasmashell:do_KDE light-locker:light_locker xscreensaver:xscreensaver i3lock:i3lock swaylock:swaylock hyprlock:hyprlock; do
       command -v "${p%%:*}" >/dev/null 2>&1 && { outro=$(echo "${p#*:}" | tr _ ' '); break; }
     done
-    echo "  Proteção de tela $outro não suportada: o Ítalock vai só travar a tela pelo celular, sem destravar."
+    echo "  Proteção de tela $outro não suportada: o DeskUnlock vai só travar a tela pelo celular, sem destravar."
     echo "  (Suportadas: proteções de tela do Cinnamon, do MATE e do XFCE.)"
   fi
 fi
@@ -284,9 +286,9 @@ if [ -d /etc/italock ]; then
 fi
 
 # ---- Firewall ----
-# Quem alcança as portas do Ítalock:
+# Quem alcança as portas do DeskUnlock:
 #  • as sub-redes privadas em que este computador está AGORA (rotas do kernel), menos as de containers e VMs
-#    (docker0, br-*, veth*, virbr*, lxc*, podman*...): um container comprometido não fala com o Ítalock;
+#    (docker0, br-*, veth*, virbr*, lxc*, podman*...): um container comprometido não fala com o DeskUnlock;
 #  • as faixas fixas de ancoragem do celular: 192.168.42.0/24 (cabo USB no Android), 192.168.43.0/24 (roteador Wi-Fi
 #    do Android) e 172.20.10.0/28 (roteador do iPhone);
 #  • o Tailscale só pela tailscale0 (100.64.0.0/10).
@@ -306,7 +308,7 @@ FAIXAS=$( {
 # Faixas inteiras das versões antigas (para apagar as regras delas no firewalld; no ufw sai tudo pelo comentário)
 FAIXAS_ANTIGAS="192.168.0.0/16 10.0.0.0/8 172.16.0.0/12"
 if command -v ufw >/dev/null 2>&1; then
-  # Tira as regras antigas do Ítalock (inclusive as "Anywhere" e as de faixa inteira) e põe as novas: sem duplicar
+  # Tira as regras antigas do DeskUnlock (inclusive as "Anywhere" e as de faixa inteira) e põe as novas: sem duplicar
   ufw status numbered 2>/dev/null | grep -E '# Italock$' | sed -E 's/^\[ *([0-9]+)\].*/\1/' | sort -rn | while read -r n; do
     ufw --force delete "$n" >/dev/null
   done || true
@@ -332,7 +334,7 @@ fi
 printf '%s\n' $FAIXAS > "$LIB/faixas-firewall"  # o desinstalador apaga exatamente estas no firewalld
 
 echo
-echo "Ítalock instalado.${USUARIO:+ Usuário da sessão: $USUARIO.}"
+echo "DeskUnlock instalado.${USUARIO:+ Usuário da sessão: $USUARIO.}"
 [ -n "$PROTECAO" ] && echo "Destravar pelo celular ligado na proteção de tela:$PROTECAO."
 command -v xdotool >/dev/null 2>&1 || echo "Dica: instale o xdotool para o botão Destravar do celular abrir a caixa de senha sozinho."
-echo "Abra o Ítalock no menu e toque em Parear celular."
+echo "Abra o DeskUnlock no menu e toque em Parear celular."

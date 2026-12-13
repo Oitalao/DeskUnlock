@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">Déverrouiller %1$s</string>
     <string name="shortcut_lock">Verrouiller %1$s</string>
-    <string name="shortcut_removed">Ordinateur supprimé d\'Ítalock</string>
+    <string name="shortcut_removed">Ordinateur supprimé de DeskUnlock</string>
 
     <string name="quick_confirm_lock_title">Verrouiller %1$s ?</string>
 

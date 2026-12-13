@@ -54,7 +54,7 @@
     <string name="when_yesterday">hier à %1$s</string>
     <string name="when_date">le %2$s à %1$s</string>
 
-    <string name="notif_service_title">Ítalock actif</string>
+    <string name="notif_service_title">DeskUnlock actif</string>
     <string name="notif_service_text">En attente des demandes de vos ordinateurs</string>
     <string name="channel_status">Service actif</string>
     <string name="channel_prompt">Demandes de déverrouillage</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">Paramètres (autorisation manquante)</string>
     <string name="home_notifications_off">Notifications désactivées : les demandes de l\'ordinateur n\'apparaîtront pas.</string>
     <string name="home_empty_title">Aucun ordinateur associé</string>
-    <string name="home_empty_text">Installez Ítalock sur l\'ordinateur et scannez le QR code qu\'il affiche.</string>
+    <string name="home_empty_text">Installez DeskUnlock sur l\'ordinateur et scannez le QR code qu\'il affiche.</string>
     <string name="home_open_details">Ouvrir les détails</string>
     <string name="home_needs_repair">Associez à nouveau : le mot de passe enregistré a été perdu</string>
     <string name="home_waiting_for">En attente de %1$s</string>
@@ -99,7 +99,7 @@
     <string name="settings_missing">Autorisations manquantes</string>
     <string name="settings_missing_notifications">Notifications : sans elles, les demandes de l\'ordinateur n\'apparaissent pas.</string>
     <string name="settings_missing_full_screen">Plein écran : pour que la demande s\'affiche quand le téléphone est verrouillé.</string>
-    <string name="settings_missing_battery">Économie de batterie : Android peut fermer Ítalock.</string>
+    <string name="settings_missing_battery">Économie de batterie : Android peut fermer DeskUnlock.</string>
     <string name="settings_missing_battery_action">Exempter</string>
     <string name="settings_missing_bluetooth">Bluetooth : pour que l\'ordinateur appelle le téléphone sans réseau.</string>
     <string name="settings_section_requests">Demandes de l\'ordinateur</string>
@@ -148,7 +148,7 @@
     <string name="settings_experimental">Fonctions expérimentales</string>
     <string name="settings_experimental_none">Aucune activée</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">À propos d\'Ítalock</string>
+    <string name="settings_about">À propos de DeskUnlock</string>
     <string name="settings_about_sub">Crédits, licence, détails techniques et journaux</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">%d activée</item>
@@ -177,23 +177,23 @@
     <string name="main_tech_available">Disponibles</string>
     <string name="main_tech_unavailable">Indisponibles</string>
     <string name="main_export_failed">Impossible de créer le fichier de journaux.</string>
-    <string name="main_export_subject">Journaux d\'Ítalock</string>
+    <string name="main_export_subject">Journaux de DeskUnlock</string>
     <string name="main_export_chooser">Envoyer les journaux</string>
     <string name="main_export_no_app">Aucune appli pour partager le fichier.</string>
-    <string name="main_scan_prompt">Visez le QR code d\'Ítalock sur l\'ordinateur</string>
+    <string name="main_scan_prompt">Visez le QR code de DeskUnlock sur l\'ordinateur</string>
     <string name="main_pair_invalid_code">Code invalide. Vérifiez et réessayez.</string>
     <string name="main_pair_searching">Recherche de l\'ordinateur</string>
     <string name="main_pair_timeout">L\'association a pris trop de temps. Vérifiez le réseau et réessayez.</string>
     <string name="main_pair_confirm">Confirmez pour enregistrer l\'association</string>
-    <string name="main_pair_not_saved">L\'ordinateur a enregistré l\'association, mais pas le téléphone. Touchez Confirmer à nouveau ; si ça ne marche pas, supprimez ce téléphone dans Ítalock sur l\'ordinateur et associez-le encore une fois.</string>
+    <string name="main_pair_not_saved">L\'ordinateur a enregistré l\'association, mais pas le téléphone. Touchez Confirmer à nouveau ; si ça ne marche pas, supprimez ce téléphone dans DeskUnlock sur l\'ordinateur et associez-le encore une fois.</string>
     <string name="main_pair_bio_title">Enregistrer l\'association avec %1$s</string>
     <string name="main_paired_with">Associé à %1$s</string>
-    <string name="main_pair_cancelled">%1$s L\'ordinateur a déjà enregistré l\'association : touchez Confirmer à nouveau, ou supprimez ce téléphone dans Ítalock sur l\'ordinateur.</string>
+    <string name="main_pair_cancelled">%1$s L\'ordinateur a déjà enregistré l\'association : touchez Confirmer à nouveau, ou supprimez ce téléphone dans DeskUnlock sur l\'ordinateur.</string>
     <string name="main_pair_cancelled_default">Confirmation annulée.</string>
 
     <string name="settings_language">Langue</string>
     <string name="language_system">Automatique (langue du système)</string>
-    <string name="update_available_title">Nouvelle version d’Ítalock : %1$s</string>
+    <string name="update_available_title">Nouvelle version d’DeskUnlock : %1$s</string>
     <string name="update_available_text">Touchez pour télécharger et installer.</string>
     <string name="update_download">Télécharger</string>
 </resources>

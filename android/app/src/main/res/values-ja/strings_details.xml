@@ -8,7 +8,7 @@
     <string name="details_move_up">上へ移動</string>
     <string name="details_move_down">下へ移動</string>
     <string name="details_tile">クイック設定タイルで使う</string>
-    <string name="details_tile_sub">クイック設定の Ítalock ボタンでこのパソコンを操作します。</string>
+    <string name="details_tile_sub">クイック設定の DeskUnlock ボタンでこのパソコンを操作します。</string>
     <string name="details_wake">ネットワーク経由で起動</string>
     <string name="details_wake_sub">同じネットワーク内で、パソコンが有線接続され、パソコン側でこの機能がオンの場合のみ。</string>
     <string name="details_mac">有線 LAN アダプターのアドレス</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Amazfit ウォッチ（偽の着信）</string>
     <string name="exp_watch_sub">リクエストがウォッチに着信として表示されます。無視でロック解除、拒否で却下します。腕から外すと操作はブロックされます。ウォッチとペアリングした Gadgetbridge Voz が必要です。リスク：あなたのウォッチを腕につけた人がロックを解除できてしまいます。</string>
     <string name="exp_wear">Wear OS ウォッチ</string>
-    <string name="exp_wear_sub">リクエストがウォッチ（Galaxy Watch、Pixel Watch など）に「ロック解除」と「拒否」付きで表示され、タイルからロック、ロック解除、起動ができます。ウォッチに Ítalock アプリが入っていて、画面ロックがオンになっている必要があります。スマホから離れているときは Google のインターネット経由になります。リスク：ロックを解除したあなたのウォッチを持つ人がロックを解除できてしまいます。</string>
+    <string name="exp_wear_sub">リクエストがウォッチ（Galaxy Watch、Pixel Watch など）に「ロック解除」と「拒否」付きで表示され、タイルからロック、ロック解除、起動ができます。ウォッチに DeskUnlock アプリが入っていて、画面ロックがオンになっている必要があります。スマホから離れているときは Google のインターネット経由になります。リスク：ロックを解除したあなたのウォッチを持つ人がロックを解除できてしまいます。</string>
     <string name="exp_footer">オンにしたら、各パソコンの詳細画面で使うパソコンを選んでください。ここでオフにすると、すべてでオフになります。</string>
 
     <string name="pair_title">パソコンをペアリング</string>
     <string name="pair_step1_title">パソコンで</string>
-    <string name="pair_step1_text">Ítalock を開いて「スマホをペアリング」を選ぶと、QRコードが表示されます。</string>
+    <string name="pair_step1_text">DeskUnlock を開いて「スマホをペアリング」を選ぶと、QRコードが表示されます。</string>
     <string name="pair_step2_title">同じネットワークまたは Bluetooth</string>
     <string name="pair_step2_text">両方を同じネットワークにつなぐか、USB ケーブルで接続します。Bluetooth の場合は、先にスマホとパソコンをペアリングしてください。</string>
     <string name="pair_allow_bt">Bluetooth を許可</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">リスクを理解しました</string>
     <string name="danger_turn_on_wait">オンにする（%1$d）</string>
 
-    <string name="diag_header">Ítalock のログ</string>
+    <string name="diag_header">DeskUnlock のログ</string>
     <string name="diag_generated">作成日時</string>
     <string name="diag_version">バージョン</string>
     <string name="diag_device">端末</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">時刻がずれています</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">このウィジェットで操作するパソコンは？</string>
-    <string name="widget_config_empty">ペアリング済みのパソコンがありません。Ítalock を開いて、先にペアリングしてください。</string>
+    <string name="widget_config_empty">ペアリング済みのパソコンがありません。DeskUnlock を開いて、先にペアリングしてください。</string>
 </resources>

@@ -13,11 +13,11 @@ android {
         applicationId = "br.italo.italock"
         minSdk = 30
         targetSdk = 36
-        versionCode = 16
-        versionName = "1.10.1"
+        versionCode = 17
+        versionName = "1.11.0"
     }
 
-    // Chave oficial do Ítalock: fica fora do repositório. Sem ela, o build usa a chave de depuração do Android
+    // Chave oficial do DeskUnlock: fica fora do repositório. Sem ela, o build usa a chave de depuração do Android
     // (o APK funciona, mas não instala por cima do APK oficial).
     val chaveOficial = rootProject.file("italock.keystore")
     signingConfigs {

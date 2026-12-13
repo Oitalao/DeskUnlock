@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls.Basic
 
-// Botão do Ítalock. kind: "primary" (laranja — uma por tela), "secondary", "text", "danger", "icon".
+// Botão do DeskUnlock. kind: "primary" (laranja — uma por tela), "secondary", "text", "danger", "icon".
 Button {
     id: control
     property string kind: "secondary"

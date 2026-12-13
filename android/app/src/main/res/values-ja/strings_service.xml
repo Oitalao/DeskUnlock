@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">%1$s のロックを解除</string>
     <string name="shortcut_lock">%1$s をロック</string>
-    <string name="shortcut_removed">パソコンは Ítalock から削除されました</string>
+    <string name="shortcut_removed">パソコンは DeskUnlock から削除されました</string>
 
     <string name="quick_confirm_lock_title">%1$s をロックしますか？</string>
 

@@ -54,7 +54,7 @@
     <string name="when_yesterday">yesterday at %1$s</string>
     <string name="when_date">%2$s at %1$s</string>
 
-    <string name="notif_service_title">Ítalock is active</string>
+    <string name="notif_service_title">DeskUnlock is active</string>
     <string name="notif_service_text">Waiting for requests from your computers</string>
     <string name="channel_status">Active service</string>
     <string name="channel_prompt">Unlock requests</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">Settings (something needs permission)</string>
     <string name="home_notifications_off">Notifications are off: requests from the computer will not show up.</string>
     <string name="home_empty_title">No paired computers</string>
-    <string name="home_empty_text">Install Ítalock on the computer and scan the QR code it shows.</string>
+    <string name="home_empty_text">Install DeskUnlock on the computer and scan the QR code it shows.</string>
     <string name="home_open_details">Open details</string>
     <string name="home_needs_repair">Pair again: the saved password was lost</string>
     <string name="home_waiting_for">Waiting for %1$s</string>
@@ -96,7 +96,7 @@
     <string name="settings_missing">Needs permission</string>
     <string name="settings_missing_notifications">Notifications: without them, requests from the computer do not show up.</string>
     <string name="settings_missing_full_screen">Full screen: so the request shows up while the phone is locked.</string>
-    <string name="settings_missing_battery">Battery optimization: Android may close Ítalock.</string>
+    <string name="settings_missing_battery">Battery optimization: Android may close DeskUnlock.</string>
     <string name="settings_missing_battery_action">Allow</string>
     <string name="settings_missing_bluetooth">Bluetooth: so the computer can reach the phone without a network.</string>
     <string name="settings_section_requests">Computer requests</string>
@@ -143,7 +143,7 @@
     <string name="settings_experimental">Experimental features</string>
     <string name="settings_experimental_none">None turned on</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">About Ítalock</string>
+    <string name="settings_about">About DeskUnlock</string>
     <string name="settings_about_sub">Credits, license, technical details and logs</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">%d on</item>
@@ -171,23 +171,23 @@
     <string name="main_tech_available">Available</string>
     <string name="main_tech_unavailable">Unavailable</string>
     <string name="main_export_failed">Could not create the log file.</string>
-    <string name="main_export_subject">Ítalock logs</string>
+    <string name="main_export_subject">DeskUnlock logs</string>
     <string name="main_export_chooser">Send logs</string>
     <string name="main_export_no_app">No app available to share the file.</string>
-    <string name="main_scan_prompt">Point at the Ítalock QR code on the computer</string>
+    <string name="main_scan_prompt">Point at the DeskUnlock QR code on the computer</string>
     <string name="main_pair_invalid_code">Invalid code. Check it and try again.</string>
     <string name="main_pair_searching">Looking for the computer</string>
     <string name="main_pair_timeout">Pairing took too long. Check the network and try again.</string>
     <string name="main_pair_confirm">Confirm to save the pairing</string>
-    <string name="main_pair_not_saved">The computer saved the pairing, but the phone did not. Tap Confirm again; if that does not work, remove this phone in Ítalock on the computer and pair again.</string>
+    <string name="main_pair_not_saved">The computer saved the pairing, but the phone did not. Tap Confirm again; if that does not work, remove this phone in DeskUnlock on the computer and pair again.</string>
     <string name="main_pair_bio_title">Save pairing with %1$s</string>
     <string name="main_paired_with">Paired with %1$s</string>
-    <string name="main_pair_cancelled">%1$s The computer already saved the pairing: tap Confirm again, or remove this phone in Ítalock on the computer.</string>
+    <string name="main_pair_cancelled">%1$s The computer already saved the pairing: tap Confirm again, or remove this phone in DeskUnlock on the computer.</string>
     <string name="main_pair_cancelled_default">Confirmation canceled.</string>
 
     <string name="settings_language">Language</string>
     <string name="language_system">Automatic (system language)</string>
-    <string name="update_available_title">New Ítalock version: %1$s</string>
+    <string name="update_available_title">New DeskUnlock version: %1$s</string>
     <string name="update_available_text">Tap to download and install.</string>
     <string name="update_download">Download</string>
 </resources>

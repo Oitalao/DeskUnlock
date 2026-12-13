@@ -1,16 +1,18 @@
-[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Italiano** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
+[English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Italiano** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Icona di Ítalock">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Icona di DeskUnlock">
 
-# Ítalock
+# DeskUnlock
+
+<sub>Prima si chiamava Ítalock.</sub>
 
 **Sblocca il computer con l'impronta del telefono.**
 
 Invece di digitare la password ogni volta, il computer la chiede al tuo telefono Android e tu confermi con l'impronta o con il volto. Dal telefono puoi anche bloccare il computer con un tocco, da vicino o da lontano.
 
-[![Versione](https://img.shields.io/github/v/release/Oitalao/Italock?label=versione&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
+[![Versione](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=versione&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
 [![Licenza GPL 3.0](https://img.shields.io/badge/licenza-GPL%203.0-003399)](LICENSE)
 ![Windows, Linux e Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-gratuito-555)
 
@@ -22,11 +24,11 @@ Ti servono **due cose**: il programma sul computer e l'app sul telefono.
 
 | Dove | File | Funziona su |
 | --- | --- | --- |
-| 💻 **Computer con Windows** | [**Scarica ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 e 11 (64 bit) |
-| 📱 **Telefono Android** | [**Scarica Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 o successivo |
-| 🐧 Computer con Linux | [Scarica ItalockLinux.run](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 o successivi |
+| 💻 **Computer con Windows** | [**Scarica DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 e 11 (64 bit) |
+| 📱 **Telefono Android** | [**Scarica DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 o successivo |
+| 🐧 Computer con Linux | [Scarica DeskUnlockLinux.run](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 o successivi |
 
-È tutto gratuito, senza pubblicità, senza registrazione e senza bisogno di internet. Le versioni precedenti si trovano nella pagina delle [release](https://github.com/Oitalao/Italock/releases).
+È tutto gratuito, senza pubblicità, senza registrazione e senza bisogno di internet. Le versioni precedenti si trovano nella pagina delle [release](https://github.com/Oitalao/DeskUnlock/releases).
 
 ## Cosa fa
 
@@ -34,12 +36,12 @@ Ti servono **due cose**: il programma sul computer e l'app sul telefono.
 - 🔒 **Blocca il computer dal telefono**: dall'app, dal widget nella schermata Home, dalla scorciatoia nel pannello delle notifiche o avvicinando il telefono a un tag NFC.
 - 🛜 **Funziona via Wi-Fi, cavo USB o Bluetooth.** Da lontano funziona anche tramite [Tailscale](https://tailscale.com/), una rete privata gratuita.
 - 🖥️ **Più computer sullo stesso telefono**, e più telefoni sullo stesso computer, senza limiti.
-- 🔑 **La tua password resta valida.** Ítalock è solo un modo più rapido per entrare. Se il telefono è scarico o lontano, digita la password come sempre.
+- 🔑 **La tua password resta valida.** DeskUnlock è solo un modo più rapido per entrare. Se il telefono è scarico o lontano, digita la password come sempre.
 - 🌐 **Disponibile in 13 lingue.** Il programma si apre in portoghese; per cambiare lingua, apri **Configurações** (Impostazioni) e scegli **Idioma** (Lingua), sia sul computer sia sul telefono. Tema scuro di serie, con opzione per il tema chiaro.
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="Schermata principale di Ítalock su Windows">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Impostazioni di Ítalock su Windows">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="Schermata principale di DeskUnlock su Windows">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Impostazioni di DeskUnlock su Windows">
 </p>
 <p align="center">
   <img src="docs/prints/celular-inicio.png" width="45%" alt="App sul telefono con due computer associati">
@@ -54,26 +56,26 @@ Sono tre passaggi: installare sul computer, installare sul telefono e collegare 
 
 ### 1. Sul computer (Windows)
 
-1. Scarica [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) e apri il file.
+1. Scarica [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) e apri il file.
 2. Windows potrebbe mostrare il messaggio **"PC protetto da Windows"**. Compare con i programmi che non pagano la firma digitale di Microsoft. Fai clic su **Ulteriori informazioni** e poi su **Esegui comunque**.
 3. Fai clic su **Sì** quando Windows chiede l'autorizzazione e segui l'installazione fino alla fine.
-4. Ítalock si apre da solo e lascia un'icona vicino all'orologio.
+4. DeskUnlock si apre da solo e lascia un'icona vicino all'orologio.
 
 > [!IMPORTANT]
 > **Accedi a Windows con un account Microsoft (quello con l'indirizzo email)?** Allora Windows deve accettare la password, e non solo il PIN o il volto. Apri **Impostazioni › Account › Opzioni di accesso** e **disattiva** l'opzione *"Per una maggiore sicurezza, consenti solo l'accesso con Windows Hello per gli account Microsoft su questo dispositivo"*. Se non hai mai creato una password per l'account, creala su [account.microsoft.com](https://account.microsoft.com/security).
 
 ### 2. Sul telefono (Android)
 
-1. Sul telefono, scarica [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) e tocca il file scaricato.
+1. Sul telefono, scarica [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) e tocca il file scaricato.
 2. Se Android avvisa che non può installare app da questa fonte, tocca **Impostazioni**, attiva **Consenti da questa fonte** e torna indietro.
 3. Se compare un avviso di Google Play Protect, tocca **Altri dettagli** e poi **Installa comunque**. L'avviso compare per qualsiasi app che non provenga dal Play Store.
-4. Apri Ítalock e accetta le notifiche. In **Impostazioni**, tocca **Consenti** / **Escludi** su ogni voce della sezione *Permessi mancanti*, così Android non chiude l'app.
+4. Apri DeskUnlock e accetta le notifiche. In **Impostazioni**, tocca **Consenti** / **Escludi** su ogni voce della sezione *Permessi mancanti*, così Android non chiude l'app.
 
 ### 3. Collegare il telefono al computer (una sola volta)
 
 1. Tieni il computer e il telefono **sulla stessa rete Wi-Fi** (o collegati con il cavo USB).
-2. Sul computer, apri Ítalock e fai clic su **Associa telefono**. Compare un codice QR.
-3. Sul telefono, apri Ítalock, tocca **+** e poi **Scansiona QR code**. Inquadra lo schermo del computer con la fotocamera.
+2. Sul computer, apri DeskUnlock e fai clic su **Associa telefono**. Compare un codice QR.
+3. Sul telefono, apri DeskUnlock, tocca **+** e poi **Scansiona QR code**. Inquadra lo schermo del computer con la fotocamera.
 4. Fatto. Il computer compare sullo schermo del telefono.
 
 <p align="center">
@@ -84,9 +86,9 @@ Sono tre passaggi: installare sul computer, installare sul telefono e collegare 
 
 **Per sbloccare:** con il computer bloccato, premi un tasto qualsiasi. Sul telefono arriva una notifica; toccala e conferma con l'impronta o il volto. Il computer si sblocca da solo.
 
-Puoi anche sbloccare **direttamente dal telefono**, senza avvicinarti al computer: apri Ítalock e tocca **Sblocca** nella scheda del computer.
+Puoi anche sbloccare **direttamente dal telefono**, senza avvicinarti al computer: apri DeskUnlock e tocca **Sblocca** nella scheda del computer.
 
-**Per bloccare:** tocca **Blocca** nell'app. Se preferisci, aggiungi il widget di Ítalock alla schermata Home o la scorciatoia al pannello delle notifiche (abbassa il pannello, tocca la matita e trascina Ítalock).
+**Per bloccare:** tocca **Blocca** nell'app. Se preferisci, aggiungi il widget di DeskUnlock alla schermata Home o la scorciatoia al pannello delle notifiche (abbassa il pannello, tocca la matita e trascina DeskUnlock).
 
 ## Domande frequenti
 
@@ -100,7 +102,7 @@ Sì. Il telefono e il computer comunicano direttamente, senza passare da nessun 
 <details>
 <summary><b>E se perdo il telefono o si scarica?</b></summary>
 
-Digita la password normalmente. Ítalock non toglie mai la password, il PIN o Windows Hello dalla schermata di accesso: aggiunge soltanto un'opzione in più. Se perdi il telefono, apri Ítalock sul computer e rimuovi quel telefono dall'elenco.
+Digita la password normalmente. DeskUnlock non toglie mai la password, il PIN o Windows Hello dalla schermata di accesso: aggiunge soltanto un'opzione in più. Se perdi il telefono, apri DeskUnlock sul computer e rimuovi quel telefono dall'elenco.
 
 </details>
 
@@ -108,15 +110,15 @@ Digita la password normalmente. Ítalock non toglie mai la password, il PIN o Wi
 <summary><b>La notifica non arriva sul telefono.</b></summary>
 
 - Controlla che entrambi siano sulla stessa rete Wi-Fi, oppure che il Bluetooth sia attivo su tutti e due.
-- Sul telefono, apri Ítalock › **Impostazioni** e consenti tutto ciò che compare in *Permessi mancanti*, soprattutto il **risparmio energetico**. Alcuni telefoni (Xiaomi, Samsung, Motorola) chiudono le app in background; cerca "Ítalock" nelle impostazioni della batteria del dispositivo e scegli **Senza restrizioni**.
-- Se hai un antivirus o un firewall sul computer, consenti Ítalock al suo interno.
+- Sul telefono, apri DeskUnlock › **Impostazioni** e consenti tutto ciò che compare in *Permessi mancanti*, soprattutto il **risparmio energetico**. Alcuni telefoni (Xiaomi, Samsung, Motorola) chiudono le app in background; cerca "DeskUnlock" nelle impostazioni della batteria del dispositivo e scegli **Senza restrizioni**.
+- Se hai un antivirus o un firewall sul computer, consenti DeskUnlock al suo interno.
 
 </details>
 
 <details>
 <summary><b>Funziona da lontano, fuori casa?</b></summary>
 
-Sì, con [Tailscale](https://tailscale.com/download), che è gratuito. Installa Tailscale sul computer e sul telefono e accedi con lo stesso account su entrambi. Da quel momento Ítalock trova il computer ovunque tu sia.
+Sì, con [Tailscale](https://tailscale.com/download), che è gratuito. Installa Tailscale sul computer e sul telefono e accedi con lo stesso account su entrambi. Da quel momento DeskUnlock trova il computer ovunque tu sia.
 
 </details>
 
@@ -130,8 +132,8 @@ No. Per ora, solo Android.
 <details>
 <summary><b>Come si disinstalla?</b></summary>
 
-- **Windows:** Impostazioni › App › Ítalock › Disinstalla. Ti chiede se vuoi cancellare anche i telefoni associati.
-- **Linux:** `sudo sh ItalockLinux.run --desinstalar`
+- **Windows:** Impostazioni › App › DeskUnlock › Disinstalla. Ti chiede se vuoi cancellare anche i telefoni associati.
+- **Linux:** `sudo sh DeskUnlockLinux.run --desinstalar`
 - **Android:** come qualsiasi altra app.
 
 </details>
@@ -141,10 +143,10 @@ No. Per ora, solo Android.
 L'installer per Linux è un unico file. Nel terminale, dentro la cartella in cui è stato scaricato:
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
-Su Linux, Ítalock gestisce il **salvaschermo** (la schermata che appare quando il computer si blocca). L'accesso, `sudo` e SSH continuano a funzionare solo con la password.
+Su Linux, DeskUnlock gestisce il **salvaschermo** (la schermata che appare quando il computer si blocca). L'accesso, `sudo` e SSH continuano a funzionare solo con la password.
 
 | Ambiente | Sbloccare dal telefono | Bloccare dal telefono |
 | --- | :---: | :---: |
@@ -157,7 +159,7 @@ Sono disattivate di serie, in **Impostazioni › Funzioni sperimentali** sul tel
 
 - **Sblocco automatico da vicino**, via Bluetooth o sulla stessa rete.
 - **Sblocca dalla notifica**, senza aprire l'app.
-- **Orologio Wear OS** (Galaxy Watch, Pixel Watch e altri): la richiesta compare sull'orologio. Bisogna installare [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk) sull'orologio.
+- **Orologio Wear OS** (Galaxy Watch, Pixel Watch e altri): la richiesta compare sull'orologio. Bisogna installare [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk) sull'orologio.
 
 ## Per chi programma
 

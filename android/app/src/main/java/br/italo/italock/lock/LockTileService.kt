@@ -35,10 +35,10 @@ class LockTileService : TileService() {
         val pc = PairingStore(this).tilePc()
         if (pc == null) {
             val none = PairingStore(this).tileDeviceId == PairingStore.TILE_NONE
-            show(Tile.STATE_UNAVAILABLE, "Ítalock", L10n.s(if (none) R.string.tile_no_pc else R.string.tile_not_paired), R.drawable.ic_lock)
+            show(Tile.STATE_UNAVAILABLE, "DeskUnlock", L10n.s(if (none) R.string.tile_no_pc else R.string.tile_not_paired), R.drawable.ic_lock)
             return
         }
-        val name = if (br.italo.italock.data.AppPrefs(this).hideNameNow(this)) "Ítalock" else pc.displayName
+        val name = if (br.italo.italock.data.AppPrefs(this).hideNameNow(this)) "DeskUnlock" else pc.displayName
         show(Tile.STATE_INACTIVE, name, L10n.s(R.string.tile_querying), R.drawable.ic_lock)
         busy = true
         thread(isDaemon = true) {

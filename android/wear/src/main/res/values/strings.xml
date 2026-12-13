@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Textos do app do relógio em português do Brasil (padrão). O idioma segue o escolhido no Ítalock do celular.
+  Textos do app do relógio em português do Brasil (padrão). O idioma segue o escolhido no DeskUnlock do celular.
   Regra dos textos: nada de travessão, meia risca ou hífen como pontuação.
 -->
 <resources>
-    <string name="app_name" translatable="false">Ítalock</string>
-    <string name="tile_label" translatable="false">Ítalock</string>
+    <string name="app_name" translatable="false">DeskUnlock</string>
+    <string name="tile_label" translatable="false">DeskUnlock</string>
     <string name="tile_description">Seus computadores e o botão certo para cada um</string>
 
     <!-- Estado do computador -->
@@ -25,9 +25,9 @@
     <string name="close">Fechar</string>
 
     <!-- Lista e tile -->
-    <string name="phone_missing_long">Celular não encontrado. Abra o Ítalock no celular e ligue Relógio Wear OS nos recursos experimentais.</string>
-    <string name="open_on_phone">Abra o Ítalock no celular</string>
-    <string name="phone_missing">Celular não encontrado. Abra o Ítalock no celular.</string>
+    <string name="phone_missing_long">Celular não encontrado. Abra o DeskUnlock no celular e ligue Relógio Wear OS nos recursos experimentais.</string>
+    <string name="open_on_phone">Abra o DeskUnlock no celular</string>
+    <string name="phone_missing">Celular não encontrado. Abra o DeskUnlock no celular.</string>
     <!-- Aviso curto do tile: %1$s = ação e nome do computador (ex.: Travar Notebook). -->
     <string name="tile_sending">%1$s: enviando</string>
 

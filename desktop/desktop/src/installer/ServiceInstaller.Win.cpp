@@ -132,7 +132,7 @@ void ServiceInstaller::Install() {
   if(!result)
     m_Logger(I18n::Get("error_firewall_rule_add", I18n::Tr("Firewall do Windows (tela de bloqueio)")));
 
-  m_Logger(I18n::Tr("Definindo o Ítalock como opção padrão da tela de bloqueio..."));
+  m_Logger(I18n::Tr("Definindo o DeskUnlock como opção padrão da tela de bloqueio..."));
   for(auto device : PairedDevicesStorage::GetDevices()) {
     if(!PlatformHelper::SetDefaultCredProv(device.userName, CRED_PROVIDER_GUID))
       m_Logger(I18n::Tr("Não foi possível definir a opção padrão da tela de bloqueio para '{}'.", device.userName));

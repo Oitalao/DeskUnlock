@@ -1,180 +1,181 @@
-**Português (Brasil)** · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="Ícone do Ítalock">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="DeskUnlock icon">
 
-# Ítalock
+# DeskUnlock
 
-**Destrave o computador com a digital do celular.**
+<sub>Formerly called Ítalock.</sub>
 
-Em vez de digitar a senha toda vez, o computador pede ao seu celular Android e você confirma com a digital ou o rosto. Pelo celular, você também trava o computador com um toque, de perto ou de longe.
+**Unlock your computer with your phone's fingerprint.**
 
-[![Versão](https://img.shields.io/github/v/release/Oitalao/Italock?label=vers%C3%A3o&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
-[![Licença GPL 3.0](https://img.shields.io/badge/licen%C3%A7a-GPL%203.0-003399)](LICENSE)
-![Windows, Linux e Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-gratuito-555)
+Instead of typing your password every time, the computer asks your Android phone and you confirm with your fingerprint or face. From the phone, you can also lock the computer with one tap, whether you are nearby or far away.
+
+[![Version](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=version&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
+[![GPL 3.0 license](https://img.shields.io/badge/license-GPL%203.0-003399)](LICENSE)
+![Windows, Linux and Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-free-555)
 
 </div>
 
-## Baixar
+## Download
 
-Você precisa de **duas coisas**: o programa no computador e o aplicativo no celular.
+You need **two things**: the program on the computer and the app on the phone.
 
-| Onde | Arquivo | Funciona em |
+| Where | File | Works on |
 | --- | --- | --- |
-| 💻 **Computador com Windows** | [**Baixar ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 e 11 (64 bits) |
-| 📱 **Celular Android** | [**Baixar Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 ou mais novo |
-| 🐧 Computador com Linux | [Baixar ItalockLinux.run](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 ou mais novos |
+| 💻 **Windows computer** | [**Download DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 and 11 (64 bit) |
+| 📱 **Android phone** | [**Download DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 or newer |
+| 🐧 Linux computer | [Download DeskUnlockLinux.run](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04, Linux Mint 21, Debian 12 or newer |
 
-Tudo é gratuito, sem propaganda, sem cadastro e sem internet obrigatória. As versões anteriores ficam na página de [lançamentos](https://github.com/Oitalao/Italock/releases).
+Everything is free, with no ads, no sign up and no internet required. Older versions are on the [releases](https://github.com/Oitalao/DeskUnlock/releases) page.
 
-## O que ele faz
+## What it does
 
-- 🔓 **Destrava o computador pela digital ou pelo rosto** do celular, na tela de bloqueio e na tela de entrada do Windows.
-- 🔒 **Trava o computador pelo celular**: pelo aplicativo, pelo widget na tela inicial, pelo atalho da barra de notificações ou encostando o celular numa etiqueta NFC.
-- 🛜 **Funciona por Wi-Fi, cabo USB ou Bluetooth.** De longe, também funciona pelo [Tailscale](https://tailscale.com/), uma rede privada gratuita.
-- 🖥️ **Vários computadores no mesmo celular**, e vários celulares no mesmo computador, sem limite.
-- 🔑 **Sua senha continua valendo.** O Ítalock é só um jeito mais rápido de entrar. Se o celular estiver sem bateria ou longe, é só digitar a senha como sempre.
-- 🇧🇷 **Tudo em português.** Tema escuro de fábrica, com opção de tema claro.
-- 🌐 **Também em outros 12 idiomas.** O programa abre em português; para trocar, use a opção **Idioma** nas **Configurações**, no computador e no celular.
+- 🔓 **Unlocks the computer with your phone's fingerprint or face**, on the lock screen and on the Windows sign in screen.
+- 🔒 **Locks the computer from your phone**: from the app, from the home screen widget, from the shortcut in the notification panel or by tapping the phone on an NFC tag.
+- 🛜 **Works over Wi-Fi, USB cable or Bluetooth.** From far away, it also works through [Tailscale](https://tailscale.com/), a free private network.
+- 🖥️ **Several computers on the same phone**, and several phones on the same computer, with no limit.
+- 🔑 **Your password still works.** DeskUnlock is just a faster way to get in. If the phone is out of battery or far away, just type your password as usual.
+- 🌐 **Available in 13 languages.** The program opens in Portuguese by default; to change it, open **Configurações** (Settings) and pick **Idioma** (Language), on both the computer and the phone. Dark theme by default, with a light theme option.
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="Tela inicial do Ítalock no Windows">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="Configurações do Ítalock no Windows">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="DeskUnlock home screen on Windows">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="DeskUnlock settings on Windows">
 </p>
 <p align="center">
-  <img src="docs/prints/celular-inicio.png" width="45%" alt="Aplicativo no celular com dois computadores pareados">
+  <img src="docs/prints/celular-inicio.png" width="45%" alt="Phone app with two paired computers">
 </p>
 <p align="center">
-  <img src="docs/prints/android-inicio.png" width="98%" alt="Aplicativo no tablet mostrando um computador destravado">
+  <img src="docs/prints/android-inicio.png" width="98%" alt="App on a tablet showing an unlocked computer">
 </p>
 
-## Como instalar
+## How to install
 
-São três passos: instalar no computador, instalar no celular e ligar os dois uma única vez.
+There are three steps: install on the computer, install on the phone and connect the two, just once.
 
-### 1. No computador (Windows)
+### 1. On the computer (Windows)
 
-1. Baixe o [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) e abra o arquivo.
-2. O Windows pode mostrar a mensagem **"O Windows protegeu o computador"**. Isso aparece com programas que não pagam pela assinatura digital da Microsoft. Clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. Clique em **Sim** quando o Windows pedir permissão e siga o instalador até o fim.
-4. O Ítalock abre sozinho e fica com um ícone perto do relógio.
+1. Download [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) and open the file.
+2. Windows may show the message **"Windows protected your PC"**. This shows up for programs that do not pay for Microsoft's digital signature. Click **More info** and then **Run anyway**.
+3. Click **Yes** when Windows asks for permission and follow the installer to the end.
+4. DeskUnlock opens on its own and keeps an icon near the clock.
 
 > [!IMPORTANT]
-> **Usa conta Microsoft (aquela com e-mail) para entrar no Windows?** Então o Windows precisa aceitar senha, e não só PIN ou rosto. Abra **Configurações › Contas › Opções de entrada** e **desligue** a opção *"Para maior segurança, permitir apenas a entrada do Windows Hello para contas Microsoft neste dispositivo"*. Se você nunca criou uma senha para a conta, crie em [account.microsoft.com](https://account.microsoft.com/security).
+> **Do you sign in to Windows with a Microsoft account (the one with an email address)?** Then Windows needs to accept a password, not only a PIN or your face. Open **Settings › Accounts › Sign-in options** and **turn off** the option *"For improved security, only allow Windows Hello sign-in for Microsoft accounts on this device"*. If you never created a password for the account, create one at [account.microsoft.com](https://account.microsoft.com/security).
 
-### 2. No celular (Android)
+### 2. On the phone (Android)
 
-1. No celular, baixe o [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) e toque no arquivo baixado.
-2. Se o Android avisar que não pode instalar apps desta fonte, toque em **Configurações**, ligue **Permitir desta fonte** e volte.
-3. Se aparecer um aviso do Google Play Protect, toque em **Mais detalhes** e em **Instalar mesmo assim**. O aviso aparece para qualquer app que não veio da Play Store.
-4. Abra o Ítalock e aceite as notificações. Em **Configurações**, toque em **Permitir** / **Liberar** em cada item da seção *Falta permitir*, para o Android não fechar o app.
+1. On the phone, download [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) and tap the downloaded file.
+2. If Android says it cannot install apps from this source, tap **Settings**, turn on **Allow from this source** and go back.
+3. If a Google Play Protect warning appears, tap **More details** and **Install anyway**. The warning appears for any app that did not come from the Play Store.
+4. Open DeskUnlock and allow notifications. In **Settings**, tap **Allow** on each item in the *Needs permission* section, so Android does not close the app.
 
-### 3. Ligar o celular ao computador (só uma vez)
+### 3. Connect the phone to the computer (just once)
 
-1. Deixe o computador e o celular **no mesmo Wi-Fi** (ou ligados pelo cabo USB).
-2. No computador, abra o Ítalock e clique em **Parear celular**. Aparece um QR code.
-3. No celular, abra o Ítalock, toque no **+** e em **Ler QR code**. Aponte a câmera para a tela do computador.
-4. Pronto. O computador aparece na tela do celular.
+1. Keep the computer and the phone **on the same Wi-Fi** (or connected by USB cable).
+2. On the computer, open DeskUnlock and click **Pair phone**. A QR code appears.
+3. On the phone, open DeskUnlock, tap **+** and then **Scan QR code**. Point the camera at the computer screen.
+4. Done. The computer shows up on the phone screen.
 
 <p align="center">
-  <img src="docs/prints/android-parear.png" width="98%" alt="Tela de parear computador no celular">
+  <img src="docs/prints/android-parear.png" width="98%" alt="Pair computer screen on the phone">
 </p>
 
-## Como usar no dia a dia
+## Everyday use
 
-**Para destravar:** com o computador travado, aperte qualquer tecla. Chega uma notificação no celular; toque nela e confirme com a digital ou o rosto. O computador destrava sozinho.
+**To unlock:** with the computer locked, press any key. A notification arrives on the phone; tap it and confirm with your fingerprint or face. The computer unlocks on its own.
 
-Também dá para destravar **pelo próprio celular**, sem chegar perto do computador: abra o Ítalock e toque em **Destravar** no cartão do computador.
+You can also unlock **from the phone itself**, without going near the computer: open DeskUnlock and tap **Unlock** on the computer's card.
 
-**Para travar:** toque em **Travar** no aplicativo. Se preferir, adicione o widget do Ítalock na tela inicial ou o atalho na barra de notificações (puxe a barra, toque no lápis e arraste o Ítalock).
+**To lock:** tap **Lock** in the app. If you prefer, add the DeskUnlock widget to the home screen or the shortcut to the notification panel (pull down the panel, tap the pencil and drag DeskUnlock).
 
-## Perguntas frequentes
+## Frequently asked questions
 
 <details>
-<summary><b>É seguro?</b></summary>
+<summary><b>Is it safe?</b></summary>
 
-Sim. Celular e computador conversam direto, sem passar por nenhum servidor na internet, e tudo vai criptografado (AES 256). Cada pedido de destravar precisa da sua digital, do seu rosto ou do bloqueio de tela do celular, e só vale por alguns segundos. A senha do Windows fica cifrada no computador e a chave que abre essa cifra fica só no celular: um sem o outro não serve para nada. E o código é aberto: qualquer pessoa pode conferir o que o programa faz.
+Yes. The phone and the computer talk directly, without going through any server on the internet, and everything is encrypted (AES 256). Every unlock request needs your fingerprint, your face or your phone's screen lock, and it is only valid for a few seconds. The Windows password is stored encrypted on the computer, and the key that opens it is kept only on the phone: one without the other is useless. And the code is open: anyone can check what the program does.
 
 </details>
 
 <details>
-<summary><b>E se eu perder o celular ou ele ficar sem bateria?</b></summary>
+<summary><b>What if I lose my phone or its battery runs out?</b></summary>
 
-Digite a senha normalmente. O Ítalock nunca tira a senha, o PIN ou o Windows Hello da tela de entrada: ele só acrescenta mais uma opção. Se perder o celular, abra o Ítalock no computador e remova esse celular da lista.
-
-</details>
-
-<details>
-<summary><b>A notificação não chega no celular.</b></summary>
-
-- Confira se os dois estão no mesmo Wi-Fi, ou se o Bluetooth está ligado nos dois.
-- No celular, abra o Ítalock › **Configurações** e libere tudo que estiver em *Falta permitir*, principalmente a **economia de bateria**. Alguns celulares (Xiaomi, Samsung, Motorola) fecham apps em segundo plano; procure por "Ítalock" nas configurações de bateria do aparelho e escolha **Sem restrições**.
-- Se tiver antivírus ou firewall no computador, libere o Ítalock nele.
+Type your password as usual. DeskUnlock never removes the password, the PIN or Windows Hello from the sign in screen: it only adds one more option. If you lose the phone, open DeskUnlock on the computer and remove that phone from the list.
 
 </details>
 
 <details>
-<summary><b>Funciona de longe, fora de casa?</b></summary>
+<summary><b>The notification does not reach the phone.</b></summary>
 
-Sim, com o [Tailscale](https://tailscale.com/download), que é gratuito. Instale o Tailscale no computador e no celular e entre com a mesma conta nos dois. Depois disso, o Ítalock encontra o computador de qualquer lugar.
-
-</details>
-
-<details>
-<summary><b>Funciona no iPhone?</b></summary>
-
-Não. Por enquanto, só Android.
+- Check that both are on the same Wi-Fi, or that Bluetooth is on in both.
+- On the phone, open DeskUnlock › **Settings** and allow everything listed under *Needs permission*, especially **battery saving**. Some phones (Xiaomi, Samsung, Motorola) close apps running in the background; search for "DeskUnlock" in the phone's battery settings and choose **Unrestricted**.
+- If you have an antivirus or firewall on the computer, allow DeskUnlock in it.
 
 </details>
 
 <details>
-<summary><b>Como desinstalar?</b></summary>
+<summary><b>Does it work from far away, outside home?</b></summary>
 
-- **Windows:** Configurações › Apps › Ítalock › Desinstalar. Ele pergunta se você quer apagar também os celulares pareados.
-- **Linux:** `sudo sh ItalockLinux.run --desinstalar`
-- **Android:** como qualquer outro aplicativo.
+Yes, with [Tailscale](https://tailscale.com/download), which is free. Install Tailscale on the computer and on the phone and sign in with the same account on both. After that, DeskUnlock finds the computer from anywhere.
+
+</details>
+
+<details>
+<summary><b>Does it work on iPhone?</b></summary>
+
+No. For now, Android only.
+
+</details>
+
+<details>
+<summary><b>How do I uninstall it?</b></summary>
+
+- **Windows:** Settings › Apps › DeskUnlock › Uninstall. It asks whether you also want to delete the paired phones.
+- **Linux:** `sudo sh DeskUnlockLinux.run --desinstalar`
+- **Android:** like any other app.
 
 </details>
 
 ## Linux
 
-O instalador do Linux é um arquivo único. No terminal, dentro da pasta onde ele foi baixado:
+The Linux installer is a single file. In the terminal, inside the folder where it was downloaded:
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
-No Linux, o Ítalock protege a **proteção de tela** (a tela que aparece quando o computador trava). O login, o `sudo` e o SSH continuam só com a senha.
+On Linux, DeskUnlock handles the **screen saver** (the screen that appears when the computer locks). Login, `sudo` and SSH still use only the password.
 
-| Ambiente | Destravar pelo celular | Travar pelo celular |
+| Desktop | Unlock from the phone | Lock from the phone |
 | --- | :---: | :---: |
 | Cinnamon (Linux Mint), MATE, XFCE | ✅ | ✅ |
 | GNOME (Ubuntu), KDE Plasma | ❌ | ✅ |
 
-## Recursos experimentais
+## Experimental features
 
-Ficam desligados de fábrica, em **Configurações › Recursos experimentais** no celular. São para quem gosta de testar:
+They are off by default, in **Settings › Experimental features** on the phone. They are for people who like to try things out:
 
-- **Destravar automático quando perto**, por Bluetooth ou pela mesma rede.
-- **Destravar pela notificação**, sem abrir o aplicativo.
-- **Relógio Wear OS** (Galaxy Watch, Pixel Watch e outros): o pedido aparece no relógio. Precisa instalar o [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk) no relógio.
+- **Unlock automatically when nearby**, over Bluetooth or the same network.
+- **Unlock from the notification**, without opening the app.
+- **Wear OS watch** (Galaxy Watch, Pixel Watch and others): the request shows up on the watch. You need to install [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk) on the watch.
 
-## Para quem programa
+## For developers
 
-| Pasta | O que tem |
+| Folder | What is inside |
 | --- | --- |
-| [`desktop/`](desktop) | Programa do computador (C++ 20 e Qt 6), o módulo da tela de bloqueio do Windows, o módulo PAM do Linux e o agente que recebe os pedidos do celular |
-| [`android/`](android) | Aplicativo do celular (Kotlin e Jetpack Compose) e o app do relógio Wear OS |
-| [`scripts/`](scripts) | Scripts de compilação para Windows e Linux |
-| [`docs/`](docs) | Protocolo entre celular e computador, ícone e imagens |
+| [`desktop/`](desktop) | Computer program (C++ 20 and Qt 6), the Windows lock screen module, the Linux PAM module and the agent that receives requests from the phone |
+| [`android/`](android) | Phone app (Kotlin and Jetpack Compose) and the Wear OS watch app |
+| [`scripts/`](scripts) | Build scripts for Windows and Linux |
+| [`docs/`](docs) | Protocol between phone and computer, icon and images |
 
-Para compilar, veja [`docs/COMPILAR.md`](docs/COMPILAR.md).
+To build it, see [`docs/COMPILAR.md`](docs/COMPILAR.md) (in Portuguese).
 
-## Créditos e licença
+## Credits and license
 
-O programa do computador é um fork do [**PC Bio Unlock**](https://github.com/MeisApps/pcbu-desktop), da MeisApps, com recursos novos: vários pareamentos, destravar de longe pelo Tailscale, travar pelo celular, interface nova e tudo em português. O aplicativo do celular foi escrito do zero e conversa com o mesmo protocolo.
+The computer program is a fork of [**PC Bio Unlock**](https://github.com/MeisApps/pcbu-desktop), by MeisApps, with new features: multiple pairings, unlocking from far away through Tailscale, locking from the phone, a new interface and Portuguese as the main language. The phone app was written from scratch and speaks the same protocol.
 
-Também usa [Qt](https://www.qt.io/), [OpenSSL](https://www.openssl.org/), a fonte [Inter](https://rsms.me/inter/) e os [ícones Material](https://fonts.google.com/icons) do Google. As licenças de cada um ficam na tela **Sobre** dos aplicativos.
+It also uses [Qt](https://www.qt.io/), [OpenSSL](https://www.openssl.org/), the [Inter](https://rsms.me/inter/) font and Google's [Material icons](https://fonts.google.com/icons). Each one's license is on the **About** screen of the apps.
 
-Distribuído sob a licença [GPL 3.0](LICENSE): pode usar, estudar, modificar e redistribuir, desde que mantenha o código aberto.
+Distributed under the [GPL 3.0](LICENSE) license: you can use, study, modify and redistribute it, as long as you keep the code open.

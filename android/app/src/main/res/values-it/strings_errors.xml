@@ -9,19 +9,19 @@
     <string name="err_not_paired">%1$s non riconosce questo telefono. Rimuovi il computer e accoppialo di nuovo.</string>
     <string name="err_time">Ora del telefono sbagliata: la differenza con %1$s supera 1 minuto. Attiva data e ora automatiche su entrambi.</string>
     <string name="err_data">%1$s non è riuscito a leggere la richiesta (chiave diversa). Rimuovi il computer e accoppialo di nuovo.</string>
-    <string name="err_bad_action">L\'Ítalock di %1$s è troppo vecchio per questo comando. Aggiorna il programma sul computer.</string>
-    <string name="err_bad_packet">%1$s non ha capito la richiesta. Aggiorna Ítalock sul computer.</string>
+    <string name="err_bad_action">DeskUnlock di %1$s è troppo vecchio per questo comando. Aggiorna il programma sul computer.</string>
+    <string name="err_bad_packet">%1$s non ha capito la richiesta. Aggiorna DeskUnlock sul computer.</string>
     <string name="err_state_unknown">%1$s non è riuscito a dire se lo schermo è bloccato.</string>
     <string name="err_not_waiting">Il computer non è sulla schermata di blocco.</string>
     <string name="err_lock_failed">%1$s ha ricevuto la richiesta, ma non è riuscito a bloccare lo schermo.</string>
     <string name="err_replay">%1$s ha rifiutato la richiesta perché sembrava ripetuta. Riprova.</string>
     <string name="err_busy">%1$s è occupato con altre connessioni. Riprova tra poco.</string>
     <string name="err_not_logged_in">Nessuno ha effettuato l\'accesso su %1$s con l\'account di questo accoppiamento. Accedi all\'account e riprova.</string>
-    <string name="err_lock_disabled">%1$s non accetta richieste di blocco dal telefono. Attiva questa opzione in Ítalock sul computer.</string>
-    <string name="err_path_disabled">%1$s non accetta richieste da questo percorso (rete locale o Tailscale). Controlla le opzioni in Ítalock sul computer.</string>
+    <string name="err_lock_disabled">%1$s non accetta richieste di blocco dal telefono. Attiva questa opzione in DeskUnlock sul computer.</string>
+    <string name="err_path_disabled">%1$s non accetta richieste da questo percorso (rete locale o Tailscale). Controlla le opzioni in DeskUnlock sul computer.</string>
     <string name="err_unsupported">%1$s non ha questa funzione su questo sistema.</string>
     <string name="err_not_allowed">Questo account del computer non può usare questo telefono.</string>
-    <string name="err_launch_failed">%1$s non è riuscito ad aprire la finestra di Ítalock. Lascia un utente connesso e riprova.</string>
+    <string name="err_launch_failed">%1$s non è riuscito ad aprire la finestra di DeskUnlock. Lascia un utente connesso e riprova.</string>
     <string name="err_bad_nonce">La risposta non corrisponde alla richiesta. Se continua, rimuovi il computer e accoppialo di nuovo.</string>
     <string name="err_bad_seal">La risposta di %1$s non corrisponde alla chiave dell\'accoppiamento. Se continua, rimuovi il computer e accoppialo di nuovo.</string>
     <string name="err_unsealed">%1$s ha risposto senza la solita protezione. Per sicurezza la risposta è stata ignorata.</string>
@@ -40,7 +40,7 @@
     <string name="nfc_write_lost">Il tag si è allontanato prima della fine. Avvicinalo di nuovo e tienilo fino all\'avviso.</string>
     <string name="nfc_write_failed">Impossibile scrivere il tag. Riprova o usane un altro.</string>
 
-    <string name="nfc_not_italock">Questo tag non è di Ítalock.</string>
+    <string name="nfc_not_italock">Questo tag non è di DeskUnlock.</string>
     <string name="nfc_unknown_pc">Questo tag è di un computer non accoppiato a questo telefono (è stato rimosso?).</string>
     <string name="nfc_tag_off">Il tag di %1$s è disattivato. Attiva Blocca con il tag o Sblocca con il tag nei suoi dettagli.</string>
     <string name="nfc_querying">Verifica di %1$s</string>
@@ -63,7 +63,7 @@
     <string name="pairing_err_host">Indirizzo del computer non valido. Genera un nuovo QR code.</string>
     <string name="pairing_err_code">Il codice non corrisponde a quello del computer. Scansiona di nuovo il QR code.</string>
     <string name="pairing_err_dropped">La connessione con il computer è caduta a metà. Riprova.</string>
-    <string name="pairing_err_format">Risposta del computer in un formato inatteso. Aggiorna Ítalock sul computer.</string>
+    <string name="pairing_err_format">Risposta del computer in un formato inatteso. Aggiorna DeskUnlock sul computer.</string>
     <string name="pairing_err_generic">Impossibile accoppiare. Riprova.</string>
 
     <string name="crypto_key_lost">Il blocco schermo del telefono è cambiato e la password salvata di questo computer è andata persa. Accoppia di nuovo il computer.</string>

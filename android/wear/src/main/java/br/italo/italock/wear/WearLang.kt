@@ -8,7 +8,7 @@ import androidx.core.content.edit
 import java.util.Locale
 
 /**
- * Idioma do relógio: o mesmo escolhido no Ítalock do celular, que manda o campo "lang" em toda mensagem.
+ * Idioma do relógio: o mesmo escolhido no DeskUnlock do celular, que manda o campo "lang" em toda mensagem.
  * Antes da primeira mensagem (ou com um celular de versão antiga) fica em português do Brasil, o padrão.
  * "system" = segue o idioma do próprio relógio.
  */

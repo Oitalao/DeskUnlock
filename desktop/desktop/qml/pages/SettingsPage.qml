@@ -169,7 +169,7 @@ Item {
                 SectionLabel { text: qsTr("GERAL"); Layout.topMargin: 8 }
                 SettingRow {
                     title: qsTr("Aparência")
-                    subtitle: qsTr("Vale para todas as janelas do Ítalock.")
+                    subtitle: qsTr("Vale para todas as janelas do DeskUnlock.")
                     showDivider: false
                 }
                 Choice {
@@ -183,7 +183,7 @@ Item {
                 }
                 SettingRow {
                     title: qsTr("Idioma")
-                    subtitle: qsTr("Vale para as janelas, a tela de bloqueio e os avisos do Ítalock.")
+                    subtitle: qsTr("Vale para as janelas, a tela de bloqueio e os avisos do DeskUnlock.")
                     showDivider: false
                 }
                 Choice {
@@ -290,7 +290,7 @@ Item {
                     onClicked: stack.push("qrc:/ui/pages/HistoryPage.qml")
                 }
                 SettingRow {
-                    title: qsTr("Sobre o Ítalock")
+                    title: qsTr("Sobre o DeskUnlock")
                     clickable: true
                     showDivider: false
                     onClicked: stack.push("qrc:/ui/pages/AboutPage.qml")
@@ -340,20 +340,20 @@ Item {
                 }
                 SettingRow {
                     visible: page.isWindows
-                    title: qsTr("Começar a tela de bloqueio no Ítalock")
-                    subtitle: qsTr("A tela de bloqueio já abre na opção do Ítalock. Senha e PIN continuam em Opções de entrada.")
+                    title: qsTr("Começar a tela de bloqueio no DeskUnlock")
+                    subtitle: qsTr("A tela de bloqueio já abre na opção do DeskUnlock. Senha e PIN continuam em Opções de entrada.")
                     Toggle {
-                        Accessible.name: qsTr("Começar a tela de bloqueio no Ítalock")
+                        Accessible.name: qsTr("Começar a tela de bloqueio no DeskUnlock")
                         checked: page.service.forceCredProv ? page.service.forceCredProv.enabled : false
                         onToggled: page.applyService("forceCredProv", checked)
                     }
                 }
                 SettingRow {
                     visible: page.isWindows
-                    title: qsTr("Esconder o campo de senha do Ítalock")
+                    title: qsTr("Esconder o campo de senha do DeskUnlock")
                     subtitle: qsTr("Mostra só a mensagem do celular. Para digitar a senha, use Opções de entrada.")
                     Toggle {
-                        Accessible.name: qsTr("Esconder o campo de senha do Ítalock")
+                        Accessible.name: qsTr("Esconder o campo de senha do DeskUnlock")
                         checked: page.service.hidePasswordField ? page.service.hidePasswordField.enabled : false
                         onToggled: page.applyService("hidePasswordField", checked)
                     }

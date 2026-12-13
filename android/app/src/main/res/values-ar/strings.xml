@@ -54,7 +54,7 @@
     <string name="when_yesterday">أمس الساعة %1$s</string>
     <string name="when_date">%2$s الساعة %1$s</string>
 
-    <string name="notif_service_title">Ítalock يعمل</string>
+    <string name="notif_service_title">DeskUnlock يعمل</string>
     <string name="notif_service_text">في انتظار طلبات أجهزة الكمبيوتر</string>
     <string name="channel_status">الخدمة قيد التشغيل</string>
     <string name="channel_prompt">طلبات فتح القفل</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">الإعدادات (هناك إذن ناقص)</string>
     <string name="home_notifications_off">الإشعارات متوقفة: لن تظهر طلبات الكمبيوتر.</string>
     <string name="home_empty_title">لا يوجد كمبيوتر مقترن</string>
-    <string name="home_empty_text">ثبّت Ítalock على الكمبيوتر وامسح رمز QR الذي يعرضه.</string>
+    <string name="home_empty_text">ثبّت DeskUnlock على الكمبيوتر وامسح رمز QR الذي يعرضه.</string>
     <string name="home_open_details">فتح التفاصيل</string>
     <string name="home_needs_repair">أعد الإقران: فُقدت كلمة المرور المحفوظة</string>
     <string name="home_waiting_for">في انتظار %1$s</string>
@@ -108,7 +108,7 @@
     <string name="settings_missing">أذونات ناقصة</string>
     <string name="settings_missing_notifications">الإشعارات: بدونها لا تظهر طلبات الكمبيوتر.</string>
     <string name="settings_missing_full_screen">ملء الشاشة: لكي يظهر الطلب والهاتف مقفل.</string>
-    <string name="settings_missing_battery">توفير البطارية: قد يغلق Android تطبيق Ítalock.</string>
+    <string name="settings_missing_battery">توفير البطارية: قد يغلق Android تطبيق DeskUnlock.</string>
     <string name="settings_missing_battery_action">استثناء</string>
     <string name="settings_missing_bluetooth">Bluetooth: لكي يستدعي الكمبيوتر الهاتف بدون شبكة.</string>
     <string name="settings_section_requests">طلبات الكمبيوتر</string>
@@ -163,7 +163,7 @@
     <string name="settings_experimental">الميزات التجريبية</string>
     <string name="settings_experimental_none">لا توجد ميزة مفعّلة</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">حول Ítalock</string>
+    <string name="settings_about">حول DeskUnlock</string>
     <string name="settings_about_sub">الشكر والتقدير، الترخيص، التفاصيل الفنية والسجلات</string>
     <plurals name="settings_experimental_on">
         <item quantity="zero">المفعّلة: %d</item>
@@ -195,23 +195,23 @@
     <string name="main_tech_available">متاحة</string>
     <string name="main_tech_unavailable">غير متاحة</string>
     <string name="main_export_failed">تعذّر إنشاء ملف السجلات.</string>
-    <string name="main_export_subject">سجلات Ítalock</string>
+    <string name="main_export_subject">سجلات DeskUnlock</string>
     <string name="main_export_chooser">إرسال السجلات</string>
     <string name="main_export_no_app">لا يوجد تطبيق لمشاركة الملف.</string>
-    <string name="main_scan_prompt">وجّه الكاميرا إلى رمز QR الذي يعرضه Ítalock على الكمبيوتر</string>
+    <string name="main_scan_prompt">وجّه الكاميرا إلى رمز QR الذي يعرضه DeskUnlock على الكمبيوتر</string>
     <string name="main_pair_invalid_code">رمز غير صالح. تحقّق منه وحاول مرة أخرى.</string>
     <string name="main_pair_searching">جارٍ البحث عن الكمبيوتر</string>
     <string name="main_pair_timeout">استغرق الإقران وقتًا طويلاً. تحقّق من الشبكة وحاول مرة أخرى.</string>
     <string name="main_pair_confirm">أكّد لحفظ الإقران</string>
-    <string name="main_pair_not_saved">حفظ الكمبيوتر الإقران، لكن الهاتف لم يحفظه. انقر على \"التأكيد مرة أخرى\"، وإن لم ينجح ذلك، أزل هذا الهاتف من Ítalock على الكمبيوتر وأعد الإقران.</string>
+    <string name="main_pair_not_saved">حفظ الكمبيوتر الإقران، لكن الهاتف لم يحفظه. انقر على \"التأكيد مرة أخرى\"، وإن لم ينجح ذلك، أزل هذا الهاتف من DeskUnlock على الكمبيوتر وأعد الإقران.</string>
     <string name="main_pair_bio_title">حفظ الإقران مع %1$s</string>
     <string name="main_paired_with">تم الإقران مع %1$s</string>
-    <string name="main_pair_cancelled">%1$s الكمبيوتر حفظ الإقران بالفعل: انقر على \"التأكيد مرة أخرى\"، أو أزل هذا الهاتف من Ítalock على الكمبيوتر.</string>
+    <string name="main_pair_cancelled">%1$s الكمبيوتر حفظ الإقران بالفعل: انقر على \"التأكيد مرة أخرى\"، أو أزل هذا الهاتف من DeskUnlock على الكمبيوتر.</string>
     <string name="main_pair_cancelled_default">تم إلغاء التأكيد.</string>
 
     <string name="settings_language">اللغة</string>
     <string name="language_system">تلقائي (لغة النظام)</string>
-    <string name="update_available_title">إصدار جديد من Ítalock: %1$s</string>
+    <string name="update_available_title">إصدار جديد من DeskUnlock: %1$s</string>
     <string name="update_available_text">المس للتنزيل والتثبيت.</string>
     <string name="update_download">تنزيل</string>
 </resources>

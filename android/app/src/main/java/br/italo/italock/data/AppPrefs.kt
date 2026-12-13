@@ -120,7 +120,7 @@ class AppPrefs(context: Context) {
         get() = prefs.getBoolean(K_WATCH, false)
         set(v) { prefs.edit().putBoolean(K_WATCH, v).commit() }
 
-    /** Aprovar pelo relógio Wear OS (app Ítalock no relógio, pela Data Layer do Google). */
+    /** Aprovar pelo relógio Wear OS (app DeskUnlock no relógio, pela Data Layer do Google). */
     var expWear: Boolean
         get() = prefs.getBoolean(K_WEAR, false)
         set(v) { prefs.edit().putBoolean(K_WEAR, v).commit() }

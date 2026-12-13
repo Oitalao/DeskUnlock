@@ -18,7 +18,7 @@ ApplicationWindow {
     minimumHeight: height
     maximumWidth: width
     maximumHeight: height
-    title: qsTr("Testar destravar · Ítalock")
+    title: qsTr("Testar destravar · DeskUnlock")
     flags: Qt.Dialog
     modality: Qt.ApplicationModal
     color: Theme.bg

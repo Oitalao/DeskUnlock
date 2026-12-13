@@ -64,7 +64,7 @@ std::string RestClient::NewerItalockVersion() {
       client.set_connection_timeout(10, 0);
       client.set_read_timeout(10, 0);
       client.set_follow_location(true);
-      auto result = client.Get("/repos/Oitalao/Italock/releases/latest", {{"User-Agent", "Italock"}, {"Accept", "application/vnd.github+json"}});
+      auto result = client.Get("/repos/Oitalao/DeskUnlock/releases/latest", {{"User-Agent", "DeskUnlock"}, {"Accept", "application/vnd.github+json"}});
       if(result && result->status == 200) {
         auto tag = nlohmann::json::parse(result->body).value("tag_name", std::string());
         if(!tag.empty() && (tag[0] == 'v' || tag[0] == 'V'))
@@ -84,8 +84,8 @@ std::string RestClient::NewerItalockVersion() {
 
 std::string RestClient::ItalockDownloadUrl() {
 #ifdef WINDOWS
-  return "https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe";
+  return "https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe";
 #else
-  return "https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run";
+  return "https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run";
 #endif
 }

@@ -1,6 +1,6 @@
-# Como compilar o Ítalock
+# Como compilar o DeskUnlock
 
-Os instaladores prontos estão nos [lançamentos](https://github.com/Oitalao/Italock/releases). Este guia é só para quem quer gerar os arquivos a partir do código.
+Os instaladores prontos estão nos [lançamentos](https://github.com/Oitalao/DeskUnlock/releases). Este guia é só para quem quer gerar os arquivos a partir do código.
 
 ## Aplicativo do celular (Android)
 
@@ -44,8 +44,8 @@ QT=$HOME/Qt/6.10.2 DIST=$PWD/dist/linux bash scripts/build-linux.sh
 QT=$HOME/Qt/6.10.2 DIST=$PWD/dist/linux bash desktop/pkg/linux/empacotar.sh dist
 ```
 
-O resultado é `dist/ItalockLinux.run`. Para compilar sem container, use `NATIVO=1` no primeiro comando.
+O resultado é `dist/DeskUnlockLinux.run`. Para compilar sem container, use `NATIVO=1` no primeiro comando.
 
 ## Protocolo
 
-A conversa entre celular e computador está descrita em [`protocolo-pcbu.md`](protocolo-pcbu.md). Ela segue o protocolo do PC Bio Unlock, com as extensões do Ítalock documentadas no topo de `desktop/natives/italock-agent/src/main.cpp`.
+A conversa entre celular e computador está descrita em [`protocolo-pcbu.md`](protocolo-pcbu.md). Ela segue o protocolo do PC Bio Unlock, com as extensões do DeskUnlock documentadas no topo de `desktop/natives/italock-agent/src/main.cpp`.

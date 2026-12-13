@@ -227,7 +227,7 @@ public:
       } else {
         m_HotkeyFailed = true;
         spdlog::warn("Atalho {} nao registrado ({}).", combo.toStdString(), GetLastError());
-        m_Tray->showMessage("Ítalock", Tr("Outro programa já usa essa combinação de teclas. Escolha outra nas Configurações."),
+        m_Tray->showMessage("DeskUnlock", Tr("Outro programa já usa essa combinação de teclas. Escolha outra nas Configurações."),
                             QSystemTrayIcon::Warning, 5000);
       }
     }
@@ -372,7 +372,7 @@ private:
     if(prefs.value("avisos", true).toBool()) {
       auto text = (action == "travar" ? Tr("Travado pelo %1") : Tr("Destravado pelo %1")).arg(name);
       text += phrase.isEmpty() ? QString(".") : QString(", %1.").arg(phrase);
-      m_Tray->showMessage("Ítalock", text, QSystemTrayIcon::Information, 4000);
+      m_Tray->showMessage("DeskUnlock", text, QSystemTrayIcon::Information, 4000);
     }
     if(action == "destravar" && prefs.value("som", false).toBool())
       if(!PlaySoundW(L"WindowsUnlock", nullptr, SND_ALIAS | SND_ASYNC | SND_NODEFAULT))
@@ -387,7 +387,7 @@ private:
       m_ProtectionOn = on;
       m_LookSet = true;
     }
-    QString tip = on ? Tr("Ítalock: proteção ligada") : Tr("Ítalock: proteção desligada");
+    QString tip = on ? Tr("DeskUnlock: proteção ligada") : Tr("DeskUnlock: proteção desligada");
     if(m_UnlockTs > 0) {
       auto when = QDateTime::fromSecsSinceEpoch(m_UnlockTs);
       auto today = QDate::currentDate();
@@ -602,7 +602,7 @@ int main(int argc, char *argv[]) {
 
   // Italock: icone proprio da bandeja (so o cadeado, legivel em 16 px); desbotado com a protecao desligada
   QSystemTrayIcon tray{};
-  tray.setToolTip("Ítalock");
+  tray.setToolTip("DeskUnlock");
   TrayController trayController(&tray, &app);
 
   QLocalServer instanceServer{};
@@ -632,14 +632,14 @@ int main(int argc, char *argv[]) {
   menu.addSeparator();
   auto quitAction = menu.addAction(QString());
   trayController.SetRetranslate([openAction, lockAction, quitAction]() {
-    openAction->setText(Tr("Abrir o Ítalock"));
+    openAction->setText(Tr("Abrir o DeskUnlock"));
     lockAction->setText(Tr("Travar agora"));
     quitAction->setText(Tr("Fechar o ícone"));
   });
   QObject::connect(quitAction, &QAction::triggered, &app, [&]() {
     // Ligando/desligando a protecao ou pareando nesta mesma janela: espera terminar (nao fecha no meio).
     if(MainWindow::IsBusy()) {
-      tray.showMessage("Ítalock", Tr("Espere terminar o que está em andamento na janela e tente de novo."), QSystemTrayIcon::Warning, 4000);
+      tray.showMessage("DeskUnlock", Tr("Espere terminar o que está em andamento na janela e tente de novo."), QSystemTrayIcon::Warning, 4000);
       return;
     }
     QCoreApplication::quit();
@@ -677,7 +677,7 @@ int main(int argc, char *argv[]) {
           return;
         notifiedVersion = version;
         updateMessageShown = true;
-        tray.showMessage("Ítalock", Tr("Versão nova do Ítalock: %1. Clique aqui para baixar.").replace("%1", version),
+        tray.showMessage("DeskUnlock", Tr("Versão nova do DeskUnlock: %1. Clique aqui para baixar.").replace("%1", version),
                          QSystemTrayIcon::Information, 10000);
         QTimer::singleShot(15000, &tray, [&updateMessageShown]() { updateMessageShown = false; });
       }, Qt::QueuedConnection);

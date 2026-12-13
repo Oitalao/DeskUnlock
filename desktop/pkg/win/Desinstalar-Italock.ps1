@@ -1,5 +1,5 @@
 ﻿#Requires -RunAsAdministrator
-<# Remove o Ítalock por completo: módulo da tela de bloqueio, agente, firewall, arquivos e (opcional) pareamentos. #>
+<# Remove o DeskUnlock por completo: módulo da tela de bloqueio, agente, firewall, arquivos e (opcional) pareamentos. #>
 param([switch]$ManterPareamentos)
 $ErrorActionPreference = 'Continue'
 $guid = '{4937B1C9-EBE0-47EF-9E77-8C41E6CEFFFB}'
@@ -9,7 +9,7 @@ Stop-ScheduledTask -TaskName 'Italock Bandeja' -ErrorAction SilentlyContinue
 Unregister-ScheduledTask -TaskName 'Italock Agent' -Confirm:$false -ErrorAction SilentlyContinue
 Unregister-ScheduledTask -TaskName 'Italock Bandeja' -Confirm:$false -ErrorAction SilentlyContinue
 Get-Process Italock, italock-agent -ErrorAction SilentlyContinue | Stop-Process -Force
-# Restos da versão antiga com "continuidade": adb/scrcpy da pasta do Ítalock (os de outros programas ficam) e o atalho
+# Restos da versão antiga com "continuidade": adb/scrcpy da pasta do DeskUnlock (os de outros programas ficam) e o atalho
 # "Celular (Ítalock)" do menu Enviar para de cada perfil. A pasta Downloads\Ítalock fica (arquivos da pessoa).
 $pastaScrcpy = Join-Path $env:ProgramFiles 'Italock\scrcpy'
 Get-Process adb, scrcpy -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$pastaScrcpy\*" } | Stop-Process -Force
@@ -38,6 +38,7 @@ Get-ChildItem "$env:WINDIR\System32\italock-cp.dll.antigo-*" -ErrorAction Silent
 
 Get-NetFirewallRule -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'Italock*' -or $_.DisplayName -eq 'LogonUI (Italock)' } | Remove-NetFirewallRule
 Remove-Item (Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\Ítalock.lnk') -Force -ErrorAction SilentlyContinue
+Remove-Item (Join-Path $env:ProgramData 'Microsoft\Windows\Start Menu\Programs\DeskUnlock.lnk') -Force -ErrorAction SilentlyContinue
 
 if (-not $ManterPareamentos) {
     $dados = Join-Path $env:ProgramData 'Italock'
@@ -50,4 +51,4 @@ if (-not $ManterPareamentos) {
 $destino = Join-Path $env:ProgramFiles 'Italock'
 Set-Location $env:TEMP
 Remove-Item $destino -Recurse -Force -ErrorAction SilentlyContinue
-Write-Host 'Ítalock removido.'
+Write-Host 'DeskUnlock removido.'

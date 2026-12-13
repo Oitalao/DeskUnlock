@@ -1,18 +1,20 @@
-[Português (Brasil)](README.md) · [English](README.en.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · **العربية**
+[English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [हिन्दी](README.hi.md) · **العربية**
 
 <div dir="rtl">
 
 <div align="center">
 
-<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="أيقونة Ítalock">
+<img src="desktop/desktop/res/icons/hicolor/256x256/apps/italock.png" width="112" alt="أيقونة DeskUnlock">
 
-# Ítalock
+# DeskUnlock
+
+<sub>كان اسمه سابقًا Ítalock.</sub>
 
 **افتح قفل الكمبيوتر ببصمة هاتفك.**
 
 بدلًا من كتابة كلمة المرور في كل مرة، يطلب الكمبيوتر الإذن من هاتفك الذي يعمل بنظام Android، وتؤكد أنت ببصمة الإصبع أو بالوجه. ومن الهاتف يمكنك أيضًا قفل الكمبيوتر بلمسة واحدة، سواء كنت قريبًا منه أو بعيدًا عنه.
 
-[![الإصدار](https://img.shields.io/github/v/release/Oitalao/Italock?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=EC7000)](https://github.com/Oitalao/Italock/releases/latest)
+[![الإصدار](https://img.shields.io/github/v/release/Oitalao/DeskUnlock?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=EC7000)](https://github.com/Oitalao/DeskUnlock/releases/latest)
 [![الترخيص GPL 3.0](https://img.shields.io/badge/%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-GPL%203.0-003399)](LICENSE)
 ![Windows و Linux و Android](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-%D9%85%D8%AC%D8%A7%D9%86%D9%8A-555)
 
@@ -24,11 +26,11 @@
 
 | أين | الملف | يعمل على |
 | --- | --- | --- |
-| 💻 **كمبيوتر بنظام Windows** | [**تنزيل ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) | Windows 10 و 11 (64 بت) |
-| 📱 **هاتف Android** | [**تنزيل Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) | Android 6 أو أحدث |
-| 🐧 كمبيوتر بنظام Linux | [تنزيل ItalockLinux.run](https://github.com/Oitalao/Italock/releases/latest/download/ItalockLinux.run) | Ubuntu 22.04 و Linux Mint 21 و Debian 12 أو أحدث |
+| 💻 **كمبيوتر بنظام Windows** | [**تنزيل DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) | Windows 10 و 11 (64 بت) |
+| 📱 **هاتف Android** | [**تنزيل DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) | Android 6 أو أحدث |
+| 🐧 كمبيوتر بنظام Linux | [تنزيل DeskUnlockLinux.run](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockLinux.run) | Ubuntu 22.04 و Linux Mint 21 و Debian 12 أو أحدث |
 
-كل شيء مجاني، بلا إعلانات، وبلا تسجيل، ولا يحتاج إلى الإنترنت بالضرورة. الإصدارات السابقة موجودة في صفحة [الإصدارات](https://github.com/Oitalao/Italock/releases).
+كل شيء مجاني، بلا إعلانات، وبلا تسجيل، ولا يحتاج إلى الإنترنت بالضرورة. الإصدارات السابقة موجودة في صفحة [الإصدارات](https://github.com/Oitalao/DeskUnlock/releases).
 
 ## ماذا يفعل
 
@@ -36,12 +38,12 @@
 - 🔒 **يقفل الكمبيوتر من الهاتف**: من التطبيق، أو من الأداة على الشاشة الرئيسية، أو من الاختصار في لوحة الإشعارات، أو بتقريب الهاتف من ملصق NFC.
 - 🛜 **يعمل عبر Wi-Fi أو كابل USB أو Bluetooth.** ومن بعيد يعمل أيضًا عبر [Tailscale](https://tailscale.com/)، وهي شبكة خاصة مجانية.
 - 🖥️ **عدة أجهزة كمبيوتر على الهاتف نفسه**، وعدة هواتف على الكمبيوتر نفسه، بلا حد.
-- 🔑 **كلمة مرورك تبقى صالحة.** Ítalock مجرد طريقة أسرع للدخول. إذا نفدت بطارية الهاتف أو كان بعيدًا، فاكتب كلمة المرور كالمعتاد.
+- 🔑 **كلمة مرورك تبقى صالحة.** DeskUnlock مجرد طريقة أسرع للدخول. إذا نفدت بطارية الهاتف أو كان بعيدًا، فاكتب كلمة المرور كالمعتاد.
 - 🌐 **متوفر بـ 13 لغة.** يفتح البرنامج باللغة البرتغالية افتراضيًا؛ ولتغييرها افتح **Configurações** (الإعدادات) واختر **Idioma** (اللغة)، على الكمبيوتر وعلى الهاتف. السمة الداكنة هي الافتراضية، مع خيار للسمة الفاتحة.
 
 <p align="center">
-  <img src="docs/prints/windows-inicio.png" width="49%" alt="الشاشة الرئيسية لـ Ítalock على Windows">
-  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="إعدادات Ítalock على Windows">
+  <img src="docs/prints/windows-inicio.png" width="49%" alt="الشاشة الرئيسية لـ DeskUnlock على Windows">
+  <img src="docs/prints/windows-configuracoes.png" width="49%" alt="إعدادات DeskUnlock على Windows">
 </p>
 <p align="center">
   <img src="docs/prints/celular-inicio.png" width="45%" alt="التطبيق على الهاتف مع جهازي كمبيوتر مقترنين">
@@ -56,26 +58,26 @@
 
 ### 1. على الكمبيوتر (Windows)
 
-1. نزّل [**ItalockWindows.exe**](https://github.com/Oitalao/Italock/releases/latest/download/ItalockWindows.exe) وافتح الملف.
+1. نزّل [**DeskUnlockWindows.exe**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWindows.exe) وافتح الملف.
 2. قد يعرض Windows الرسالة **"قام Windows بحماية الكمبيوتر الخاص بك"**. تظهر هذه الرسالة مع البرامج التي لا تدفع مقابل التوقيع الرقمي من Microsoft. انقر على **مزيد من المعلومات** ثم على **تشغيل على أي حال**.
 3. انقر على **نعم** عندما يطلب Windows الإذن، وتابع خطوات المثبّت حتى النهاية.
-4. يفتح Ítalock تلقائيًا ويضع أيقونة بجانب الساعة.
+4. يفتح DeskUnlock تلقائيًا ويضع أيقونة بجانب الساعة.
 
 > [!IMPORTANT]
 > **هل تسجّل الدخول إلى Windows بحساب Microsoft (الحساب المرتبط ببريد إلكتروني)؟** إذن يجب أن يقبل Windows كلمة المرور، لا رمز PIN أو الوجه فقط. افتح **الإعدادات › الحسابات › خيارات تسجيل الدخول** و**أوقف** الخيار *"لتحسين الأمان، السماح فقط بتسجيل الدخول باستخدام Windows Hello لحسابات Microsoft على هذا الجهاز"*. إذا لم تنشئ كلمة مرور للحساب من قبل، فأنشئها في [account.microsoft.com](https://account.microsoft.com/security).
 
 ### 2. على الهاتف (Android)
 
-1. على الهاتف، نزّل [**Italock.apk**](https://github.com/Oitalao/Italock/releases/latest/download/Italock.apk) واضغط على الملف الذي تم تنزيله.
+1. على الهاتف، نزّل [**DeskUnlock.apk**](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlock.apk) واضغط على الملف الذي تم تنزيله.
 2. إذا نبّهك Android إلى أنه لا يمكنه تثبيت التطبيقات من هذا المصدر، فاضغط على **الإعدادات**، وفعّل **السماح من هذا المصدر**، ثم ارجع.
 3. إذا ظهر تحذير من Google Play Protect، فاضغط على **مزيد من التفاصيل** ثم على **التثبيت على أي حال**. يظهر هذا التحذير مع أي تطبيق لم يأتِ من متجر Play.
-4. افتح Ítalock واسمح بالإشعارات. في **الإعدادات**، اضغط على **سماح** / **استثناء** عند كل عنصر في قسم *أذونات ناقصة*، حتى لا يغلق Android التطبيق.
+4. افتح DeskUnlock واسمح بالإشعارات. في **الإعدادات**، اضغط على **سماح** / **استثناء** عند كل عنصر في قسم *أذونات ناقصة*، حتى لا يغلق Android التطبيق.
 
 ### 3. ربط الهاتف بالكمبيوتر (مرة واحدة فقط)
 
 1. اجعل الكمبيوتر والهاتف **على شبكة Wi-Fi نفسها** (أو متصلين بكابل USB).
-2. على الكمبيوتر، افتح Ítalock وانقر على **إقران هاتف**. سيظهر رمز QR.
-3. على الهاتف، افتح Ítalock، واضغط على **+** ثم على **مسح رمز QR**. وجّه الكاميرا نحو شاشة الكمبيوتر.
+2. على الكمبيوتر، افتح DeskUnlock وانقر على **إقران هاتف**. سيظهر رمز QR.
+3. على الهاتف، افتح DeskUnlock، واضغط على **+** ثم على **مسح رمز QR**. وجّه الكاميرا نحو شاشة الكمبيوتر.
 4. انتهى. سيظهر الكمبيوتر على شاشة الهاتف.
 
 <p align="center">
@@ -86,9 +88,9 @@
 
 **لفتح القفل:** عندما يكون الكمبيوتر مقفلًا، اضغط أي مفتاح. سيصل إشعار إلى الهاتف؛ اضغط عليه وأكّد ببصمة الإصبع أو بالوجه. سيُفتح قفل الكمبيوتر تلقائيًا.
 
-يمكنك أيضًا فتح القفل **من الهاتف نفسه**، دون الاقتراب من الكمبيوتر: افتح Ítalock واضغط على **فتح القفل** في بطاقة الكمبيوتر.
+يمكنك أيضًا فتح القفل **من الهاتف نفسه**، دون الاقتراب من الكمبيوتر: افتح DeskUnlock واضغط على **فتح القفل** في بطاقة الكمبيوتر.
 
-**للقفل:** اضغط على **قفل** في التطبيق. وإن شئت، أضف أداة Ítalock إلى الشاشة الرئيسية أو الاختصار إلى لوحة الإشعارات (اسحب اللوحة إلى الأسفل، واضغط على القلم، واسحب Ítalock).
+**للقفل:** اضغط على **قفل** في التطبيق. وإن شئت، أضف أداة DeskUnlock إلى الشاشة الرئيسية أو الاختصار إلى لوحة الإشعارات (اسحب اللوحة إلى الأسفل، واضغط على القلم، واسحب DeskUnlock).
 
 ## الأسئلة الشائعة
 
@@ -102,7 +104,7 @@
 <details>
 <summary><b>ماذا لو فقدت الهاتف أو نفدت بطاريته؟</b></summary>
 
-اكتب كلمة المرور كالمعتاد. لا يزيل Ítalock أبدًا كلمة المرور أو رمز PIN أو Windows Hello من شاشة تسجيل الدخول: هو يضيف خيارًا آخر فقط. إذا فقدت الهاتف، فافتح Ítalock على الكمبيوتر واحذف ذلك الهاتف من القائمة.
+اكتب كلمة المرور كالمعتاد. لا يزيل DeskUnlock أبدًا كلمة المرور أو رمز PIN أو Windows Hello من شاشة تسجيل الدخول: هو يضيف خيارًا آخر فقط. إذا فقدت الهاتف، فافتح DeskUnlock على الكمبيوتر واحذف ذلك الهاتف من القائمة.
 
 </details>
 
@@ -110,15 +112,15 @@
 <summary><b>الإشعار لا يصل إلى الهاتف.</b></summary>
 
 - تأكد من أن الجهازين على شبكة Wi-Fi نفسها، أو أن Bluetooth مفعّل على كليهما.
-- على الهاتف، افتح Ítalock › **الإعدادات** واسمح بكل ما يظهر في *أذونات ناقصة*، وخاصة **توفير البطارية**. بعض الهواتف (Xiaomi و Samsung و Motorola) تغلق التطبيقات التي تعمل في الخلفية؛ ابحث عن "Ítalock" في إعدادات البطارية في الجهاز واختر **بلا قيود**.
-- إذا كان على الكمبيوتر برنامج مكافحة فيروسات أو جدار حماية، فاسمح لـ Ítalock فيه.
+- على الهاتف، افتح DeskUnlock › **الإعدادات** واسمح بكل ما يظهر في *أذونات ناقصة*، وخاصة **توفير البطارية**. بعض الهواتف (Xiaomi و Samsung و Motorola) تغلق التطبيقات التي تعمل في الخلفية؛ ابحث عن "DeskUnlock" في إعدادات البطارية في الجهاز واختر **بلا قيود**.
+- إذا كان على الكمبيوتر برنامج مكافحة فيروسات أو جدار حماية، فاسمح لـ DeskUnlock فيه.
 
 </details>
 
 <details>
 <summary><b>هل يعمل من بعيد، خارج المنزل؟</b></summary>
 
-نعم، باستخدام [Tailscale](https://tailscale.com/download)، وهو مجاني. ثبّت Tailscale على الكمبيوتر وعلى الهاتف وسجّل الدخول بالحساب نفسه على كليهما. بعد ذلك، سيجد Ítalock الكمبيوتر من أي مكان.
+نعم، باستخدام [Tailscale](https://tailscale.com/download)، وهو مجاني. ثبّت Tailscale على الكمبيوتر وعلى الهاتف وسجّل الدخول بالحساب نفسه على كليهما. بعد ذلك، سيجد DeskUnlock الكمبيوتر من أي مكان.
 
 </details>
 
@@ -132,8 +134,8 @@
 <details>
 <summary><b>كيف ألغي التثبيت؟</b></summary>
 
-- **Windows:** الإعدادات › التطبيقات › Ítalock › إلغاء التثبيت. سيسألك إن كنت تريد حذف الهواتف المقترنة أيضًا.
-- **Linux:** `sudo sh ItalockLinux.run --desinstalar`
+- **Windows:** الإعدادات › التطبيقات › DeskUnlock › إلغاء التثبيت. سيسألك إن كنت تريد حذف الهواتف المقترنة أيضًا.
+- **Linux:** `sudo sh DeskUnlockLinux.run --desinstalar`
 - **Android:** مثل أي تطبيق آخر.
 
 </details>
@@ -145,12 +147,12 @@
 <div dir="ltr">
 
 ```bash
-sudo sh ItalockLinux.run
+sudo sh DeskUnlockLinux.run
 ```
 
 </div>
 
-على Linux، يتولى Ítalock **شاشة التوقف** (الشاشة التي تظهر عندما يُقفل الكمبيوتر). أما تسجيل الدخول و `sudo` و SSH فتبقى بكلمة المرور فقط.
+على Linux، يتولى DeskUnlock **شاشة التوقف** (الشاشة التي تظهر عندما يُقفل الكمبيوتر). أما تسجيل الدخول و `sudo` و SSH فتبقى بكلمة المرور فقط.
 
 | بيئة سطح المكتب | فتح القفل من الهاتف | القفل من الهاتف |
 | --- | :---: | :---: |
@@ -163,7 +165,7 @@ sudo sh ItalockLinux.run
 
 - **فتح القفل تلقائيًا عند الاقتراب**، عبر Bluetooth أو عبر الشبكة نفسها.
 - **فتح القفل من الإشعار**، دون فتح التطبيق.
-- **ساعة Wear OS** (Galaxy Watch و Pixel Watch وغيرهما): يظهر الطلب على الساعة. يجب تثبيت [ItalockRelogio.apk](https://github.com/Oitalao/Italock/releases/latest/download/ItalockRelogio.apk) على الساعة.
+- **ساعة Wear OS** (Galaxy Watch و Pixel Watch وغيرهما): يظهر الطلب على الساعة. يجب تثبيت [DeskUnlockWatch.apk](https://github.com/Oitalao/DeskUnlock/releases/latest/download/DeskUnlockWatch.apk) على الساعة.
 
 ## للمبرمجين
 

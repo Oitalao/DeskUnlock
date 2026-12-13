@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila o Ítalock para Linux. Por padrão dentro de um container Ubuntu 22.04 (glibc 2.35), para o instalador
+# Compila o DeskUnlock para Linux. Por padrão dentro de um container Ubuntu 22.04 (glibc 2.35), para o instalador
 # servir em outras máquinas; NATIVO=1 compila direto no sistema (os binários passam a exigir a glibc daqui).
 # Depois: bash $SRC/pkg/linux/empacotar.sh <pasta de saída>
 set -e

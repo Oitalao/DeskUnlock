@@ -9,19 +9,19 @@
     <string name="err_not_paired">%1$s nie rozpoznaje tego telefonu. Usuń komputer i sparuj go ponownie.</string>
     <string name="err_time">Zła godzina w telefonie: różnica względem %1$s przekracza 1 minutę. Włącz automatyczną datę i godzinę na obu urządzeniach.</string>
     <string name="err_data">%1$s nie mógł odczytać prośby (inny klucz). Usuń komputer i sparuj go ponownie.</string>
-    <string name="err_bad_action">Ítalock na %1$s jest za stary na to polecenie. Zaktualizuj program na komputerze.</string>
-    <string name="err_bad_packet">%1$s nie zrozumiał prośby. Zaktualizuj Ítalock na komputerze.</string>
+    <string name="err_bad_action">DeskUnlock na %1$s jest za stary na to polecenie. Zaktualizuj program na komputerze.</string>
+    <string name="err_bad_packet">%1$s nie zrozumiał prośby. Zaktualizuj DeskUnlock na komputerze.</string>
     <string name="err_state_unknown">%1$s nie potrafił określić, czy ekran jest zablokowany.</string>
     <string name="err_not_waiting">Komputer nie jest na ekranie blokady.</string>
     <string name="err_lock_failed">%1$s otrzymał prośbę, ale nie zdołał zablokować ekranu.</string>
     <string name="err_replay">%1$s odrzucił prośbę, bo wyglądała na powtórzoną. Spróbuj ponownie.</string>
     <string name="err_busy">%1$s jest zajęty obsługą innych połączeń. Spróbuj ponownie za chwilę.</string>
     <string name="err_not_logged_in">Na %1$s nikt nie jest zalogowany na konto z tego parowania. Zaloguj się i spróbuj ponownie.</string>
-    <string name="err_lock_disabled">%1$s nie przyjmuje próśb o zablokowanie z telefonu. Włącz tę opcję w Ítalock na komputerze.</string>
-    <string name="err_path_disabled">%1$s nie przyjmuje próśb tą drogą (sieć lokalna lub Tailscale). Sprawdź opcje w Ítalock na komputerze.</string>
+    <string name="err_lock_disabled">%1$s nie przyjmuje próśb o zablokowanie z telefonu. Włącz tę opcję w DeskUnlock na komputerze.</string>
+    <string name="err_path_disabled">%1$s nie przyjmuje próśb tą drogą (sieć lokalna lub Tailscale). Sprawdź opcje w DeskUnlock na komputerze.</string>
     <string name="err_unsupported">%1$s nie ma tej funkcji w tym systemie.</string>
     <string name="err_not_allowed">To konto na komputerze nie może używać tego telefonu.</string>
-    <string name="err_launch_failed">%1$s nie mógł otworzyć okna Ítalock. Zostaw kogoś zalogowanego na nim i spróbuj ponownie.</string>
+    <string name="err_launch_failed">%1$s nie mógł otworzyć okna DeskUnlock. Zostaw kogoś zalogowanego na nim i spróbuj ponownie.</string>
     <string name="err_bad_nonce">Odpowiedź nie pasuje do prośby. Jeśli to się powtarza, usuń komputer i sparuj go ponownie.</string>
     <string name="err_bad_seal">Odpowiedź od %1$s nie pasuje do klucza parowania. Jeśli to się powtarza, usuń komputer i sparuj go ponownie.</string>
     <string name="err_unsealed">%1$s odpowiedział bez zwykłego zabezpieczenia. Dla bezpieczeństwa odpowiedź została zignorowana.</string>
@@ -40,7 +40,7 @@
     <string name="nfc_write_lost">Tag został odsunięty przed końcem. Przyłóż go ponownie i trzymaj do komunikatu.</string>
     <string name="nfc_write_failed">Nie udało się zapisać tagu. Spróbuj ponownie lub użyj innego.</string>
 
-    <string name="nfc_not_italock">Ten tag nie jest tagiem Ítalock.</string>
+    <string name="nfc_not_italock">Ten tag nie jest tagiem DeskUnlock.</string>
     <string name="nfc_unknown_pc">Ten tag należy do komputera, który nie jest sparowany z tym telefonem (może został usunięty?).</string>
     <string name="nfc_tag_off">Tag komputera %1$s jest wyłączony. Włącz Blokuj tagiem lub Odblokowuj tagiem w jego szczegółach.</string>
     <string name="nfc_querying">Sprawdzam %1$s</string>
@@ -63,7 +63,7 @@
     <string name="pairing_err_host">Nieprawidłowy adres komputera. Wygeneruj nowy kod QR.</string>
     <string name="pairing_err_code">Kod nie zgadza się z kodem komputera. Zeskanuj kod QR ponownie.</string>
     <string name="pairing_err_dropped">Połączenie z komputerem zostało przerwane. Spróbuj ponownie.</string>
-    <string name="pairing_err_format">Odpowiedź komputera ma nieoczekiwany format. Zaktualizuj Ítalock na komputerze.</string>
+    <string name="pairing_err_format">Odpowiedź komputera ma nieoczekiwany format. Zaktualizuj DeskUnlock na komputerze.</string>
     <string name="pairing_err_generic">Nie udało się sparować. Spróbuj ponownie.</string>
 
     <string name="crypto_key_lost">Blokada ekranu telefonu się zmieniła i zapisane hasło do tego komputera zostało utracone. Sparuj komputer ponownie.</string>

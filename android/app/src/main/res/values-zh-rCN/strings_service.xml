@@ -38,7 +38,7 @@
     <string name="tile_failed">失败，点按重试</string>
     <string name="shortcut_unlock">解锁 %1$s</string>
     <string name="shortcut_lock">锁定 %1$s</string>
-    <string name="shortcut_removed">已从 Ítalock 移除电脑</string>
+    <string name="shortcut_removed">已从 DeskUnlock 移除电脑</string>
     <string name="quick_confirm_lock_title">锁定 %1$s？</string>
     <string name="bio_unlock_title">解锁 %1$s</string>
     <string name="bio_need_screen_lock">请先在手机上设置屏幕锁（PIN、图案或密码）。</string>

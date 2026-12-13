@@ -54,7 +54,7 @@
     <string name="when_yesterday">कल %1$s बजे</string>
     <string name="when_date">%2$s को %1$s बजे</string>
 
-    <string name="notif_service_title">Ítalock चालू है</string>
+    <string name="notif_service_title">DeskUnlock चालू है</string>
     <string name="notif_service_text">आपके कंप्यूटरों के अनुरोधों का इंतज़ार</string>
     <string name="channel_status">चालू सेवा</string>
     <string name="channel_prompt">अनलॉक के अनुरोध</string>
@@ -69,7 +69,7 @@
     <string name="home_settings_attention">सेटिंग (कुछ अनुमति बाकी है)</string>
     <string name="home_notifications_off">सूचनाएं बंद हैं: कंप्यूटर के अनुरोध नहीं दिखेंगे।</string>
     <string name="home_empty_title">कोई कंप्यूटर पेयर नहीं है</string>
-    <string name="home_empty_text">कंप्यूटर पर Ítalock इंस्टॉल करें और वह जो QR कोड दिखाए, उसे स्कैन करें।</string>
+    <string name="home_empty_text">कंप्यूटर पर DeskUnlock इंस्टॉल करें और वह जो QR कोड दिखाए, उसे स्कैन करें।</string>
     <string name="home_open_details">जानकारी खोलें</string>
     <string name="home_needs_repair">फिर से पेयर करें: सेव किया गया पासवर्ड खो गया</string>
     <string name="home_waiting_for">%1$s का इंतज़ार</string>
@@ -96,7 +96,7 @@
     <string name="settings_missing">अनुमति बाकी है</string>
     <string name="settings_missing_notifications">सूचनाएं: इनके बिना कंप्यूटर के अनुरोध नहीं दिखते।</string>
     <string name="settings_missing_full_screen">फ़ुल स्क्रीन: ताकि फ़ोन लॉक होने पर भी अनुरोध दिखे।</string>
-    <string name="settings_missing_battery">बैटरी सेवर: Android, Ítalock को बंद कर सकता है।</string>
+    <string name="settings_missing_battery">बैटरी सेवर: Android, DeskUnlock को बंद कर सकता है।</string>
     <string name="settings_missing_battery_action">छूट दें</string>
     <string name="settings_missing_bluetooth">Bluetooth: ताकि कंप्यूटर बिना नेटवर्क के फ़ोन को बुला सके।</string>
     <string name="settings_section_requests">कंप्यूटर के अनुरोध</string>
@@ -143,7 +143,7 @@
     <string name="settings_experimental">प्रायोगिक सुविधाएं</string>
     <string name="settings_experimental_none">कोई चालू नहीं</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">Ítalock के बारे में</string>
+    <string name="settings_about">DeskUnlock के बारे में</string>
     <string name="settings_about_sub">श्रेय, लाइसेंस, तकनीकी जानकारी और लॉग</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">%d चालू</item>
@@ -171,23 +171,23 @@
     <string name="main_tech_available">उपलब्ध</string>
     <string name="main_tech_unavailable">उपलब्ध नहीं</string>
     <string name="main_export_failed">लॉग फ़ाइल नहीं बन सकी।</string>
-    <string name="main_export_subject">Ítalock के लॉग</string>
+    <string name="main_export_subject">DeskUnlock के लॉग</string>
     <string name="main_export_chooser">लॉग भेजें</string>
     <string name="main_export_no_app">फ़ाइल शेयर करने के लिए कोई ऐप नहीं है।</string>
-    <string name="main_scan_prompt">कैमरे को कंप्यूटर पर दिख रहे Ítalock के QR कोड की ओर करें</string>
+    <string name="main_scan_prompt">कैमरे को कंप्यूटर पर दिख रहे DeskUnlock के QR कोड की ओर करें</string>
     <string name="main_pair_invalid_code">कोड गलत है। जांचें और फिर से कोशिश करें।</string>
     <string name="main_pair_searching">कंप्यूटर खोजा जा रहा है</string>
     <string name="main_pair_timeout">पेयरिंग में बहुत देर लगी। नेटवर्क जांचें और फिर से कोशिश करें।</string>
     <string name="main_pair_confirm">पेयरिंग सेव करने के लिए पुष्टि करें</string>
-    <string name="main_pair_not_saved">कंप्यूटर ने पेयरिंग सेव कर ली, पर फ़ोन ने नहीं। \"फिर से पुष्टि करें\" पर टैप करें; अगर न हो, तो कंप्यूटर के Ítalock में इस फ़ोन को हटाएं और फिर से पेयर करें।</string>
+    <string name="main_pair_not_saved">कंप्यूटर ने पेयरिंग सेव कर ली, पर फ़ोन ने नहीं। \"फिर से पुष्टि करें\" पर टैप करें; अगर न हो, तो कंप्यूटर के DeskUnlock में इस फ़ोन को हटाएं और फिर से पेयर करें।</string>
     <string name="main_pair_bio_title">%1$s के साथ पेयरिंग सेव करें</string>
     <string name="main_paired_with">%1$s के साथ पेयर हो गया</string>
-    <string name="main_pair_cancelled">%1$s कंप्यूटर ने पेयरिंग सेव कर ली है: \"फिर से पुष्टि करें\" पर टैप करें, या कंप्यूटर के Ítalock में इस फ़ोन को हटाएं।</string>
+    <string name="main_pair_cancelled">%1$s कंप्यूटर ने पेयरिंग सेव कर ली है: \"फिर से पुष्टि करें\" पर टैप करें, या कंप्यूटर के DeskUnlock में इस फ़ोन को हटाएं।</string>
     <string name="main_pair_cancelled_default">पुष्टि रद्द हुई।</string>
 
     <string name="settings_language">भाषा</string>
     <string name="language_system">अपने-आप (सिस्टम की भाषा)</string>
-    <string name="update_available_title">Ítalock का नया संस्करण: %1$s</string>
+    <string name="update_available_title">DeskUnlock का नया संस्करण: %1$s</string>
     <string name="update_available_text">डाउनलोड और इंस्टॉल करने के लिए टैप करें।</string>
     <string name="update_download">डाउनलोड करें</string>
 </resources>

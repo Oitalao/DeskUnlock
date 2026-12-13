@@ -14,9 +14,9 @@
     <string name="action_deny">拒否</string>
     <string name="close">閉じる</string>
 
-    <string name="phone_missing_long">スマホが見つかりません。スマホで Ítalock を開き、試験運用機能で「Wear OS ウォッチ」をオンにしてください。</string>
-    <string name="open_on_phone">スマホで Ítalock を開いてください</string>
-    <string name="phone_missing">スマホが見つかりません。スマホで Ítalock を開いてください。</string>
+    <string name="phone_missing_long">スマホが見つかりません。スマホで DeskUnlock を開き、試験運用機能で「Wear OS ウォッチ」をオンにしてください。</string>
+    <string name="open_on_phone">スマホで DeskUnlock を開いてください</string>
+    <string name="phone_missing">スマホが見つかりません。スマホで DeskUnlock を開いてください。</string>
     <string name="tile_sending">%1$s：送信中</string>
 
     <string name="sending">送信中</string>

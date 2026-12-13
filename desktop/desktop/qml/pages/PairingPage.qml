@@ -478,7 +478,7 @@ Item {
                         wrapMode: Text.WordWrap
                     }
                     Repeater {
-                        model: [qsTr("No celular, abra o Ítalock."), qsTr("Toque em Parear computador."), qsTr("Aponte a câmera para o código.")]
+                        model: [qsTr("No celular, abra o DeskUnlock."), qsTr("Toque em Parear computador."), qsTr("Aponte a câmera para o código.")]
                         delegate: RowLayout {
                             required property string modelData
                             required property int index

@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls.Basic
 
-// Lista de escolha (ComboBox) no visual do Ítalock.
+// Lista de escolha (ComboBox) no visual do DeskUnlock.
 ComboBox {
     id: control
     implicitHeight: 40

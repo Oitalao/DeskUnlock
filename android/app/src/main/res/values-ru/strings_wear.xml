@@ -3,7 +3,7 @@
     <string name="wearmsg_your_computer">Ваш компьютер</string>
     <string name="wearmsg_computer">Компьютер</string>
     <string name="wearmsg_computer_n">Компьютер %1$d</string>
-    <string name="wearmsg_feature_off">Включите «Часы Wear OS» в экспериментальных функциях Ítalock на телефоне.</string>
+    <string name="wearmsg_feature_off">Включите «Часы Wear OS» в экспериментальных функциях DeskUnlock на телефоне.</string>
     <string name="wearmsg_pc_not_found">Компьютер не найден на телефоне.</string>
     <string name="wearmsg_pc_off">Часы выключены для %1$s. Включите их в сведениях компьютера на телефоне.</string>
     <string name="wearmsg_confirm_on_phone">Подтвердите на телефоне.</string>

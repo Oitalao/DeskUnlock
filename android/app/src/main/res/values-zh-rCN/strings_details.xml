@@ -8,7 +8,7 @@
     <string name="details_move_up">上移</string>
     <string name="details_move_down">下移</string>
     <string name="details_tile">用于快捷设置图块</string>
-    <string name="details_tile_sub">快捷设置中的 Ítalock 按钮控制这台电脑。</string>
+    <string name="details_tile_sub">快捷设置中的 DeskUnlock 按钮控制这台电脑。</string>
     <string name="details_wake">通过网络开机</string>
     <string name="details_wake_sub">仅限同一网络，电脑需连接网线，并在电脑上开启该选项。</string>
     <string name="details_mac">有线网卡地址</string>
@@ -88,11 +88,11 @@
     <string name="exp_watch">Amazfit 手表（模拟来电）</string>
     <string name="exp_watch_sub">请求以来电形式出现在手表上：忽略即解锁，拒接即拒绝。未佩戴手表时，操作会被阻止。需要将 Gadgetbridge Voz 与手表配对。风险：戴着你手表的人就能解锁。</string>
     <string name="exp_wear">Wear OS 手表</string>
-    <string name="exp_wear_sub">请求会显示在手表上（Galaxy Watch、Pixel Watch 等），带有“解锁”和“拒绝”按钮；表盘卡片可以锁定、解锁和开机。需要在手表上安装 Ítalock 应用并开启手表的屏幕锁定。远离手机时，通过 Google 的互联网连接。风险：戴着你已解锁手表的人就能解锁。</string>
+    <string name="exp_wear_sub">请求会显示在手表上（Galaxy Watch、Pixel Watch 等），带有“解锁”和“拒绝”按钮；表盘卡片可以锁定、解锁和开机。需要在手表上安装 DeskUnlock 应用并开启手表的屏幕锁定。远离手机时，通过 Google 的互联网连接。风险：戴着你已解锁手表的人就能解锁。</string>
     <string name="exp_footer">开启后，请在每台电脑的详情中选择是否使用。在这里关闭会对所有电脑关闭。</string>
     <string name="pair_title">配对电脑</string>
     <string name="pair_step1_title">在电脑上</string>
-    <string name="pair_step1_text">打开 Ítalock 并选择配对手机：屏幕上会出现二维码。</string>
+    <string name="pair_step1_text">打开 DeskUnlock 并选择配对手机：屏幕上会出现二维码。</string>
     <string name="pair_step2_title">同一网络或 Bluetooth</string>
     <string name="pair_step2_text">两台设备连接同一网络，或通过 USB 线连接。如需使用 Bluetooth，请先在电脑上配对手机。</string>
     <string name="pair_allow_bt">允许 Bluetooth</string>
@@ -109,7 +109,7 @@
     <string name="danger_scope">仅对手机上的“解锁”按钮有效（应用、小部件、快捷设置图块和图标快捷方式）。有人操作电脑时，手机仍会要求确认。</string>
     <string name="danger_understood">我了解风险</string>
     <string name="danger_turn_on_wait">开启（%1$d）</string>
-    <string name="diag_header">Ítalock 日志</string>
+    <string name="diag_header">DeskUnlock 日志</string>
     <string name="diag_generated">生成时间</string>
     <string name="diag_version">版本</string>
     <string name="diag_device">设备</string>
@@ -148,5 +148,5 @@
     <string name="widget_clock_off">时间不准</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">这个小部件控制哪台电脑？</string>
-    <string name="widget_config_empty">没有已配对的电脑。请先打开 Ítalock 配对一台。</string>
+    <string name="widget_config_empty">没有已配对的电脑。请先打开 DeskUnlock 配对一台。</string>
 </resources>

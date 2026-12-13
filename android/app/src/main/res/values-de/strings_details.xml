@@ -8,7 +8,7 @@
     <string name="details_move_up">Nach oben</string>
     <string name="details_move_down">Nach unten</string>
     <string name="details_tile">In der Kachel verwenden</string>
-    <string name="details_tile_sub">Die Ítalock-Kachel in den Schnelleinstellungen steuert diesen Computer.</string>
+    <string name="details_tile_sub">Die DeskUnlock-Kachel in den Schnelleinstellungen steuert diesen Computer.</string>
     <string name="details_wake">Über das Netzwerk einschalten</string>
     <string name="details_wake_sub">Nur im selben Netzwerk, mit Netzwerkkabel am Computer und dort aktivierter Option.</string>
     <string name="details_mac">Adresse der kabelgebundenen Netzwerkkarte</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Amazfit-Uhr (falscher Anruf)</string>
     <string name="exp_watch_sub">Die Anfrage erscheint auf der Uhr als Anruf: Ignorieren entsperrt, Ablehnen lehnt ab. Wenn die Uhr nicht am Handgelenk ist, wird die Aktion blockiert. Benötigt Gadgetbridge Voz, mit der Uhr gekoppelt. Risiko: Wer deine Uhr am Handgelenk trägt, kann entsperren.</string>
     <string name="exp_wear">Wear OS-Uhr</string>
-    <string name="exp_wear_sub">Die Anfrage erscheint auf der Uhr (Galaxy Watch, Pixel Watch und andere) mit Entsperren und Ablehnen; die Kachel sperrt, entsperrt und schaltet ein. Benötigt die Ítalock-App auf der Uhr und eine aktive Displaysperre dort. Weit weg vom Telefon läuft es über das Internet von Google. Risiko: Wer deine entsperrte Uhr hat, kann entsperren.</string>
+    <string name="exp_wear_sub">Die Anfrage erscheint auf der Uhr (Galaxy Watch, Pixel Watch und andere) mit Entsperren und Ablehnen; die Kachel sperrt, entsperrt und schaltet ein. Benötigt die DeskUnlock-App auf der Uhr und eine aktive Displaysperre dort. Weit weg vom Telefon läuft es über das Internet von Google. Risiko: Wer deine entsperrte Uhr hat, kann entsperren.</string>
     <string name="exp_footer">Nach dem Aktivieren wählst du die Computer in deren Details aus. Hier ausschalten schaltet es für alle aus.</string>
 
     <string name="pair_title">Computer koppeln</string>
     <string name="pair_step1_title">Am Computer</string>
-    <string name="pair_step1_text">Öffne Ítalock und wähle „Telefon koppeln“: Ein QR-Code erscheint.</string>
+    <string name="pair_step1_text">Öffne DeskUnlock und wähle „Telefon koppeln“: Ein QR-Code erscheint.</string>
     <string name="pair_step2_title">Gleiches Netzwerk oder Bluetooth</string>
     <string name="pair_step2_text">Beide im selben Netzwerk oder per USB-Kabel verbunden. Für Bluetooth koppelst du das Telefon zuerst mit dem Computer.</string>
     <string name="pair_allow_bt">Bluetooth zulassen</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">Ich verstehe das Risiko</string>
     <string name="danger_turn_on_wait">Aktivieren (%1$d)</string>
 
-    <string name="diag_header">Ítalock-Protokolle</string>
+    <string name="diag_header">DeskUnlock-Protokolle</string>
     <string name="diag_generated">Erstellt am</string>
     <string name="diag_version">Version</string>
     <string name="diag_device">Gerät</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">Uhrzeit falsch</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Welchen Computer steuert dieses Widget?</string>
-    <string name="widget_config_empty">Kein Computer gekoppelt. Öffne Ítalock und kopple zuerst einen.</string>
+    <string name="widget_config_empty">Kein Computer gekoppelt. Öffne DeskUnlock und kopple zuerst einen.</string>
 </resources>

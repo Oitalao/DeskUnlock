@@ -38,7 +38,7 @@
     <string name="tile_failed">ошибка, нажмите, чтобы повторить</string>
     <string name="shortcut_unlock">Разблокировать %1$s</string>
     <string name="shortcut_lock">Заблокировать %1$s</string>
-    <string name="shortcut_removed">Компьютер удалён из Ítalock</string>
+    <string name="shortcut_removed">Компьютер удалён из DeskUnlock</string>
     <string name="quick_confirm_lock_title">Заблокировать %1$s?</string>
     <string name="bio_unlock_title">Разблокировать %1$s</string>
     <string name="bio_need_screen_lock">Сначала настройте на телефоне блокировку экрана (PIN-код, графический ключ или пароль).</string>

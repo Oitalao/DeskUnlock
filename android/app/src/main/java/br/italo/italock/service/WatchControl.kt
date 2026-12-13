@@ -21,7 +21,7 @@ import kotlin.concurrent.thread
 /**
  * EXPERIMENTAL "Relógio Amazfit (Zepp)" (Configurações → Recursos experimentais, e ligado no PC).
  * Relógios sem botões nas notificações (ex.: Amazfit com Zepp) só repassam o CONTROLE DE MÚSICA. Durante um pedido
- * aberto, o Ítalock vira o "player":
+ * aberto, o DeskUnlock vira o "player":
  *   Próxima faixa DUAS VEZES em até 2 s = Destravar   •   Faixa anterior = Recusar   •   Play/Pause = ignorado
  * Só vale o comando que vem do app do relógio (Zepp/Zepp Life/Amazfit, pelo pacote de quem mandou, Android 9+):
  * "próxima faixa" de fone Bluetooth, carro ou qualquer outro app é ignorada.
@@ -54,7 +54,7 @@ class WatchControl(private val context: Context, private val session: UnlockSess
             MediaMetadata.Builder()
                 .putString(MediaMetadata.METADATA_KEY_TITLE, "Destravar $shownName?")
                 .putString(MediaMetadata.METADATA_KEY_ARTIST, "Próxima faixa duas vezes destrava, anterior recusa")
-                .putString(MediaMetadata.METADATA_KEY_ALBUM, "Ítalock")
+                .putString(MediaMetadata.METADATA_KEY_ALBUM, "DeskUnlock")
                 .putLong(MediaMetadata.METADATA_KEY_DURATION, (session.expiresAt - session.receivedAt).coerceAtLeast(1000))
                 .build(),
         )

@@ -8,7 +8,7 @@
     <string name="details_move_up">Przesuń w górę</string>
     <string name="details_move_down">Przesuń w dół</string>
     <string name="details_tile">Użyj w kafelku</string>
-    <string name="details_tile_sub">Kafelek Ítalock w Szybkich ustawieniach steruje tym komputerem.</string>
+    <string name="details_tile_sub">Kafelek DeskUnlock w Szybkich ustawieniach steruje tym komputerem.</string>
     <string name="details_wake">Włączanie przez sieć</string>
     <string name="details_wake_sub">Tylko w tej samej sieci, gdy komputer jest podłączony kablem i ma włączoną tę opcję.</string>
     <string name="details_mac">Adres karty sieciowej (kabel)</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">Zegarek Amazfit (fałszywe połączenie)</string>
     <string name="exp_watch_sub">Prośba pojawia się na zegarku jako połączenie: zignorowanie odblokowuje, odrzucenie odmawia. Gdy zegarek nie jest na nadgarstku, akcja jest blokowana. Wymaga Gadgetbridge Voz sparowanego z zegarkiem. Ryzyko: każdy, kto ma Twój zegarek na nadgarstku, może odblokować komputer.</string>
     <string name="exp_wear">Zegarek z Wear OS</string>
-    <string name="exp_wear_sub">Prośba pojawia się na zegarku (Galaxy Watch, Pixel Watch i inne) z przyciskami Odblokuj i Odrzuć; kafelek blokuje, odblokowuje i włącza. Wymaga aplikacji Ítalock na zegarku i włączonej w nim blokady ekranu. Z dala od telefonu działa przez internet Google. Ryzyko: każdy, kto ma Twój odblokowany zegarek, może odblokować komputer.</string>
+    <string name="exp_wear_sub">Prośba pojawia się na zegarku (Galaxy Watch, Pixel Watch i inne) z przyciskami Odblokuj i Odrzuć; kafelek blokuje, odblokowuje i włącza. Wymaga aplikacji DeskUnlock na zegarku i włączonej w nim blokady ekranu. Z dala od telefonu działa przez internet Google. Ryzyko: każdy, kto ma Twój odblokowany zegarek, może odblokować komputer.</string>
     <string name="exp_footer">Po włączeniu wybierz komputery w szczegółach każdego z nich. Wyłączenie tutaj wyłącza we wszystkich.</string>
 
     <string name="pair_title">Sparuj komputer</string>
     <string name="pair_step1_title">Na komputerze</string>
-    <string name="pair_step1_text">Otwórz Ítalock i wybierz parowanie telefonu: pojawi się kod QR.</string>
+    <string name="pair_step1_text">Otwórz DeskUnlock i wybierz parowanie telefonu: pojawi się kod QR.</string>
     <string name="pair_step2_title">Ta sama sieć lub Bluetooth</string>
     <string name="pair_step2_text">Oba urządzenia w tej samej sieci lub połączone kablem USB. Dla Bluetooth najpierw sparuj telefon z komputerem.</string>
     <string name="pair_allow_bt">Zezwól na Bluetooth</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">Rozumiem ryzyko</string>
     <string name="danger_turn_on_wait">Włącz (%1$d)</string>
 
-    <string name="diag_header">Logi Ítalock</string>
+    <string name="diag_header">Logi DeskUnlock</string>
     <string name="diag_generated">Utworzono</string>
     <string name="diag_version">Wersja</string>
     <string name="diag_device">Urządzenie</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">Zła godzina</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">Którym komputerem steruje ten widżet?</string>
-    <string name="widget_config_empty">Brak sparowanych komputerów. Otwórz Ítalock i najpierw sparuj jakiś.</string>
+    <string name="widget_config_empty">Brak sparowanych komputerów. Otwórz DeskUnlock i najpierw sparuj jakiś.</string>
 </resources>

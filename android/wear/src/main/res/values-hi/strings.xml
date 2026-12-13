@@ -14,9 +14,9 @@
     <string name="action_deny">मना करें</string>
     <string name="close">बंद करें</string>
 
-    <string name="phone_missing_long">फ़ोन नहीं मिला। फ़ोन पर Ítalock खोलें और प्रायोगिक सुविधाओं में \"Wear OS घड़ी\" चालू करें।</string>
-    <string name="open_on_phone">फ़ोन पर Ítalock खोलें</string>
-    <string name="phone_missing">फ़ोन नहीं मिला। फ़ोन पर Ítalock खोलें।</string>
+    <string name="phone_missing_long">फ़ोन नहीं मिला। फ़ोन पर DeskUnlock खोलें और प्रायोगिक सुविधाओं में \"Wear OS घड़ी\" चालू करें।</string>
+    <string name="open_on_phone">फ़ोन पर DeskUnlock खोलें</string>
+    <string name="phone_missing">फ़ोन नहीं मिला। फ़ोन पर DeskUnlock खोलें।</string>
     <string name="tile_sending">%1$s: भेजा जा रहा है</string>
 
     <string name="sending">भेजा जा रहा है</string>

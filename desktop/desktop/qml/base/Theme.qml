@@ -3,7 +3,7 @@ import QtQuick
 
 import PCBioUnlock
 
-// Cores, fonte e medidas do Ítalock (docs/design.md). Escuro é o padrão de fábrica; a pessoa escolhe em
+// Cores, fonte e medidas do DeskUnlock (docs/design.md). Escuro é o padrão de fábrica; a pessoa escolhe em
 // Configurações, Aparência (Escuro, Claro ou Igual ao sistema). O C++ aplica a escolha no esquema de cores do app,
 // então aqui basta seguir o esquema. O claro é suave: nada de branco nem preto puros.
 QtObject {

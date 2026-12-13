@@ -14,9 +14,9 @@
     <string name="action_deny">거부</string>
     <string name="close">닫기</string>
 
-    <string name="phone_missing_long">휴대폰을 찾을 수 없습니다. 휴대폰에서 Ítalock을 열고 실험적 기능에서 Wear OS 워치를 켜세요.</string>
-    <string name="open_on_phone">휴대폰에서 Ítalock을 여세요</string>
-    <string name="phone_missing">휴대폰을 찾을 수 없습니다. 휴대폰에서 Ítalock을 여세요.</string>
+    <string name="phone_missing_long">휴대폰을 찾을 수 없습니다. 휴대폰에서 DeskUnlock을 열고 실험적 기능에서 Wear OS 워치를 켜세요.</string>
+    <string name="open_on_phone">휴대폰에서 DeskUnlock을 여세요</string>
+    <string name="phone_missing">휴대폰을 찾을 수 없습니다. 휴대폰에서 DeskUnlock을 여세요.</string>
     <string name="tile_sending">%1$s: 보내는 중</string>
 
     <string name="sending">보내는 중</string>

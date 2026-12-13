@@ -48,7 +48,7 @@
     <string name="when_today">сегодня в %1$s</string>
     <string name="when_yesterday">вчера в %1$s</string>
     <string name="when_date">%2$s в %1$s</string>
-    <string name="notif_service_title">Ítalock работает</string>
+    <string name="notif_service_title">DeskUnlock работает</string>
     <string name="notif_service_text">Ожидание запросов от ваших компьютеров</string>
     <string name="channel_status">Работа сервиса</string>
     <string name="channel_prompt">Запросы на разблокировку</string>
@@ -61,7 +61,7 @@
     <string name="home_settings_attention">Настройки (нужно кое-что разрешить)</string>
     <string name="home_notifications_off">Уведомления выключены: запросы компьютера не будут видны.</string>
     <string name="home_empty_title">Нет привязанных компьютеров</string>
-    <string name="home_empty_text">Установите Ítalock на компьютер и отсканируйте QR-код, который он покажет.</string>
+    <string name="home_empty_text">Установите DeskUnlock на компьютер и отсканируйте QR-код, который он покажет.</string>
     <string name="home_open_details">Открыть сведения</string>
     <string name="home_needs_repair">Привяжите заново: сохранённый пароль потерян</string>
     <string name="home_waiting_for">Ожидание: %1$s</string>
@@ -92,7 +92,7 @@
     <string name="settings_missing">Нужно разрешить</string>
     <string name="settings_missing_notifications">Уведомления: без них запросы компьютера не появятся.</string>
     <string name="settings_missing_full_screen">Полный экран: чтобы запрос появлялся на заблокированном телефоне.</string>
-    <string name="settings_missing_battery">Экономия заряда: Android может закрыть Ítalock.</string>
+    <string name="settings_missing_battery">Экономия заряда: Android может закрыть DeskUnlock.</string>
     <string name="settings_missing_battery_action">Снять ограничение</string>
     <string name="settings_missing_bluetooth">Bluetooth: чтобы компьютер мог вызвать телефон без сети.</string>
     <string name="settings_section_requests">Запросы компьютера</string>
@@ -143,7 +143,7 @@
     <string name="settings_experimental">Экспериментальные функции</string>
     <string name="settings_experimental_none">Ничего не включено</string>
     <string name="settings_beta">BETA</string>
-    <string name="settings_about">О приложении Ítalock</string>
+    <string name="settings_about">О приложении DeskUnlock</string>
     <string name="settings_about_sub">Благодарности, лицензия, технические сведения и журналы</string>
     <plurals name="settings_experimental_on">
         <item quantity="one">Включена %d</item>
@@ -172,22 +172,22 @@
     <string name="main_tech_available">Доступны</string>
     <string name="main_tech_unavailable">Недоступны</string>
     <string name="main_export_failed">Не удалось создать файл журнала.</string>
-    <string name="main_export_subject">Журналы Ítalock</string>
+    <string name="main_export_subject">Журналы DeskUnlock</string>
     <string name="main_export_chooser">Отправить журналы</string>
     <string name="main_export_no_app">Нет приложения, чтобы поделиться файлом.</string>
-    <string name="main_scan_prompt">Наведите камеру на QR-код Ítalock на компьютере</string>
+    <string name="main_scan_prompt">Наведите камеру на QR-код DeskUnlock на компьютере</string>
     <string name="main_pair_invalid_code">Неверный код. Проверьте и попробуйте ещё раз.</string>
     <string name="main_pair_searching">Поиск компьютера</string>
     <string name="main_pair_timeout">Привязка заняла слишком много времени. Проверьте сеть и попробуйте ещё раз.</string>
     <string name="main_pair_confirm">Подтвердите, чтобы сохранить привязку</string>
-    <string name="main_pair_not_saved">Компьютер сохранил привязку, а телефон нет. Нажмите «Подтвердить снова»; если не получится, удалите этот телефон в Ítalock на компьютере и привяжите его заново.</string>
+    <string name="main_pair_not_saved">Компьютер сохранил привязку, а телефон нет. Нажмите «Подтвердить снова»; если не получится, удалите этот телефон в DeskUnlock на компьютере и привяжите его заново.</string>
     <string name="main_pair_bio_title">Сохранить привязку к %1$s</string>
     <string name="main_paired_with">Привязан к %1$s</string>
-    <string name="main_pair_cancelled">%1$s Компьютер уже сохранил привязку: нажмите «Подтвердить снова» или удалите этот телефон в Ítalock на компьютере.</string>
+    <string name="main_pair_cancelled">%1$s Компьютер уже сохранил привязку: нажмите «Подтвердить снова» или удалите этот телефон в DeskUnlock на компьютере.</string>
     <string name="main_pair_cancelled_default">Подтверждение отменено.</string>
     <string name="settings_language">Язык</string>
     <string name="language_system">Автоматически (язык системы)</string>
-    <string name="update_available_title">Новая версия Ítalock: %1$s</string>
+    <string name="update_available_title">Новая версия DeskUnlock: %1$s</string>
     <string name="update_available_text">Нажмите, чтобы скачать и установить.</string>
     <string name="update_download">Скачать</string>
 </resources>

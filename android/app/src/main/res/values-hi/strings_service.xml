@@ -43,7 +43,7 @@
 
     <string name="shortcut_unlock">%1$s अनलॉक करें</string>
     <string name="shortcut_lock">%1$s लॉक करें</string>
-    <string name="shortcut_removed">कंप्यूटर Ítalock से हटा दिया गया</string>
+    <string name="shortcut_removed">कंप्यूटर DeskUnlock से हटा दिया गया</string>
 
     <string name="quick_confirm_lock_title">%1$s लॉक करें?</string>
 

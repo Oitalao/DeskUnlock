@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila o Ítalock para Windows (Git Bash + Visual Studio 2022 Build Tools).
+# Compila o DeskUnlock para Windows (Git Bash + Visual Studio 2022 Build Tools).
 # Variáveis: QT (Qt 6.10.2, com msvc2022_64), VCPKG_ROOT (vcpkg com openssl), CMAKE (opcional), OUT (opcional).
 # Depois, o instalador: ISCC.exe /DOrigem=<OUT> /DSaida=<pasta> /DIcone=<repo>\desktop\desktop\res\icons\icon.ico desktop\pkg\win\italock.iss
 set -e

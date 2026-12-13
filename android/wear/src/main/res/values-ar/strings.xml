@@ -14,9 +14,9 @@
     <string name="action_deny">رفض</string>
     <string name="close">إغلاق</string>
 
-    <string name="phone_missing_long">لم يتم العثور على الهاتف. افتح Ítalock على الهاتف وفعّل \"ساعة Wear OS\" في الميزات التجريبية.</string>
-    <string name="open_on_phone">افتح Ítalock على الهاتف</string>
-    <string name="phone_missing">لم يتم العثور على الهاتف. افتح Ítalock على الهاتف.</string>
+    <string name="phone_missing_long">لم يتم العثور على الهاتف. افتح DeskUnlock على الهاتف وفعّل \"ساعة Wear OS\" في الميزات التجريبية.</string>
+    <string name="open_on_phone">افتح DeskUnlock على الهاتف</string>
+    <string name="phone_missing">لم يتم العثور على الهاتف. افتح DeskUnlock على الهاتف.</string>
     <string name="tile_sending">%1$s: جارٍ الإرسال</string>
 
     <string name="sending">جارٍ الإرسال</string>

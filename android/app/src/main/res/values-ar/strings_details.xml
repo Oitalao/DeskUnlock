@@ -8,7 +8,7 @@
     <string name="details_move_up">نقل لأعلى في القائمة</string>
     <string name="details_move_down">نقل لأسفل في القائمة</string>
     <string name="details_tile">الاستخدام في مربع الإعدادات السريعة</string>
-    <string name="details_tile_sub">زر Ítalock في الإعدادات السريعة يتحكم في هذا الكمبيوتر.</string>
+    <string name="details_tile_sub">زر DeskUnlock في الإعدادات السريعة يتحكم في هذا الكمبيوتر.</string>
     <string name="details_wake">التشغيل عبر الشبكة</string>
     <string name="details_wake_sub">على نفس الشبكة فقط، والكمبيوتر موصول بالكابل والخيار مفعّل فيه.</string>
     <string name="details_mac">عنوان بطاقة الشبكة السلكية</string>
@@ -98,12 +98,12 @@
     <string name="exp_watch">ساعة Amazfit (مكالمة وهمية)</string>
     <string name="exp_watch_sub">يظهر الطلب على الساعة كمكالمة: التجاهل يفتح القفل والرفض يمنعه. إذا لم تكن الساعة على المعصم، يُحظر الإجراء. يتطلب Gadgetbridge Voz مقترنًا بالساعة. الخطر: من يضع ساعتك على معصمه يمكنه فتح القفل.</string>
     <string name="exp_wear">ساعة Wear OS</string>
-    <string name="exp_wear_sub">يظهر الطلب على الساعة (Galaxy Watch وPixel Watch وغيرهما) مع زرَّي فتح القفل والرفض، والمربع يقفل ويفتح القفل ويشغّل. يتطلب تطبيق Ítalock على الساعة مع تفعيل قفل الشاشة فيها. عندما تكون بعيدًا عن الهاتف، يمر الطلب عبر إنترنت Google. الخطر: من معه ساعتك وهي مفتوحة يمكنه فتح القفل.</string>
+    <string name="exp_wear_sub">يظهر الطلب على الساعة (Galaxy Watch وPixel Watch وغيرهما) مع زرَّي فتح القفل والرفض، والمربع يقفل ويفتح القفل ويشغّل. يتطلب تطبيق DeskUnlock على الساعة مع تفعيل قفل الشاشة فيها. عندما تكون بعيدًا عن الهاتف، يمر الطلب عبر إنترنت Google. الخطر: من معه ساعتك وهي مفتوحة يمكنه فتح القفل.</string>
     <string name="exp_footer">بعد التفعيل، اختر أجهزة الكمبيوتر من تفاصيل كل جهاز. الإيقاف هنا يوقفها في الكل.</string>
 
     <string name="pair_title">إقران كمبيوتر</string>
     <string name="pair_step1_title">على الكمبيوتر</string>
-    <string name="pair_step1_text">افتح Ítalock واختر إقران الهاتف: سيظهر رمز QR.</string>
+    <string name="pair_step1_text">افتح DeskUnlock واختر إقران الهاتف: سيظهر رمز QR.</string>
     <string name="pair_step2_title">نفس الشبكة أو Bluetooth</string>
     <string name="pair_step2_text">يجب أن يكون الجهازان على نفس الشبكة، أو موصولين بكابل USB. لاستخدام Bluetooth، أقرِن الهاتف بالكمبيوتر أولاً.</string>
     <string name="pair_allow_bt">السماح بـ Bluetooth</string>
@@ -122,7 +122,7 @@
     <string name="danger_understood">أفهم الخطر</string>
     <string name="danger_turn_on_wait">تفعيل (%1$d)</string>
 
-    <string name="diag_header">سجلات Ítalock</string>
+    <string name="diag_header">سجلات DeskUnlock</string>
     <string name="diag_generated">تاريخ الإنشاء</string>
     <string name="diag_version">الإصدار</string>
     <string name="diag_device">الجهاز</string>
@@ -162,5 +162,5 @@
     <string name="widget_clock_off">الساعة غير مضبوطة</string>
     <string name="widget_status_at">%1$s · %2$s</string>
     <string name="widget_config_title">أي كمبيوتر تتحكم فيه هذه الأداة؟</string>
-    <string name="widget_config_empty">لا يوجد كمبيوتر مقترن. افتح Ítalock وأقرِن كمبيوترًا أولاً.</string>
+    <string name="widget_config_empty">لا يوجد كمبيوتر مقترن. افتح DeskUnlock وأقرِن كمبيوترًا أولاً.</string>
 </resources>

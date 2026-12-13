@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila o Ítalock para Linux dentro de um container Ubuntu 22.04 (glibc 2.35, libstdc++ do gcc 12), para o
+# Compila o DeskUnlock para Linux dentro de um container Ubuntu 22.04 (glibc 2.35, libstdc++ do gcc 12), para o
 # instalador rodar também em Ubuntu 22.04+/Mint 21+/Debian 12+ e não só na distro de quem compila.
 # Uso (no Linux com docker):
 #   bash pkg/linux/build-container.sh

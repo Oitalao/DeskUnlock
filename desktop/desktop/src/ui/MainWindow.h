@@ -28,7 +28,7 @@ public:
   Q_INVOKABLE bool IsInstalled();
   Q_INVOKABLE bool IsProtectionOn();
   Q_INVOKABLE QString GetLicenseText();
-  // Endereço público do código do Ítalock (constante ITALOCK_SOURCE_URL em MainWindow.cpp; vazia até ir para o GitHub).
+  // Endereço público do código do DeskUnlock (constante ITALOCK_SOURCE_URL em MainWindow.cpp; vazia até ir para o GitHub).
   Q_INVOKABLE QString GetSourceUrl();
   // Procura versao nova em segundo plano; se houver, emite updateAvailable. OpenUpdate abre o instalador novo.
   Q_INVOKABLE void CheckUpdate();

@@ -13,7 +13,7 @@ ApplicationWindow {
     minimumWidth: 560
     minimumHeight: 480
     visible: true
-    title: "Ítalock"
+    title: "DeskUnlock"
     color: Theme.bg
     font.family: Theme.fontFamily
     font.pixelSize: Theme.bodySize

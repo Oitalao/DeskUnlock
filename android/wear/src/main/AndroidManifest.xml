@@ -17,7 +17,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ItalockWear">
 
-        <!-- Precisa do Ítalock no celular: não funciona sozinho. -->
+        <!-- Precisa do DeskUnlock no celular: não funciona sozinho. -->
         <meta-data
             android:name="com.google.android.wearable.standalone"
             android:value="false" />

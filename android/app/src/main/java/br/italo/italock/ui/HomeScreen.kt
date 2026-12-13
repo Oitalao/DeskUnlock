@@ -84,7 +84,7 @@ class HomeState(
     val needsRepair: (PairedPc) -> Boolean,
     val notificationsMissing: Boolean,
     val settingsAttention: Boolean,
-    /** Versão nova do Ítalock publicada (null = está em dia ou não deu para saber). */
+    /** Versão nova do DeskUnlock publicada (null = está em dia ou não deu para saber). */
     val updateVersion: String? = null,
 )
 
